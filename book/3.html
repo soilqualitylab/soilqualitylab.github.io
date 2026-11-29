@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Phase 3 - Soil Quality Lab Foundation Models</title>
+        <title>Phase 3 - Soil Quality Lab Reading List</title>
 
 
         <!-- Custom HTML head -->
@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="favicon.svg">
-        <link rel="shortcut icon" href="favicon.png">
-        <link rel="stylesheet" href="css/variables.css">
-        <link rel="stylesheet" href="css/general.css">
-        <link rel="stylesheet" href="css/chrome.css">
-        <link rel="stylesheet" href="css/print.css" media="print">
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="fonts/fonts.css">
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-85998e7a.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc.js"></script>
+        <script src="toc-5e6f98c8.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,90 +81,98 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Foundation Models</h1>
+                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
                         <h1 id="model-development-phase"><a class="header" href="#model-development-phase"><strong>Model Development Phase</strong></a></h1>
 <h2 id="modules-51-75"><a class="header" href="#modules-51-75">Modules 51-75</a></h2>
@@ -164,47 +183,47 @@
 <li><strong>Hour 5-6:</strong> Build a complete Transformer block, including multi-head attention and position-wise feed-forward networks.</li>
 <li><strong>Hour 7-8:</strong> Implement pre-training strategies like Masked Language Modeling (BERT-style) for soil metagenomic data.</li>
 <li><strong>Hour 9-10:</strong> Develop tokenization strategies for DNA sequences, genes, and metabolic pathways.</li>
-<li><strong>Hour 11-12:</strong> Fine-tune a pre-trained "Soil-BERT" model for a downstream task like predicting soil functional potential.</li>
+<li><strong>Hour 11-12:</strong> Fine-tune a pre-trained “Soil-BERT” model for a downstream task like predicting soil functional potential.</li>
 <li><strong>Hour 13-14:</strong> Visualize and interpret attention maps to identify which genes or pathways are interacting to drive predictions.</li>
-<li><strong>Final Challenge:</strong> Fine-tune a transformer on metagenomic data to predict a soil sample's capacity for denitrification.</li>
+<li><strong>Final Challenge:</strong> Fine-tune a transformer on metagenomic data to predict a soil sample’s capacity for denitrification.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 52: Graph Neural Networks for Biogeochemical Cycles</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce Graph Neural Networks (GNNs) and the concept of learning on graph-structured data.</li>
 <li><strong>Hour 3-4:</strong> Model a biogeochemical cycle (e.g., nitrogen cycle) as a graph of compounds and reactions.</li>
 <li><strong>Hour 5-6:</strong> Implement the message passing algorithm, the core mechanism for GNNs to aggregate neighborhood information.</li>
 <li><strong>Hour 7-8:</strong> Build a Graph Convolutional Network (GCN) to predict the state of a node (compound concentration) based on its neighbors.</li>
-<li><strong>Hour 9-10:</strong> Incorporate environmental data (e.g., temperature, moisture) as features on the graph's nodes or edges.</li>
+<li><strong>Hour 9-10:</strong> Incorporate environmental data (e.g., temperature, moisture) as features on the graph’s nodes or edges.</li>
 <li><strong>Hour 11-12:</strong> Use GNNs to predict reaction rates and identify bottlenecks in a metabolic pathway.</li>
 <li><strong>Hour 13-14:</strong> Design and train a GNN to model the entire soil nitrogen cycle and forecast N₂O emissions.</li>
 <li><strong>Final Challenge:</strong> Build a dynamic GNN that predicts changes in phosphorus availability based on microbial and mineralogical inputs.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 53: Physics-Informed Neural Networks for Soil Processes</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of Physics-Informed Neural Networks (PINNs) and the problem of data scarcity in physical modeling.</li>
-<li><strong>Hour 3-4:</strong> Formulate the partial differential equations (PDEs) governing key soil processes like water flow (Richards' equation).</li>
-<li><strong>Hour 5-6:</strong> Implement automatic differentiation to calculate the derivatives of the neural network's output with respect to its inputs.</li>
+<li><strong>Hour 3-4:</strong> Formulate the partial differential equations (PDEs) governing key soil processes like water flow (Richards’ equation).</li>
+<li><strong>Hour 5-6:</strong> Implement automatic differentiation to calculate the derivatives of the neural network’s output with respect to its inputs.</li>
 <li><strong>Hour 7-8:</strong> Construct a composite loss function that penalizes both the data mismatch and the violation of the physical PDE.</li>
 <li><strong>Hour 9-10:</strong> Build a PINN to solve a simple advection-diffusion equation for solute transport in soil.</li>
-<li><strong>Hour 11-12:</strong> Embed conservation laws (conservation of mass, energy) directly into the neural network's loss function.</li>
+<li><strong>Hour 11-12:</strong> Embed conservation laws (conservation of mass, energy) directly into the neural network’s loss function.</li>
 <li><strong>Hour 13-14:</strong> Apply PINNs to solve inverse problems, such as estimating soil hydraulic properties from moisture sensor data.</li>
 <li><strong>Final Challenge:</strong> Develop a PINN that models reactive transport of a contaminant, respecting both flow and reaction kinetics.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 54: Variational Autoencoders for Soil Property Generation</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Review the architecture of autoencoders and introduce the probabilistic latent space of Variational Autoencoders (VAEs).</li>
 <li><strong>Hour 3-4:</strong> Implement the dual loss function of a VAE: reconstruction loss plus the Kullback-Leibler divergence.</li>
 <li><strong>Hour 5-6:</strong> Train a VAE on a large soil database to learn a compressed, continuous representation of soil properties.</li>
 <li><strong>Hour 7-8:</strong> Generate new, synthetic soil samples by sampling from the learned latent space and passing them through the decoder.</li>
-<li><strong>Hour 9-10:</strong> Build a Conditional VAE (CVAE) that can generate samples belonging to a specific soil type (e.g., "generate a typical Andisol").</li>
+<li><strong>Hour 9-10:</strong> Build a Conditional VAE (CVAE) that can generate samples belonging to a specific soil type (e.g., “generate a typical Andisol”).</li>
 <li><strong>Hour 11-12:</strong> Implement pedological constraints by adding a penalty to the loss function for physically impossible outputs.</li>
-<li><strong>Hour 13-14:</strong> Use the VAE's latent space for scenario exploration, such as interpolating between two different soil types.</li>
+<li><strong>Hour 13-14:</strong> Use the VAE’s latent space for scenario exploration, such as interpolating between two different soil types.</li>
 <li><strong>Final Challenge:</strong> Train a CVAE to generate realistic soil property data for a rare soil order to augment a training dataset.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 55: Temporal Convolutional Networks for Soil Monitoring</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Discuss the limitations of Recurrent Neural Networks (RNNs) for very long time-series data.</li>
@@ -216,7 +235,7 @@
 <li><strong>Hour 13-14:</strong> Apply TCNs to classify time-series events, such as identifying a nutrient leaching event from sensor data.</li>
 <li><strong>Final Challenge:</strong> Build a TCN model that predicts next-day soil temperature at multiple depths from a network of soil sensors.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 56: Neural Ordinary Differential Equations for Soil Dynamics</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce Ordinary Differential Equations (ODEs) as a way to model continuous-time dynamics in soil systems.</li>
@@ -228,7 +247,7 @@
 <li><strong>Hour 13-14:</strong> Use Neural ODEs to build continuous-time generative models for time-series data.</li>
 <li><strong>Final Challenge:</strong> Develop a Neural ODE that learns the dynamics of microbial population change from sparse, irregular measurements.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 57: Attention Mechanisms for Multi-Scale Integration</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Review the concept of attention in sequence models and its application in Transformers.</li>
@@ -240,23 +259,23 @@
 <li><strong>Hour 13-14:</strong> Visualize attention weights to interpret the model and understand which scales and features are driving predictions.</li>
 <li><strong>Final Challenge:</strong> Build a multi-scale attention model that predicts field-scale infiltration by attending to micro-CT pore network data.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 58: Adversarial Training for Domain Adaptation</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the problem of "domain shift" in soil science (e.g., a model trained on lab data fails on field data).</li>
+<li><strong>Hour 1-2:</strong> Introduce the problem of “domain shift” in soil science (e.g., a model trained on lab data fails on field data).</li>
 <li><strong>Hour 3-4:</strong> Review the architecture of Generative Adversarial Networks (GANs).</li>
-<li><strong>Hour 5-6:</strong> Implement a Domain-Adversarial Neural Network (DANN), where a feature extractor is trained to be good at the main task but bad at predicting the data's domain.</li>
+<li><strong>Hour 5-6:</strong> Implement a Domain-Adversarial Neural Network (DANN), where a feature extractor is trained to be good at the main task but bad at predicting the data’s domain.</li>
 <li><strong>Hour 7-8:</strong> Apply DANN to transfer a spectral prediction model from a source laboratory instrument to a different target instrument.</li>
 <li><strong>Hour 9-10:</strong> Use adversarial training to adapt a model trained on data from one climate zone (e.g., temperate) to perform well in another (e.g., tropical).</li>
 <li><strong>Hour 11-12:</strong> Handle the challenge of unsupervised domain adaptation where the target domain has no labels.</li>
 <li><strong>Hour 13-14:</strong> Explore other adversarial methods for improving model robustness and generalization.</li>
 <li><strong>Final Challenge:</strong> Use adversarial training to adapt a soil moisture model trained on data from one watershed to a new, unlabeled watershed.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 59: Meta-Learning for Few-Shot Soil Classification</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the challenge of "few-shot learning" for classifying rare soil types where only a handful of examples exist.</li>
-<li><strong>Hour 3-4:</strong> Cover the philosophy of meta-learning or "learning to learn."</li>
+<li><strong>Hour 1-2:</strong> Introduce the challenge of “few-shot learning” for classifying rare soil types where only a handful of examples exist.</li>
+<li><strong>Hour 3-4:</strong> Cover the philosophy of meta-learning or “learning to learn.”</li>
 <li><strong>Hour 5-6:</strong> Implement Prototypical Networks, which learn a metric space where classification can be performed by finding the nearest class prototype.</li>
 <li><strong>Hour 7-8:</strong> Apply Prototypical Networks to a soil classification task with many common classes and a few rare ones.</li>
 <li><strong>Hour 9-10:</strong> Implement Model-Agnostic Meta-Learning (MAML), an optimization-based approach that learns a model initialization that can be quickly adapted to a new class.</li>
@@ -264,10 +283,10 @@
 <li><strong>Hour 13-14:</strong> Evaluate the performance of these meta-learning models on their ability to classify a new, unseen soil type with only five examples.</li>
 <li><strong>Final Challenge:</strong> Develop a meta-learning system that can rapidly build a classifier for a newly identified soil contaminant with minimal labeled data.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 60: Causal Inference for Management Effects</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Differentiate between correlation and causation ("correlation is not causation") in observational soil data.</li>
+<li><strong>Hour 1-2:</strong> Differentiate between correlation and causation (“correlation is not causation”) in observational soil data.</li>
 <li><strong>Hour 3-4:</strong> Introduce the fundamentals of causal graphical models and do-calculus.</li>
 <li><strong>Hour 5-6:</strong> Build a Structural Causal Model (SCM) that represents the assumed causal relationships between weather, management, and soil properties.</li>
 <li><strong>Hour 7-8:</strong> Use methods like propensity score matching to estimate the causal effect of an intervention (e.g., cover cropping) from observational data.</li>
@@ -276,19 +295,19 @@
 <li><strong>Hour 13-14:</strong> Handle confounding from spatial and temporal correlation in agricultural datasets.</li>
 <li><strong>Final Challenge:</strong> Use a causal inference framework to estimate the true effect of no-till agriculture on soil carbon from a large, observational farm database.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 61: Ensemble Methods for Uncertainty Quantification</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Discuss why a single point prediction is insufficient and the need for reliable prediction intervals.</li>
 <li><strong>Hour 3-4:</strong> Implement Deep Ensembles, where multiple neural networks are trained independently and their predictions are averaged.</li>
-<li><strong>Hour 5-6:</strong> Use the variance of the ensemble's predictions as a robust measure of model uncertainty.</li>
+<li><strong>Hour 5-6:</strong> Use the variance of the ensemble’s predictions as a robust measure of model uncertainty.</li>
 <li><strong>Hour 7-8:</strong> Implement Monte Carlo Dropout, a Bayesian approximation that can estimate uncertainty from a single model by using dropout at test time.</li>
 <li><strong>Hour 9-10:</strong> Build prediction intervals for a soil property prediction model using both deep ensembles and MC Dropout.</li>
-<li><strong>Hour 11-12:</strong> Calibrate the model's uncertainty estimates to ensure they are statistically reliable.</li>
+<li><strong>Hour 11-12:</strong> Calibrate the model’s uncertainty estimates to ensure they are statistically reliable.</li>
 <li><strong>Hour 13-14:</strong> Use the quantified uncertainty for risk assessment in decision support systems.</li>
 <li><strong>Final Challenge:</strong> Build and calibrate a deep ensemble to provide 95% prediction intervals for a soil nutrient prediction model.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 62: Active Learning for Optimal Sampling</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of active learning, where the model itself decides what data it needs to learn from.</li>
@@ -300,7 +319,7 @@
 <li><strong>Hour 13-14:</strong> Balance the cost of sampling with the expected information gain to create a budget-constrained sampling plan.</li>
 <li><strong>Final Challenge:</strong> Design an active learning workflow that iteratively suggests the next 10 optimal sampling locations to improve a soil carbon map.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 63: Multi-Task Learning for Soil Properties</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of Multi-Task Learning (MTL) and the benefits of learning correlated tasks together.</li>
@@ -312,7 +331,7 @@
 <li><strong>Hour 13-14:</strong> Use MTL to improve the performance on a data-scarce task by leveraging information from a related, data-rich task.</li>
 <li><strong>Final Challenge:</strong> Build a multi-task deep learning model that predicts 10 different soil properties simultaneously from spectral data.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 64: Reinforcement Learning for Management Optimization</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the framework of Reinforcement Learning (RL): agents, environments, states, actions, and rewards.</li>
@@ -324,7 +343,7 @@
 <li><strong>Hour 13-14:</strong> Address the challenges of delayed rewards and the credit assignment problem in long-term soil management.</li>
 <li><strong>Final Challenge:</strong> Train an RL agent to determine the optimal sequence of tillage and cover cropping over a 5-year period to maximize soil carbon.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 65: Gaussian Processes for Spatial Prediction</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Revisit geostatistics and introduce Gaussian Processes (GPs) as a probabilistic, non-parametric approach to regression.</li>
@@ -336,7 +355,7 @@
 <li><strong>Hour 13-14:</strong> Apply GPs to time-series data for sensor network interpolation and forecasting.</li>
 <li><strong>Final Challenge:</strong> Implement a scalable Gaussian Process model to create a soil organic carbon map with associated uncertainty for an entire county.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 66: Recurrent Networks for Microbial Succession</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the challenge of modeling time-series microbial community data (compositional, sparse, and dynamic).</li>
@@ -348,7 +367,7 @@
 <li><strong>Hour 13-14:</strong> Use the model to identify key driver species and understand the rules of community assembly.</li>
 <li><strong>Final Challenge:</strong> Develop an LSTM model that forecasts the succession of a soil microbial community after a fire.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 67: Convolutional Networks for Spectral Analysis</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Frame soil spectral analysis as a 1D signal processing problem suitable for Convolutional Neural Networks (CNNs).</li>
@@ -360,7 +379,7 @@
 <li><strong>Hour 13-14:</strong> Use techniques like saliency maps to visualize which wavelengths and spatial regions the CNN is focusing on.</li>
 <li><strong>Final Challenge:</strong> Build a spectral-spatial CNN to create a map of soil mineralogy from a hyperspectral image of an exposed soil profile.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 68: Diffusion Models for Soil Structure Generation</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of generative modeling for physical structures and the limitations of GANs and VAEs for this task.</li>
@@ -372,11 +391,11 @@
 <li><strong>Hour 13-14:</strong> Validate the physical realism of the generated structures by comparing their morphological properties to real micro-CT scans.</li>
 <li><strong>Final Challenge:</strong> Train a conditional diffusion model to generate realistic, 3D soil aggregate structures for different tillage systems.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 69: Mixture of Experts for Soil Type Specialization</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the "Mixture of Experts" (MoE) concept as a way to build highly specialized yet general models.</li>
-<li><strong>Hour 3-4:</strong> Understand the MoE architecture: a set of "expert" sub-models and a "gating network" that learns which expert to trust for a given input.</li>
+<li><strong>Hour 1-2:</strong> Introduce the “Mixture of Experts” (MoE) concept as a way to build highly specialized yet general models.</li>
+<li><strong>Hour 3-4:</strong> Understand the MoE architecture: a set of “expert” sub-models and a “gating network” that learns which expert to trust for a given input.</li>
 <li><strong>Hour 5-6:</strong> Implement a basic MoE model where each expert is a simple feed-forward network specialized for a specific soil type.</li>
 <li><strong>Hour 7-8:</strong> Train the gating network to learn a soft, probabilistic routing of inputs to the experts.</li>
 <li><strong>Hour 9-10:</strong> Apply an MoE to a global soil dataset, allowing the model to learn specialized representations for different pedological regimes.</li>
@@ -384,19 +403,19 @@
 <li><strong>Hour 13-14:</strong> Explore the sparse MoE architecture used in large language models for massively scaling the number of parameters.</li>
 <li><strong>Final Challenge:</strong> Build a Mixture of Experts model for spectral prediction, where the gating network routes spectra to experts specialized in organic, carbonate-rich, or iron-rich soils.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 70: Contrastive Learning for Soil Similarity</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of self-supervised representation learning and the limitations of supervised learning when labels are scarce.</li>
-<li><strong>Hour 3-4:</strong> Understand the core idea of contrastive learning: pulling "similar" samples together and pushing "dissimilar" samples apart in an embedding space.</li>
+<li><strong>Hour 3-4:</strong> Understand the core idea of contrastive learning: pulling “similar” samples together and pushing “dissimilar” samples apart in an embedding space.</li>
 <li><strong>Hour 5-6:</strong> Implement a Siamese network architecture for learning these representations.</li>
-<li><strong>Hour 7-8:</strong> Design data augmentation strategies to create "positive pairs" of similar soil data (e.g., two subsamples from the same horizon, or a spectrum with added noise).</li>
+<li><strong>Hour 7-8:</strong> Design data augmentation strategies to create “positive pairs” of similar soil data (e.g., two subsamples from the same horizon, or a spectrum with added noise).</li>
 <li><strong>Hour 9-10:</strong> Implement a contrastive loss function like InfoNCE or Triplet Loss.</li>
 <li><strong>Hour 11-12:</strong> Train a contrastive learning model on a large, unlabeled soil dataset to learn a meaningful embedding for soil similarity.</li>
 <li><strong>Hour 13-14:</strong> Evaluate the learned representations by using them as features for a downstream task with few labels.</li>
 <li><strong>Final Challenge:</strong> Use contrastive learning on a large, unlabeled spectral library to learn embeddings that can be used for few-shot classification of soil types.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 71: Neural Architecture Search for Soil Models</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce Neural Architecture Search (NAS) as the process of automating the design of neural networks.</li>
@@ -408,31 +427,31 @@
 <li><strong>Hour 13-14:</strong> Apply NAS to find an optimal CNN architecture for a spectral analysis task.</li>
 <li><strong>Final Challenge:</strong> Use a NAS framework to automatically design a neural network that achieves the best accuracy for predicting soil carbon while staying within a specified size limit for edge deployment.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 72: Federated Learning for Privacy-Preserving Training</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Review the fundamentals of Federated Learning (FL) and the need for privacy in agricultural data.</li>
 <li><strong>Hour 3-4:</strong> Implement the Federated Averaging (FedAvg) algorithm in a simulated environment.</li>
-<li><strong>Hour 5-6:</strong> Address the challenge of non-IID (Not Independent and Identically Distributed) data, where each farm's data distribution is different.</li>
+<li><strong>Hour 5-6:</strong> Address the challenge of non-IID (Not Independent and Identically Distributed) data, where each farm’s data distribution is different.</li>
 <li><strong>Hour 7-8:</strong> Implement algorithms like FedProx that are more robust to non-IID data.</li>
 <li><strong>Hour 9-10:</strong> Incorporate privacy-enhancing technologies like secure aggregation to prevent the server from seeing individual model updates.</li>
 <li><strong>Hour 11-12:</strong> Add differential privacy to the client-side training to provide formal privacy guarantees.</li>
 <li><strong>Hour 13-14:</strong> Design a complete, secure, and privacy-preserving FL system for a consortium of farms.</li>
 <li><strong>Final Challenge:</strong> Build and simulate a federated learning system to train a yield prediction model across 100 farms with non-IID data without centralizing the data.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 73: Knowledge Distillation for Model Compression</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of knowledge distillation: training a small "student" model to mimic a large, powerful "teacher" model.</li>
+<li><strong>Hour 1-2:</strong> Introduce the concept of knowledge distillation: training a small “student” model to mimic a large, powerful “teacher” model.</li>
 <li><strong>Hour 3-4:</strong> Understand the different types of knowledge that can be distilled, including the final predictions (logits) and intermediate feature representations.</li>
-<li><strong>Hour 5-6:</strong> Implement a basic response-based distillation, where the student's loss function includes a term for matching the teacher's soft labels.</li>
+<li><strong>Hour 5-6:</strong> Implement a basic response-based distillation, where the student’s loss function includes a term for matching the teacher’s soft labels.</li>
 <li><strong>Hour 7-8:</strong> Apply this technique to compress a large soil spectral model into a smaller one suitable for edge deployment.</li>
-<li><strong>Hour 9-10:</strong> Implement feature-based distillation, where the student is also trained to match the teacher's internal activation patterns.</li>
+<li><strong>Hour 9-10:</strong> Implement feature-based distillation, where the student is also trained to match the teacher’s internal activation patterns.</li>
 <li><strong>Hour 11-12:</strong> Explore self-distillation, where a model teaches itself to become more efficient.</li>
 <li><strong>Hour 13-14:</strong> Combine knowledge distillation with other compression techniques like pruning and quantization for maximum effect.</li>
 <li><strong>Final Challenge:</strong> Use knowledge distillation to compress a large ensemble of soil property prediction models into a single, fast, and accurate student model.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 74: Bayesian Neural Networks for Probabilistic Prediction</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Revisit uncertainty and contrast the deterministic weights of a standard neural network with the probabilistic weights of a Bayesian Neural Network (BNN).</li>
@@ -444,7 +463,7 @@
 <li><strong>Hour 13-14:</strong> Calibrate the uncertainty produced by the BNN to ensure it is reliable for decision-making.</li>
 <li><strong>Final Challenge:</strong> Develop a Bayesian neural network that provides calibrated confidence intervals for its soil carbon predictions.</li>
 </ul>
-<hr />
+<hr>
 <p><strong>Module 75: Symbolic Regression for Interpretable Models</strong></p>
 <ul>
 <li><strong>Hour 1-2:</strong> Introduce the concept of symbolic regression: searching for a simple mathematical formula that fits the data, rather than a black-box neural network.</li>
@@ -462,11 +481,11 @@
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
                             <a rel="prev" href="2.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                                <i class="fa fa-angle-left"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
                             <a rel="next prefetch" href="4.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <i class="fa fa-angle-right"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
                         <div style="clear: both"></div>
@@ -476,15 +495,21 @@
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
                     <a rel="prev" href="2.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                        <i class="fa fa-angle-left"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
                     <a rel="next prefetch" href="4.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <i class="fa fa-angle-right"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>
 
         </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -504,21 +529,21 @@
         </script>
 
 
-
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="elasticlunr.min.js"></script>
-        <script src="mark.min.js"></script>
-        <script src="searcher.js"></script>
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
-        <script src="clipboard.min.js"></script>
-        <script src="highlight.js"></script>
-        <script src="book.js"></script>
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>

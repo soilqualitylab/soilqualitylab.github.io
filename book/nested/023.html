@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Module 23 - Soil Quality Lab Foundation Models</title>
+        <title>Module 23 - Soil Quality Lab Reading List</title>
 
 
         <!-- Custom HTML head -->
@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="../favicon.svg">
-        <link rel="shortcut icon" href="../favicon.png">
-        <link rel="stylesheet" href="../css/variables.css">
-        <link rel="stylesheet" href="../css/general.css">
-        <link rel="stylesheet" href="../css/chrome.css">
-        <link rel="stylesheet" href="../css/print.css" media="print">
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="../fonts/fonts.css">
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="../highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="../tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="../ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-85998e7a.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc.js"></script>
+        <script src="../toc-5e6f98c8.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,102 +81,110 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Foundation Models</h1>
+                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
 
                     <div class="right-buttons">
                         <a href="../print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
                         <h1 id="module-23-data-synthesis-for-sparse-soil-measurements"><a class="header" href="#module-23-data-synthesis-for-sparse-soil-measurements"><strong>Module 23: Data Synthesis for Sparse Soil Measurements</strong></a></h1>
 <p>Build generative models to create synthetic training data for undersampled soil types. Implement physics-informed constraints to ensure realistic property combinations.</p>
 <p>The course objective is to build and validate sophisticated generative models that can create high-quality, synthetic training data for rare and undersampled soil types. Students will master techniques like Variational Autoencoders (VAEs) and Generative Adversarial Networks (GANs), with a critical focus on implementing physics-informed constraints to ensure the generated data is scientifically plausible and useful for downstream machine learning tasks.</p>
-<p>This is a highly advanced module in the <strong>Foundation Phase</strong> that directly addresses a fundamental limitation in soil science: data scarcity. Even with a "Global Soil Data Commons," some soil types will always be rare. This module provides the tools to intelligently augment our datasets, reducing model bias and improving performance on the long tail of soil diversity. The ability to generate realistic, constrained data is a powerful enabler for training robust foundation models that can generalize to all of Earth's soils, not just the common ones.</p>
-<hr />
+<p>This is a highly advanced module in the <strong>Foundation Phase</strong> that directly addresses a fundamental limitation in soil science: data scarcity. Even with a “Global Soil Data Commons,” some soil types will always be rare. This module provides the tools to intelligently augment our datasets, reducing model bias and improving performance on the long tail of soil diversity. The ability to generate realistic, constrained data is a powerful enabler for training robust foundation models that can generalize to all of Earth’s soils, not just the common ones.</p>
+<hr>
 <h3 id="hour-1-2-the-long-tail-of-soils-the-data-scarcity-problem-"><a class="header" href="#hour-1-2-the-long-tail-of-soils-the-data-scarcity-problem-"><strong>Hour 1-2: The Long Tail of Soils: The Data Scarcity Problem</strong> 🏜️</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
 <li>Quantify the problem of class imbalance in major soil databases.</li>
 <li>Differentiate between simple data augmentation and complex data synthesis.</li>
-<li>Understand the profound risk of generative models "hallucinating" scientifically impossible data.</li>
+<li>Understand the profound risk of generative models “hallucinating” scientifically impossible data.</li>
 </ul>
 <p><strong>Content:</strong></p>
 <ul>
@@ -177,7 +196,7 @@
 <li><strong>Synthesis</strong>: Creating entirely new, artificial data points that learn the underlying statistical distribution of a soil type.</li>
 </ul>
 </li>
-<li><strong>The Scientist's Oath for Generative Models</strong>: Our primary challenge is to ensure that synthetic data adheres to the laws of physics and chemistry. A model that generates a soil with 80% sand and a high Cation Exchange Capacity is not just wrong, it's dangerously misleading.</li>
+<li><strong>The Scientist’s Oath for Generative Models</strong>: Our primary challenge is to ensure that synthetic data adheres to the laws of physics and chemistry. A model that generates a soil with 80% sand and a high Cation Exchange Capacity is not just wrong, it’s dangerously misleading.</li>
 </ul>
 <p><strong>Data Exploration Lab:</strong></p>
 <ul>
@@ -189,7 +208,7 @@
 </ol>
 </li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-3-4-baseline-techniques-smote-and-its-limitations-"><a class="header" href="#hour-3-4-baseline-techniques-smote-and-its-limitations-"><strong>Hour 3-4: Baseline Techniques: SMOTE and its Limitations</strong> ➕</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
@@ -199,15 +218,15 @@
 </ul>
 <p><strong>Content:</strong></p>
 <ul>
-<li><strong>SMOTE: The Classic Approach</strong>: A widely used and important baseline algorithm. We'll walk through its simple, intuitive logic:
+<li><strong>SMOTE: The Classic Approach</strong>: A widely used and important baseline algorithm. We’ll walk through its simple, intuitive logic:
 <ol>
 <li>Pick a random sample from the minority class.</li>
 <li>Find its k-nearest neighbors.</li>
 <li>Pick one of the neighbors and create a new synthetic sample along the line segment connecting the two.</li>
 </ol>
 </li>
-<li><strong>The Linearity Assumption</strong>: SMOTE's weakness is that it interpolates in a linear fashion in the feature space. Soil properties often have highly non-linear relationships, meaning a point on the line between two valid samples may not itself be valid.</li>
-<li><strong>SMOTE's Progeny</strong>: A brief overview of more advanced variants like Borderline-SMOTE (which focuses on samples near the decision boundary) and ADASYN (which creates more samples for harder-to-learn examples).</li>
+<li><strong>The Linearity Assumption</strong>: SMOTE’s weakness is that it interpolates in a linear fashion in the feature space. Soil properties often have highly non-linear relationships, meaning a point on the line between two valid samples may not itself be valid.</li>
+<li><strong>SMOTE’s Progeny</strong>: A brief overview of more advanced variants like Borderline-SMOTE (which focuses on samples near the decision boundary) and ADASYN (which creates more samples for harder-to-learn examples).</li>
 </ul>
 <p><strong>Hands-on Lab:</strong></p>
 <ul>
@@ -216,20 +235,20 @@
 <li>Plot the original majority class, the original minority class, and the newly generated SMOTE samples.</li>
 <li>Discuss with the class: Do the synthetic samples look like they fall in plausible regions of the feature space?</li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-5-6-deep-generative-models-vaes-and-gans-"><a class="header" href="#hour-5-6-deep-generative-models-vaes-and-gans-"><strong>Hour 5-6: Deep Generative Models: VAEs and GANs</strong> 🤖</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
 <li>Understand the conceptual difference between discriminative and generative models.</li>
 <li>Learn the core architectures of Variational Autoencoders (VAEs) and Generative Adversarial Networks (GANs).</li>
-<li>Develop an intuition for how these models can "learn" and then "sample from" a complex data distribution.</li>
+<li>Develop an intuition for how these models can “learn” and then “sample from” a complex data distribution.</li>
 </ul>
 <p><strong>Content:</strong></p>
 <ul>
 <li><strong>Learning the Distribution</strong>: Unlike a classifier that just learns a boundary, a generative model learns the full, underlying probability distribution of the data.</li>
 <li><strong>Variational Autoencoders (VAEs)</strong>:
 <ul>
-<li>An <code>Encoder</code> network compresses the input data into a probabilistic "latent space."</li>
+<li>An <code>Encoder</code> network compresses the input data into a probabilistic “latent space.”</li>
 <li>A <code>Decoder</code> network learns to reconstruct the original data from a point sampled from this latent space.</li>
 <li>By sampling new points in the latent space, we can generate novel data.</li>
 </ul>
@@ -237,7 +256,7 @@
 <li><strong>Generative Adversarial Networks (GANs)</strong>: The famous two-player game:
 <ul>
 <li>A <code>Generator</code> network tries to create realistic-looking fake data from random noise.</li>
-<li>A <code>Discriminator</code> network tries to distinguish between real data and the generator's fakes.</li>
+<li>A <code>Discriminator</code> network tries to distinguish between real data and the generator’s fakes.</li>
 <li>Through competition, the generator becomes incredibly good at producing data that is indistinguishable from the real thing.</li>
 </ul>
 </li>
@@ -247,7 +266,7 @@
 <li>Students will interact with a pre-trained, state-of-the-art image GAN (e.g., StyleGAN on a web interface).</li>
 <li>They will generate synthetic images (e.g., faces, landscapes) and manipulate the latent space vectors to understand how the model has learned the underlying features of the data. This builds a powerful intuition before we apply the same ideas to abstract soil data.</li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-7-8-building-a-soil-vae-the-probabilistic-autoencoder-"><a class="header" href="#hour-7-8-building-a-soil-vae-the-probabilistic-autoencoder-"><strong>Hour 7-8: Building a Soil VAE: The Probabilistic Autoencoder</strong> 🧬</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
@@ -261,7 +280,7 @@
 <li><strong>The Loss Function</strong>:
 <ul>
 <li><strong>Reconstruction Loss</strong> (e.g., Mean Squared Error): Pushes the model to create accurate reconstructions.</li>
-<li><strong>KL Divergence Loss</strong>: Pushes the latent space to be a smooth, continuous, normal distribution. This is the "magic" that makes the latent space useful for generating novel, coherent samples.</li>
+<li><strong>KL Divergence Loss</strong>: Pushes the latent space to be a smooth, continuous, normal distribution. This is the “magic” that makes the latent space useful for generating novel, coherent samples.</li>
 </ul>
 </li>
 <li><strong>The Generative Process</strong>: After training, we only need the decoder. We sample a random vector from a standard normal distribution and pass it through the decoder network to generate a new, synthetic data point.</li>
@@ -273,11 +292,11 @@
 <ol>
 <li>Sample 500 random vectors from the latent space.</li>
 <li>Use the trained decoder to generate 500 new synthetic soil samples.</li>
-<li>Use <code>seaborn</code>'s <code>pairplot</code> to visually compare the distributions and correlations of the real data vs. the synthetic data.</li>
+<li>Use <code>seaborn</code>’s <code>pairplot</code> to visually compare the distributions and correlations of the real data vs. the synthetic data.</li>
 </ol>
 </li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-9-10-the-adversarial-approach-conditional-gans-"><a class="header" href="#hour-9-10-the-adversarial-approach-conditional-gans-"><strong>Hour 9-10: The Adversarial Approach: Conditional GANs</strong> 🎭</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
@@ -288,8 +307,8 @@
 <p><strong>Content:</strong></p>
 <ul>
 <li><strong>The GAN Training Loop</strong>: An iterative process where we alternate between training the discriminator and training the generator.</li>
-<li><strong>Improving Stability</strong>: GANs are notoriously hard to train. We'll discuss architectural improvements like Wasserstein GANs (WGANs) that use a different loss function to make training more stable.</li>
-<li><strong>Conditional GANs (cGANs)</strong>: This is the key innovation for our use case. We feed the class label (e.g., the soil type "Andisol") as an additional input to both the generator and the discriminator. This forces the generator to learn how to create realistic samples <em>conditioned on</em> that label. This gives us the control we need to augment specific rare classes.</li>
+<li><strong>Improving Stability</strong>: GANs are notoriously hard to train. We’ll discuss architectural improvements like Wasserstein GANs (WGANs) that use a different loss function to make training more stable.</li>
+<li><strong>Conditional GANs (cGANs)</strong>: This is the key innovation for our use case. We feed the class label (e.g., the soil type “Andisol”) as an additional input to both the generator and the discriminator. This forces the generator to learn how to create realistic samples <em>conditioned on</em> that label. This gives us the control we need to augment specific rare classes.</li>
 </ul>
 <p><strong>cGAN Implementation Lab:</strong></p>
 <ul>
@@ -298,13 +317,13 @@
 <li>After training, use the generator to specifically create 500 new samples for your chosen rare soil type.</li>
 <li>Compare the properties of these synthetic samples to the few real samples you have.</li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-11-12-the-reality-check-physics-informed-constraints-"><a class="header" href="#hour-11-12-the-reality-check-physics-informed-constraints-"><strong>Hour 11-12: The Reality Check: Physics-Informed Constraints</strong> ⚖️</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
 <li>Identify the key physical and chemical constraints that govern soil properties.</li>
-<li>Implement "hard" constraints using custom activation functions or post-processing.</li>
-<li>Implement "soft" constraints by adding a penalty term to the generative model's loss function.</li>
+<li>Implement “hard” constraints using custom activation functions or post-processing.</li>
+<li>Implement “soft” constraints by adding a penalty term to the generative model’s loss function.</li>
 </ul>
 <p><strong>Content:</strong></p>
 <ul>
@@ -325,29 +344,29 @@
 <p><strong>Physics-Informed Lab:</strong></p>
 <ul>
 <li>Take your cGAN from the previous lab.</li>
-<li>Modify the generator's final layer to use a <code>softmax</code> activation for the sand/silt/clay outputs.</li>
-<li>Add a custom penalty term to the generator's loss function that penalizes it for creating samples where <code>bulk_density</code> is greater than 2.0.</li>
+<li>Modify the generator’s final layer to use a <code>softmax</code> activation for the sand/silt/clay outputs.</li>
+<li>Add a custom penalty term to the generator’s loss function that penalizes it for creating samples where <code>bulk_density</code> is greater than 2.0.</li>
 <li>Re-train the model and show that the newly generated samples now respect both the texture sum and the bulk density constraint.</li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-13-14-is-it-real-validating-synthetic-data-"><a class="header" href="#hour-13-14-is-it-real-validating-synthetic-data-"><strong>Hour 13-14: Is it Real?: Validating Synthetic Data</strong> ✅</a></h3>
 <p><strong>Learning Objectives:</strong></p>
 <ul>
 <li>Implement a suite of qualitative and quantitative methods to evaluate the quality of synthetic data.</li>
-<li>Perform a "Train on Synthetic, Test on Real" (TSTR) validation.</li>
+<li>Perform a “Train on Synthetic, Test on Real” (TSTR) validation.</li>
 <li>Use a propensity score to measure the statistical similarity of real and synthetic datasets.</li>
 </ul>
 <p><strong>Content:</strong></p>
 <ul>
-<li><strong>You Can't Trust What You Don't Test</strong>: Generating data is easy; generating <em>good</em> data is hard. Validation is the most important step.</li>
-<li><strong>Qualitative "Sanity Checks"</strong>:
+<li><strong>You Can’t Trust What You Don’t Test</strong>: Generating data is easy; generating <em>good</em> data is hard. Validation is the most important step.</li>
+<li><strong>Qualitative “Sanity Checks”</strong>:
 <ul>
 <li><strong>Visual</strong>: Comparing distributions (histograms), correlations (pair plots), and PCA/UMAP projections of real vs. synthetic data.</li>
 </ul>
 </li>
-<li><strong>Quantitative "Turing Tests"</strong>:
+<li><strong>Quantitative “Turing Tests”</strong>:
 <ul>
-<li><strong>Propensity Score</strong>: Train a classifier to distinguish between real and synthetic data. If the classifier's accuracy is close to 50%, the synthetic data is statistically indistinguishable from the real data.</li>
+<li><strong>Propensity Score</strong>: Train a classifier to distinguish between real and synthetic data. If the classifier’s accuracy is close to 50%, the synthetic data is statistically indistinguishable from the real data.</li>
 <li><strong>Train on Synthetic, Test on Real (TSTR)</strong>: The gold standard. Can a model trained <em>only</em> on your synthetic data perform well on a held-out set of <em>real</em> data? If so, your generator has captured the essential features of the real data distribution.</li>
 </ul>
 </li>
@@ -363,14 +382,14 @@
 </ol>
 </li>
 </ul>
-<hr />
+<hr>
 <h3 id="hour-15-capstone-rescuing-the-andisols-"><a class="header" href="#hour-15-capstone-rescuing-the-andisols-"><strong>Hour 15: Capstone: Rescuing the Andisols</strong> 🏆</a></h3>
 <p><strong>Final Challenge:</strong>
 A critical project requires a machine learning model that can accurately classify Andisols (a rare soil type). The main dataset has thousands of samples of other soils but only 50 Andisols, leading to poor model performance. Your mission is to build a complete data synthesis pipeline to create a high-quality, augmented dataset.</p>
 <p><strong>Your Mission:</strong></p>
 <ol>
 <li><strong>Build the Generator</strong>: Construct a <strong>Conditional Variational Autoencoder (CVAE)</strong>. It must be conditioned on soil type, so you can specifically request it to generate Andisols.</li>
-<li><strong>Inject Domain Knowledge</strong>: The model's architecture and loss function <em>must</em> enforce at least two known constraints about Andisols:
+<li><strong>Inject Domain Knowledge</strong>: The model’s architecture and loss function <em>must</em> enforce at least two known constraints about Andisols:
 <ul>
 <li><strong>Hard Constraint</strong>: Texture (sand/silt/clay) must sum to 100%.</li>
 <li><strong>Soft Constraint</strong>: A physics-informed loss term that encourages the model to generate samples with low bulk density (a known property of Andisols).</li>
@@ -405,11 +424,11 @@ A critical project requires a machine learning model that can accurately classif
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
                             <a rel="prev" href="../nested/022.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                                <i class="fa fa-angle-left"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
                             <a rel="next prefetch" href="../nested/024.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <i class="fa fa-angle-right"></i>
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                             </a>
 
                         <div style="clear: both"></div>
@@ -419,15 +438,21 @@ A critical project requires a machine learning model that can accurately classif
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
                     <a rel="prev" href="../nested/022.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                        <i class="fa fa-angle-left"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
                     <a rel="next prefetch" href="../nested/024.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <i class="fa fa-angle-right"></i>
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
                     </a>
             </nav>
 
         </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
         <!-- Livereload script (if served using the cli tool) -->
         <script>
@@ -447,21 +472,21 @@ A critical project requires a machine learning model that can accurately classif
         </script>
 
 
-
         <script>
             window.playground_copyable = true;
         </script>
 
 
-        <script src="../elasticlunr.min.js"></script>
-        <script src="../mark.min.js"></script>
-        <script src="../searcher.js"></script>
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
 
-        <script src="../clipboard.min.js"></script>
-        <script src="../highlight.js"></script>
-        <script src="../book.js"></script>
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>

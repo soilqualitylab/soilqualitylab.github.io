@@ -1,6 +1,5 @@
 [book]
 authors = ["MarkBruns"]
 language = "en"
-multilingual = false
 src = "src"
-title = "Soil Quality Lab Foundation Models"
+title = "Soil Quality Lab Reading List"

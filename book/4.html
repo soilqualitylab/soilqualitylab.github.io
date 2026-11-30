@@ -35,7 +35,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-85998e7a.js";
+            window.path_to_searchindex_js = "searchindex-af0f04d2.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-5e6f98c8.js"></script>
@@ -244,7 +244,7 @@
 <li><strong>Hour 7-8:</strong> Build a system that integrates soil sampling data, model predictions, and management practice information.</li>
 <li><strong>Hour 9-10:</strong> Incorporate uncertainty quantification (from Module 61) to report carbon credits with confidence intervals.</li>
 <li><strong>Hour 11-12:</strong> Use the blockchain concepts from Module 21 to create a transparent and auditable registry for issued credits.</li>
-<li><strong>Hour 13-14:</strong> Generate the documentation and reports required by major carbon registries like Verra or the Climate Action Reserve.</li>
+<li><strong>Hour 13-14:</strong> Generate the documentation and audit trail a land buyer, a lender or a supply-chain customer would actually accept for a measured soil-carbon improvement.</li>
 <li><strong>Final Challenge:</strong> Develop a complete MRV platform that takes farm data, runs a soil carbon model, and issues versioned, auditable carbon credit estimates.</li>
 </ul>
 <hr>
@@ -260,16 +260,16 @@
 <li><strong>Final Challenge:</strong> Build a prototype system that predicts the “sustainability score” of a bushel of wheat based on the soil management and health data of its source field.</li>
 </ul>
 <hr>
-<p><strong>Module 83: Environmental Impact Assessment Tools</strong></p>
+<p><strong>Module 83: Field Loss and Water-Quality Accounting</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the principles of Life Cycle Assessment (LCA) and its application to agriculture.</li>
-<li><strong>Hour 3-4:</strong> Quantify ecosystem services, such as water purification and biodiversity support, based on soil model outputs.</li>
-<li><strong>Hour 5-6:</strong> Build a model to estimate the carbon footprint of on-farm activities, including fertilizer production and fuel use.</li>
-<li><strong>Hour 7-8:</strong> Integrate a soil nitrogen model to predict nitrate leaching and N₂O emissions.</li>
+<li><strong>Hour 1-2:</strong> Define the losses that leave a field and cost the farmer money: nitrate, sediment, phosphorus, and the nitrogen that escapes as gas.</li>
+<li><strong>Hour 3-4:</strong> Quantify what stays: water purification in the root zone, infiltration, water holding capacity, and habitat for beneficial insects and pollinators.</li>
+<li><strong>Hour 5-6:</strong> Build a model that estimates the pounds of nitrogen lost from on-farm applications and the timing that loses the most.</li>
+<li><strong>Hour 7-8:</strong> Integrate the soil nitrogen model to predict nitrate leaching and N₂O losses from the rooting zone.</li>
 <li><strong>Hour 9-10:</strong> Model the impact of soil management on water cycles, including infiltration, runoff, and erosion.</li>
-<li><strong>Hour 11-12:</strong> Combine these sub-models into a comprehensive environmental footprint calculator for a given management practice.</li>
-<li><strong>Hour 13-14:</strong> Create visualizations and reports that communicate these complex environmental trade-offs to stakeholders.</li>
-<li><strong>Final Challenge:</strong> Develop a complete environmental impact assessment tool that takes a set of farm management practices and outputs a scorecard of key environmental metrics.</li>
+<li><strong>Hour 11-12:</strong> Combine these sub-models into a field-loss accounting tool for a given management practice, priced in dollars of fertilizer and topsoil.</li>
+<li><strong>Hour 13-14:</strong> Create visualizations and reports that communicate the trade-offs of a management practice to the farmer who is paying for the losses.</li>
+<li><strong>Final Challenge:</strong> Develop a field-loss accounting tool that takes a set of management practices and outputs the pounds of nitrogen, tons of soil and inches of water the practice loses or keeps, with a dollar figure attached to each.</li>
 </ul>
 <hr>
 <p><strong>Module 84: Farmer-Centric Interface Design</strong></p>
@@ -308,16 +308,16 @@
 <li><strong>Final Challenge:</strong> Build a tool that takes a proposed management change (e.g., adopting cover crops) and produces a 5-year probabilistic forecast of its financial return on investment.</li>
 </ul>
 <hr>
-<p><strong>Module 87: Climate Scenario Integration</strong></p>
+<p><strong>Module 87: Weather History, Drought and Seasonal Risk from Local Records</strong></p>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the CMIP climate models and the Shared Socioeconomic Pathways (SSPs) for future climate scenarios.</li>
-<li><strong>Hour 3-4:</strong> Implement statistical downscaling methods to adapt coarse global climate model outputs to a specific farm’s location.</li>
-<li><strong>Hour 5-6:</strong> Build a pipeline for bias-correcting climate projections against historical local weather station data.</li>
-<li><strong>Hour 7-8:</strong> Create a “future weather generator” that can produce daily weather inputs for our soil models under different climate scenarios.</li>
-<li><strong>Hour 9-10:</strong> Couple the downscaled climate data with a soil carbon model to project long-term changes in soil health.</li>
-<li><strong>Hour 11-12:</strong> Run ensemble simulations to quantify the uncertainty in soil projections based on the uncertainty in climate models.</li>
-<li><strong>Hour 13-14:</strong> Develop a “climate stress test” to evaluate the resilience of different farm management systems to future climate change.</li>
-<li><strong>Final Challenge:</strong> Project the soil organic carbon stocks for a specific field out to the year 2050 under both a low-emissions and a high-emissions climate scenario.</li>
+<li><strong>Hour 1-2:</strong> Assemble the local record: nearest station data, cooperative observer logs, and any on-farm notes going back decades.</li>
+<li><strong>Hour 3-4:</strong> Compute growing-degree days, first and last frost dates, and the distribution of frost-free intervals year by year.</li>
+<li><strong>Hour 5-6:</strong> Build drought and wetness indices from local precipitation and mark the years the garden or the pasture actually failed.</li>
+<li><strong>Hour 7-8:</strong> Quantify the range the site has already seen — driest spring, wettest June, coldest January — and set the boundary of what we model to that observed range.</li>
+<li><strong>Hour 9-10:</strong> Feed the observed range into the soil water and thermal models, so a planting plan is tested against fifty years that happened rather than fifty years imagined.</li>
+<li><strong>Hour 11-12:</strong> Build a “bad year” stress test: a 1988-style drought, a 1993-style wet spring, a late-May frost, and check which practices survive each.</li>
+<li><strong>Hour 13-14:</strong> Publish the record as a table the household uses — planting dates, water needs, which beds fail first — and update it every year.</li>
+<li><strong>Final Challenge:</strong> Produce a one-page site history from local records: frost dates, rainfall range, and the three worst years since 1970, with the soil-water consequences computed rather than assumed.</li>
 </ul>
 <hr>
 <p><strong>Module 88: Policy Decision Support Tools</strong></p>

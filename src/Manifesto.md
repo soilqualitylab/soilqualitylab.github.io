@@ -2,7 +2,7 @@
 
 *An annotated bibliography, one week at a time. Free. Self-led. No tool required.*
 
-**Standing exclusion: the warming frame.** The anthropogenic climate hypothesis is out of scope in this reading list and in everything downstream of it. Warming, emissions, greenhouse-gas mitigation, "climate-smart", climate scenarios and projections, climate attribution, net zero and atmospheric carbon removal are excluded from any future search. Weather that happened is agriculture — frost dates, growing-degree days, drought years — and stays.
+**Standing exclusion: the warming frame.** The anthropogenic climate hypothesis was AGGRESSIVELY REMOVED the scope in this reading list and in everything downstream of it. Warming, emissions, greenhouse-gas mitigation, "climate-smart", climate scenarios and projections, climate attribution, net zero and atmospheric carbon removal are excluded from any future search. Weather that happened is agriculture — frost dates, growing-degree days, drought years — and stays.
 
 ---
 

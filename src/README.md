@@ -2,11 +2,13 @@
 
 *We describe the motivation for our [curated portfolio of 100 Soil Quality Foundation Model Concepts](#table-2-curated-portfolio-of-100-soil-quality-foundation-model-concepts) that we are developing to revolutionize soil science and enable planetary-scale restoration.*
 
+**Scope note, 2026-11-30.** This book is about soil as material and as life: carbon as substrate, structure, food and capital, measured on real ground. The anthropogenic-warming hypothesis is out of scope here, permanently. Carbon sequestered as life is worth more than carbon sequestered as accounting, and neither this book nor the laboratory that keeps it will argue a warming case, model an emissions scenario, or dress soil work in climate-policy language. Weather that happened — frost dates, growing-degree days, drought years, station records — is agriculture, and it stays.
+
 The prevailing narrative of artificial intelligence in environmental science has focused on climate modeling and ecosystem monitoring from above. Yet beneath our feet lies the most critical and complex frontier for AI-driven discovery: soil—the living skin of our planet that regulates carbon cycles, supports all terrestrial life, and determines the fate of human civilization. This report posits that the next transformative application of foundation models lies in understanding, predicting, and ultimately engineering soil systems. The emergence of these Soil Quality Foundation Models (SQFMs) represents a paradigm shift from reactive soil management to predictive soil engineering, enabling humanity to transform degraded lands into productive ecosystems and reverse millennia of soil destruction.
 
 This analysis identifies four key domains essential for this transformation: **Soil Microbiome & Molecular Dynamics**, where models navigate the incomprehensible complexity of soil's living matrix; **Soil Physics & Structure**, where they predict the three-dimensional architecture that governs water, air, and root movement; **Soil Chemistry & Mineralogy**, where they unravel the biogeochemical cycles that sustain life; and **Ecosystem & Landscape Processes**, where they forecast how local interventions cascade into regional transformations. A fifth critical domain, **Laboratory & Sensing Integration**, bridges the gap between precise measurements and field-scale applications.
 
-To realize this vision, this report presents a curated portfolio of 100 high-impact foundation model concepts, each designed to address specific bottlenecks in soil restoration and carbon sequestration. However, success hinges on overcoming the primary challenge: the fragmentation and scarcity of comprehensive soil data. The core strategic recommendation is therefore a coordinated global effort to build open "Soil Data Commons" that integrate laboratory analyses, field measurements, and remote sensing into unified training datasets. This initiative, coupled with a strategy that creates virtuous cycles between computational modeling and field experimentation, forms the critical path to unlocking soil's potential as both a carbon sink and the foundation for expanding Earth's habitable and productive lands.
+To realize this vision, this report presents a curated portfolio of 100 high-impact foundation model concepts, each designed to address specific bottlenecks in soil restoration and carbon sequestration. However, success hinges on overcoming the primary challenge: the fragmentation and scarcity of comprehensive soil data. The core strategic recommendation is therefore a coordinated global effort to build open "Soil Data Commons" that integrate laboratory analyses, field measurements, and remote sensing into unified training datasets. This initiative, coupled with a strategy that creates virtuous cycles between computational modeling and field experimentation, forms the critical path to unlocking soil's potential as living carbon capital and the foundation for expanding Earth's habitable and productive lands.
 
 ---
 
@@ -513,7 +515,7 @@ This model predicts soil carbon accumulation and nutrient cycling under differen
 Training requires root biomass measurements to depth, soil carbon fractionation, and monitoring under different grazing intensities. The Konza Prairie LTER has extensive data but global grassland coverage is poor. New efforts should use minirhizotrons for continuous root monitoring with isotopic labeling to track root carbon inputs.
 
 ### **72. PeatAccumulation**
-This model forecasts peat formation rates and carbon storage in wetlands, predicting responses to drainage and climate change. It learns controls on decomposition versus accumulation under waterlogged conditions.
+This model forecasts peat formation rates and carbon storage in wetlands, predicting responses to drainage, water table and management. It learns controls on decomposition versus accumulation under waterlogged conditions.
 
 The model needs peat core dating, bulk density profiles, and carbon accumulation rates from different wetland types. The International Peat Society has some data but tropical peatlands are understudied. Future strategies should use ground-penetrating radar for peat depth mapping with multi-proxy analysis of cores.
 
@@ -693,13 +695,13 @@ Institutional changes needed include: joint appointments across departments; tea
 
 ### **4.2 Priority Implementation Roadmap**
 
-Given resource constraints, not all 100 models can be developed simultaneously. Priority should focus on models that: (1) Address existential challenges (climate change, food security, land degradation); (2) Have sufficient existing data for initial training; (3) Enable development of other models through data generation; (4) Demonstrate clear paths to practical application.
+Given resource constraints, not all 100 models can be developed simultaneously. Priority should focus on models that: (1) Address existential challenges (food security, land degradation, water supply); (2) Have sufficient existing data for initial training; (3) Enable development of other models through data generation; (4) Demonstrate clear paths to practical application.
 
 **Phase 1 (Years 1-3): Foundation Building**
 - Establish Global Soil Data Commons infrastructure
 - Develop spectroscopic models (#86-89) that generate data for other models
 - Create microbiome function predictors (#1-5) leveraging existing sequences
-- Build carbon sequestration optimizer (#66) for climate mitigation
+- Build carbon sequestration optimizer (#66) to turn free carbon into productive soil
 
 **Phase 2 (Years 3-5): Capability Expansion**
 - Deploy physical structure models (#26-30) using accumulating CT data
@@ -735,7 +737,7 @@ Progress must be measured against concrete objectives that demonstrate model val
 - Integration into decision support tools for practitioners
 - Adoption in policy frameworks for soil management
 
-Validation must occur across scales from laboratory to landscape and across timescales from days to decades. Long-term experiments provide gold-standard validation but are slow. Proxy validation using space-for-time substitution, historical reconstruction, and paleo-records can accelerate assessment. Model intercomparison projects, similar to climate model CMIPs, should benchmark different approaches.
+Validation must occur across scales from laboratory to landscape and across timescales from days to decades. Long-term experiments provide gold-standard validation but are slow. Proxy validation using space-for-time substitution, historical reconstruction, and paleo-records can accelerate assessment. Model intercomparison projects — same data, different models, one scoreboard — should benchmark different approaches.
 
 ---
 
@@ -743,7 +745,7 @@ Validation must occur across scales from laboratory to landscape and across time
 
 The development of Soil Quality Foundation Models represents far more than an incremental advance in agricultural technology or environmental monitoring. These models offer humanity the capability to understand, predict, and ultimately engineer the fundamental substrate that supports terrestrial life. We stand at a unique historical moment where the convergence of high-throughput sensing, massive computational power, and advanced machine learning can unlock the regenerative potential of Earth's soil.
 
-The portfolio of 100 models presented here spans the full hierarchy of soil system complexity—from molecular interactions on clay surfaces to continental-scale carbon dynamics. Each model addresses specific bottlenecks that currently limit our ability to restore degraded lands and enhance soil's capacity to mitigate climate change. Together, they form an integrated intelligence system that can guide humanity's effort to rebuild soil health at planetary scale.
+The portfolio of 100 models presented here spans the full hierarchy of soil system complexity—from molecular interactions on clay surfaces to continental-scale carbon dynamics. Each model addresses specific bottlenecks that currently limit our ability to restore degraded lands and put more carbon into productive land. Together, they form an integrated intelligence system that can guide humanity's effort to rebuild soil health at planetary scale.
 
 Yet the path forward requires more than technical innovation. The primary challenges are institutional and infrastructural. Soil data remains fragmented across thousands of organizations using incompatible methods. Disciplinary boundaries separate soil scientists who understand processes from data scientists who can build models. Short-term thinking prioritizes immediate agricultural productivity over long-term soil building.
 

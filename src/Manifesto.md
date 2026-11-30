@@ -1,6 +1,8 @@
-# 52 weeks: mycoremediation, soil ecosystems and perennial systems for USDA zones 3–5
+# 52 weeks: mycoremediation, soil ecosystems and perennial systems
 
 *An annotated bibliography, one week at a time. Free. Self-led. No tool required.*
+
+**Standing exclusion: the warming frame.** The anthropogenic climate hypothesis is out of scope in this reading list and in everything downstream of it. Warming, emissions, greenhouse-gas mitigation, "climate-smart", climate scenarios and projections, climate attribution, net zero and atmospheric carbon removal are excluded from any future search. Weather that happened is agriculture — frost dates, growing-degree days, drought years — and stays.
 
 ---
 
@@ -598,9 +600,6 @@
 - **Soil microaggregate bacterial communities following  Amynthas tokioensis  and  Amynthas agrestis  earthworm co-invasion.** West JR et al., 2023. bioRxiv (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.1101/2023.05.19.541528>  
   From the abstract: We aimed to determine the effects of  A. activity support previous work indicating enhanced decomposition and incorporation of soil litter, but future work could focus on long-term fate of microaggregate-protected
 
-- **Climate-driven distribution shifts of invasive earthworm species in a river basin affected by mining tailings.** Mota FMM et al., 2025. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-6056861/v1>  
-  From the abstract: Here, we used ecological niche models to predict the future distribution of five invasive earthworm species (Amynthas corticis, Amynthas gracilis, Dichogaster bolaui, Polypheretima elongata, and Pontoscolex corethrurus) within the Doce River Basin (DRB), Brazil. Ecological restoration efforts, alongside the integration of environmental monitoring and ecological modeling, are crucial for mitigating biodiversity loss…
-
 - **Length-wright relationships of invasive exotic earthworms in the Huron Mountains forests, Michigan.** CHEN X et al., 2025. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-5620138/v1>  
   From the abstract: In this study, an earthworm survey was conducted in the Huron Mountains of Michigan's Upper Peninsula. This study provided valuable insights into the biological characteristics of invasive exotic earthworms and their potential impacts on North American forest
 
@@ -634,9 +633,6 @@
 
 - **Ecological adaptation of earthworms for coping with plant polyphenols, heavy metals, and microplastics in the soil: A review.** Gudeta K et al., 2023. Heliyon (open-access review; 2.5 h). <https://doi.org/10.1016/j.heliyon.2023.e14572>  
   From the abstract: This review paper aimed to compile scientific facts on how earthworms cope with the effect of HMs, microplastics, and plant polyphenols so that vermiremediation could be widely applied for well-being of the soil ecosystem by environmentalists. As a potential organism for application in ecotoxicology, it is recommended to propagate earthworms in agricultural fields; isolate, and culture enormously in industry, and…
-
-- **Potential Impacts of Climate Change on the Toxicity of Pesticides towards Earthworms.** Kaka H et al., 2021. Journal of toxicology (open-access review; 2.5 h). <https://doi.org/10.1155/2021/8527991>  
-  From the abstract: This review examined one of the effects of climate change that has only recently received attention, i.e., climate change impacts on the distribution and toxicity of chemical contaminants in the environment. Climate change variables, especially temperature and soil moisture, significantly affect the bioavailability of pesticides in the soil and the growth and reproduction of earthworm
 
 ---
 
@@ -701,14 +697,8 @@
 - **Ozonation as a Scalable Method to Tune Biochar Cation Exchange Capacity and pH for Amending Alkaline Sandy Soils.** Albar B et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-8691776/v1>  
   From the abstract: Here, we investigate ozonation as a scalable post-treatment strategy to tune the CEC and pH of biochar produced from date palm fronds, a major organic waste stream in the Middle East. Therefore, these results establish ozonation as a sustainable method for tuning biochar properties for amending alkaline sandy soils, with implications for desert rehabilitation, urban greening, food production, and carbon…
 
-- **Silicon-Modified Biochar in Sustainable and Climate-Resilient Agroecosystems.** Dziągwa-Becker M et al., 2026. Preprints.org (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.20944/preprints202611.1726.v1>  
-  From the abstract: This review examines four production routes: direct pyrolysis of silicon-rich biomass, pre-pyrolysis modification, co-pyrolysis with silicon-rich feedstocks, and post-pyrolysis modification. Overall, total silicon content alone is a poor predictor of performance; silicon speciation, accessibility and release kinetics govern its effective transfer from biochar to the soil–plant
-
 - **Applications and mechanisms of biochar-mycorrhizal synergies in agriculture based on systematic review.** Setyawan HY et al., 2026. PeerJ (open-access review; 2.5 h). <https://doi.org/10.7717/peerj.21336>  
   From the abstract: Their combined application has shown synergistic effects; however, key gaps in our understanding remain. Collaboration among stakeholders is essential to ensure the scalability and adoption of these technologies, positioning BC-AMF systems as ecologically sustainable alternatives that can support resilient agricultural production while reducing dependence on conventional chemical
-
-- **Biochar: A Sustainable Solution for Mitigating Greenhouse Gas Emissions and Enhancing Soil Productivity-A Review.** Adekiya AO et al., 2026. Scientifica (open-access review; 2.5 h). <https://doi.org/10.1155/sci5/5690423>  
-  From the abstract: We conducted a comprehensive review by sourcing reputable academic research from various search engines, focusing on terms such as biochar, methane (CH4), carbon dioxide (CO2), nitrous oxide (N2O), GHG, soil organic carbon, agricultural land and cropland. However, further research and widespread adoption of biochar use are imperative to fully realize its global
 
 ### Week 28 · 2027-07-12 · Drought, mycorrhiza and the soil microbiome
 
@@ -731,9 +721,6 @@
 
 - **Microbial Biostimulants for Drought Resilience in Plants: Mechanisms, Plant-Microbiome Interactions, and Sustainable Agricultural Applications.** Rezaee Danesh Y et al., 2026. Plants (Basel, Switzerland) (open-access review; 2.5 h). <https://doi.org/10.3390/plants15193022>  
   From the abstract: This review explores the mechanisms by which microbial biostimulants, including beneficial bacteria and fungi, confer drought tolerance in plants. This review aims to provide a comprehensive understanding of the interactions between microbial biostimulants and plants under drought stress, and to highlight future research directions for optimizing their use in sustainable
-
-- **A systematic review on soil microbial shifts under drought stress: a climate-smart agriculture perspective.** Ramatsitsi N et al., 2026. FEMS microbiology ecology (open-access review; 2.5 h). <https://doi.org/10.1093/femsec/fiag044>  
-  From the abstract: With an emphasis on improving their usefulness in climate-smart agriculture (CSA), we reviewed how soil bacteria and fungi tolerate drought stress and improve plant development under water shortage conditions. Accordingly, this remarkable synergy between microbes and plants could help forecast how agroecosystems would function in the face of climate
 
 ---
 
@@ -832,9 +819,6 @@
 - **Rank-based deep learning from citizen-science data to model plant communities.** Brun P et al., 2023. bioRxiv (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.1101/2023.05.30.542843>  
   From the abstract: We show that recasting multispecies distribution modeling as a ranking problem allows analyzing ubiquitous citizen-science observations with unprecedented efficiency. Given their skill and their versatility, multispecies DNNs can refine our understanding of the distribution of plants and well-sampled taxa in
 
-- **Effects of Plant Decomposition and Soil Respiration on CO2 in the Atmosphere via Global Temperature Changes.** Nishioka M. et al., 2024. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-3873594/v1>  
-  From the abstract: A good correlation was found between the CO 2 growth rate (ppm/year) and satellite-based global temperature, as shown in Figure 1 (see Introduction) in our recent paper. The impact of CO 2 emissions from fossil fuel combustion on global warming is extremely
-
 - **Citizen science powers wetland restoration.** Cui S et al., 2026. Environmental science and ecotechnology (open-access review; 2.5 h). <https://doi.org/10.1016/j.ese.2026.100656>  
   From the abstract: In this Perspective, we assess 120 restoration project sites worldwide and find that citizen science is currently integrated into fewer than 20 % of projects even in high-activity regions like Europe, leaving significant social and geographic potential untapped. Systematically integrating public participation into restoration practice is therefore essential for closing critical monitoring gaps and ensuring the…
 
@@ -910,9 +894,6 @@
 - **Early ecological succession and functional persistence of chemolithoautotrophic bacterial communities of mine tailings.** Vazquez-Hernandez L et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-8991199/v1>  
   From the abstract: This study compared the bacterial community diversity in mine tailings of different ages (1.5 and 5 years) from Durango, Mexico. Early ecological succession at the bacterial genus level was evident, primarily involving  Sulfurifustis  ,  Nocardioides  , and  Kribella 
 
-- **Climate refugia and tailings-impacted areas: a spatial framework for prioritizing conservation and restoration of native bees in the Rio Doce watershed.** Dickinson B et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-9818070/v1>  
-  From the abstract: Here, we modeled climate suitable area for 48 native bee species and assessed changes in predicted richness, community composition, species‑level responses, and overlap with the tailings‑affected zone under baseline and future climate scenarios. These findings suggest that climate change selectively reduces suitability for native bees in a watershed threatened by post‑disaster degradation and provide a spatial…
-
 - **Resilience Beyond Extraction: A Critical Review of Post-Mining Land Use and Restoration Policies in Zimbabwe.** Gwatidzo KT. et al., 2025. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-7816566/v1>  
   From the abstract: This paper critically reviews the legal, policy, and institutional frameworks governing post-mining land use and rehabilitation in Zimbabwe, with a focus on their effectiveness, inclusivity, and enforcement. Ultimately, restoring ecological integrity and socio-economic utility to post-mining landscapes is not just an environmental imperative but a test of Zimbabwe’s commitment to inclusive and sustainable…
 
@@ -974,9 +955,6 @@
 
 - **Microbiome-guided rhizosphere engineering for sustainable remediation of agricultural soil contaminants.** Arunkumar P. et al., 2026. Frontiers in microbiology (open-access review; 2.5 h). <https://doi.org/10.3389/fmicb.2026.1994433>  
   From the abstract: Rhizosphere engineering, the deliberate manipulation of root-associated microbial communities, is widely proposed as the alternative, but the literature reports laboratory, pot and field results in a single register, so a reader cannot easily tell which approaches are deployable. We identify the measurements that would move an approach from one tier to the next, and argue that the principal deficit in this field is…
-
-- **Rhizosphere microbiome engineering with PGPR to combat soil-mediated climate change.** Longhinos NB et al., 2026. Frontiers in microbiology (open-access review; 2.5 h). <https://doi.org/10.3389/fmicb.2026.1880722>  
-  From the abstract: This review provides a comprehensive synthesis of the multifaceted role of plant growth-promoting rhizobacteria (PGPR) as "rhizosphere architects," bridging global biogeochemical cycles with intricate molecular and digital interventions. By discussing the translational hurdles of microbial competition and regulatory frameworks, this synthesis underscores how the fusion of microbial ecology and digital agriculture…
 
 ### Week 38 · 2027-09-20 · Mycorrhizal fungi and networks
 
@@ -1259,9 +1237,6 @@
 - **Response of soil organic carbon to revegetation, engineering measures and extreme rainfall-triggered erosion in an agricultural watershed in the loess tableland–gully region of China.** Li J et al., 2025. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-7505603/v1>  
   From the abstract: We aim to study the effects of revegetation, engineering measures and heavy rainstorm–induced erosion on SOC in the different topography. Conclusions Engineering measures and vegetation measures can increase organic carbon, while erosion leads to a decrease in organic
 
-- **How to measure, report and verify soil carbon change to realize the potential of soil carbon sequestration for atmospheric greenhouse gas removal.** Smith P et al., 2020. Global change biology (open-access review; 2.5 h). <https://doi.org/10.1111/gcb.14815>  
-  From the abstract: In this paper, we review methods and challenges of measuring SOC change directly in soils, before examining some recent novel developments that show promise for quantifying SOC. In the final section, we bring together the various components described in this review, to describe a new vision for a global framework for MRV of SOC change, to support national and international initiatives seeking to effect change in the…
-
 - **Productivity-based sampling for field-scale soil organic carbon mapping: from regional models to carbon farming needs.** Pejović M et al., 2026. Environmental monitoring and assessment (open-access article; 1.5 h). <https://doi.org/10.1007/s10661-026-15793-1>  
   From the abstract: This study evaluates an innovative field-scale targeted sampling strategy within a regional hybrid spatial prediction model that combines machine learning and geostatistics. The results demonstrate that integrating regional models with productivity-based targeted sampling can substantially improve field-scale SOC prediction while avoiding the risks of misleading assessments associated with unfavorable sampling…
 
@@ -1353,9 +1328,6 @@
 - **Informal green spaces as a strategic opportunity for urban rewilding in densely built environments.** Tan L et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-11440823/v1>  
   From the abstract: In this study, the potential of Informal Green Spaces (IGS) is investigated as strategic rewilding opportunities. These findings open new avenues for urban rewilding in densely built environments, with the potential to support urban regeneration while making cities wilder and more
 
-- **Projecting potential distribution patterns of five Poaceae species for ecological restoration under climate change scenarios using Biomod2.** Chen M et al., 2026. Authorea Preprints (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.22541/authorea.15008107/v1>  
-  From the abstract: This study selected 5 commonly used Poaceae species for ecological restoration (Elymus breviaristatus, Elymus sibiricus, Kengyilia rigidula, Kengyilia thoroldiana, and Puccinellia tenuiflora). This study provides a scientific basis and actionable recommendations for the sustainable management of artificial grassland under
-
 - **Trajectory and global trends in two decades of scientific research on ecological restoration, natural regenerations, and forest recovery: a bibliometric synthesis.** Rafael NV et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-11078303/v1>  
   From the abstract: This study conducted a longitudinal bibliometric analysis (2005–2025) of 18,582 documents from the Web of Science Core Collection to assess the intellectual structure and project the frontiers of ecosystem restoration globally. This study clarifies the state of the art in the field and provides strategic guidelines to align academic research with global goals for climate resilience and the conservation of…
 
@@ -1411,3 +1383,22 @@ Read this before week one. The list is honest about being a machine's first pass
 
 That halves it three ways: fewer items written out (the expensive part), fewer and lighter API calls, and no candidate dumps in the conversation.
 
+---
+
+## Struck at Mark's instruction, 2026-11-30: the anthropogenic-warming frame
+
+Removed from the week lists because the framing, not the subject, was the warming hypothesis:
+greenhouse-gas mitigation, climate-smart positioning, climate scenarios and projections,
+"climate-driven" attribution, and atmospheric carbon removal. Listed rather than deleted so the
+count stays visible.
+
+- **Climate-driven distribution shifts of invasive earthworm species in a river basin affected by mining tailings.** Mota FMM et al., 2025. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-6056861/v1>
+- **Potential Impacts of Climate Change on the Toxicity of Pesticides towards Earthworms.** Kaka H et al., 2021. Journal of toxicology (open-access review; 2.5 h). <https://doi.org/10.1155/2021/8527991>
+- **Silicon-Modified Biochar in Sustainable and Climate-Resilient Agroecosystems.** Dziągwa-Becker M et al., 2026. Preprints.org (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.20944/preprints202611.1726.v1>
+- **Biochar: A Sustainable Solution for Mitigating Greenhouse Gas Emissions and Enhancing Soil Productivity-A Review.** Adekiya AO et al., 2026. Scientifica (open-access review; 2.5 h). <https://doi.org/10.1155/sci5/5690423>
+- **A systematic review on soil microbial shifts under drought stress: a climate-smart agriculture perspective.** Ramatsitsi N et al., 2026. FEMS microbiology ecology (open-access review; 2.5 h). <https://doi.org/10.1093/femsec/fiag044>
+- **Effects of Plant Decomposition and Soil Respiration on CO2 in the Atmosphere via Global Temperature Changes.** Nishioka M. et al., 2024. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-3873594/v1>
+- **Climate refugia and tailings-impacted areas: a spatial framework for prioritizing conservation and restoration of native bees in the Rio Doce watershed.** Dickinson B et al., 2026. Research Square (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.21203/rs.3.rs-9818070/v1>
+- **Rhizosphere microbiome engineering with PGPR to combat soil-mediated climate change.** Longhinos NB et al., 2026. Frontiers in microbiology (open-access review; 2.5 h). <https://doi.org/10.3389/fmicb.2026.1880722>
+- **How to measure, report and verify soil carbon change to realize the potential of soil carbon sequestration for atmospheric greenhouse gas removal.** Smith P et al., 2020. Global change biology (open-access review; 2.5 h). <https://doi.org/10.1111/gcb.14815>
+- **Projecting potential distribution patterns of five Poaceae species for ecological restoration under climate change scenarios using Biomod2.** Chen M et al., 2026. Authorea Preprints (preprint, not peer reviewed; 1.5 h). <https://doi.org/10.22541/authorea.15008107/v1>

@@ -321,7 +321,7 @@ Drawing from recent advances in self-supervised learning for soil prediction, Cr
 
 ### 7.3 Government and NGO Collaboration
 
-- **USDA Climate Hubs**: Regional implementation
+- **USDA extension services and ARS labs**: Regional implementation
 - **NRCS**: Soil health assessment integration
 - **The Nature Conservancy**: Conservation practice validation
 - **World Bank**: International scaling strategy
@@ -393,7 +393,7 @@ Drawing from recent advances in self-supervised learning for soil prediction, Cr
 #### 9.1.1 Mechanistic Understanding
 CrypticCarbon will fundamentally advance our understanding of:
 - Carbon protection mechanisms in soil
-- Vulnerability of protected carbon to climate change
+- Vulnerability of protected carbon to tillage, drying and compaction
 - Optimal management for carbon sequestration
 - Microscale controls on ecosystem carbon dynamics
 
@@ -412,11 +412,11 @@ The project will establish:
 - **Resilience planning**: Vulnerability mapping
 - **Practice optimization**: Management scenario testing
 
-#### 9.2.2 Climate Modeling
-- **Improved Earth system models**: Better soil carbon representation
-- **Uncertainty reduction**: Constrained predictions
-- **Feedback assessment**: Climate-carbon interactions
-- **Policy support**: Evidence-based targets
+#### 9.2.2 Model and Measurement Improvement
+- **Better carbon representation**: Soil carbon held where roots and aggregates can reach it
+- **Uncertainty reduction**: Constrained predictions from measured, dated samples
+- **Feedback assessment**: How structure, drying and tillage move protected carbon
+- **Decision support**: Targets a land manager can actually hit and verify
 
 ### 9.3 Societal Benefits
 
@@ -426,11 +426,11 @@ The project will establish:
 - Sustainable intensification strategies
 - Resilient agricultural systems
 
-#### 9.3.2 Climate Mitigation
-- Optimized carbon sequestration
-- Reduced uncertainty in carbon budgets
-- Support for natural climate solutions
-- Evidence for policy development
+#### 9.3.2 Carbon Retention and Land Value
+- Optimized carbon sequestration as productive soil
+- Reduced uncertainty in soil carbon measurement
+- Support for practice change that pays back on the land
+- Evidence a land buyer, lender or tenant can use
 
 ### 9.4 Future Extensions
 
@@ -448,7 +448,7 @@ The project will establish:
 #### 9.4.2 Model Evolution
 - **CrypticCarbon 2.0**: Include microbial dynamics
 - **CrypticCarbon 3.0**: Full biogeochemical cycling
-- **CrypticCarbon-Climate**: Coupled Earth system model
+- **CrypticCarbon-Climate**: Coupled soil-atmosphere carbon exchange model
 
 ---
 
@@ -497,10 +497,10 @@ The project will establish:
 - Create educational materials
 
 #### Policy Influence
-- Contribute to IPCC assessments
-- Support national climate plans
-- Inform agricultural policies
-- Guide conservation investments
+- Inform local soil and water conservation programs
+- Support county and watershed land-use decisions
+- Guide conservation investments by landowners
+- Publish methods others can check
 
 ---
 
@@ -508,7 +508,7 @@ The project will establish:
 
 CrypticCarbon represents a transformative approach to understanding and predicting the fate of physically protected soil organic matter. By integrating cutting-edge analytical techniques with advanced AI methodologies, this foundation model will provide unprecedented insights into carbon protection mechanisms and their vulnerability to environmental change. The comprehensive development plan outlined here provides a roadmap for creating a tool that will advance both scientific understanding and practical management of soil carbon resources.
 
-The success of CrypticCarbon depends on strong interdisciplinary collaboration, sustained funding support, and commitment to open science principles. With these elements in place, CrypticCarbon will become an essential tool for scientists, land managers, and policymakers working to understand and manage soil carbon in a changing world. The model's predictions will support evidence-based decisions for climate mitigation, agricultural sustainability, and ecosystem management, contributing to global efforts to achieve net-zero emissions and maintain food security.
+The success of CrypticCarbon depends on strong interdisciplinary collaboration, sustained funding support, and commitment to open science principles. With these elements in place, CrypticCarbon will become an essential tool for scientists, land managers, and policymakers working to understand and manage soil carbon in a changing world. The model's predictions will support evidence-based decisions to turn free carbon into productive soil, agricultural sustainability, and ecosystem management, contributing to global efforts to achieve net-zero emissions and maintain food security.
 
 Through its innovative approach to data integration and machine learning, CrypticCarbon will set new standards for environmental AI applications and demonstrate the power of foundation models in addressing complex Earth system challenges. The project's legacy will extend beyond its immediate outputs, establishing frameworks and collaborations that will accelerate soil science research for decades to come.
 
@@ -540,4 +540,4 @@ Through its innovative approach to data integration and machine learning, Crypti
 
 ---
 
-*This development plan represents a comprehensive framework for building CrypticCarbon, designed to advance our understanding of soil carbon protection mechanisms and support global climate mitigation efforts through improved prediction and management of soil organic matter.*
+*This development plan represents a comprehensive framework for building CrypticCarbon, designed to advance our understanding of soil carbon protection mechanisms and to turn protected carbon into productive, long-lived soil on ground someone actually farms.*

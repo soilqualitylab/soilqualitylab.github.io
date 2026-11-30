@@ -246,7 +246,7 @@ SoilMetaGen represents a groundbreaking AI foundation model designed to predict 
 - **Soil health assessment**: Real-time monitoring combining SoilMetaGen predictions with sensor data
 - **Biological product optimization**: Targeted application of beneficial microbes based on predicted community gaps
 - **Crop management**: Variety selection and rotation planning using soil microbiome compatibility scores
-- **Sustainability metrics**: Carbon sequestration potential assessment for climate-smart agriculture
+- **Sustainability metrics**: Carbon sequestration potential assessment for soil health and productivity
 
 **Commercial Integration Examples**:
 - Partnership with agricultural tech companies for soil testing services
@@ -258,15 +258,15 @@ SoilMetaGen represents a groundbreaking AI foundation model designed to predict 
 
 **Ecosystem Health Assessment**:
 - **Biodiversity monitoring**: Early warning systems for ecosystem degradation
-- **Climate change impacts**: Prediction of microbial community responses to warming
+- **Thermal response**: Prediction of microbial community responses to soil temperature and moisture
 - **Restoration monitoring**: Assessment of recovery success in degraded soils
 - **Contamination detection**: Rapid identification of pollution impacts
 
 **Carbon Management Applications**:
 - **Sequestration potential**: Predictive models for soil carbon storage capacity
 - **Greenhouse gas emissions**: Forecasting of N2O and CH4 production potential
-- **Climate mitigation**: Identifying management practices maximizing carbon retention
-- **Verification systems**: Independent assessment of carbon offset projects
+- **Carbon retention**: Identifying management practices that keep carbon in the soil
+- **Verification systems**: Independent assessment of measured soil carbon change
 
 ### Research and Development Use Cases
 

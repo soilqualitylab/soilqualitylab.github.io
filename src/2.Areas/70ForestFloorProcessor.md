@@ -9,7 +9,7 @@ This model predicts soil carbon accumulation and nutrient cycling under differen
 Training requires root biomass measurements to depth, soil carbon fractionation, and monitoring under different grazing intensities. The Konza Prairie LTER has extensive data but global grassland coverage is poor. New efforts should use minirhizotrons for continuous root monitoring with isotopic labeling to track root carbon inputs.
 
 ### **72. PeatAccumulation**
-This model forecasts peat formation rates and carbon storage in wetlands, predicting responses to drainage and climate change. It learns controls on decomposition versus accumulation under waterlogged conditions.
+This model forecasts peat formation rates and carbon storage in wetlands, predicting responses to drainage, water table and management. It learns controls on decomposition versus accumulation under waterlogged conditions.
 
 The model needs peat core dating, bulk density profiles, and carbon accumulation rates from different wetland types. The International Peat Society has some data but tropical peatlands are understudied. Future strategies should use ground-penetrating radar for peat depth mapping with multi-proxy analysis of cores.
 

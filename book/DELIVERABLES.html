@@ -35,7 +35,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-57c3eab7.js";
+            window.path_to_searchindex_js = "searchindex-e539e7ce.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-f6dc2680.js"></script>
@@ -174,80 +174,473 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="mlai-soil-quality-imaging-mlal-system"><a class="header" href="#mlai-soil-quality-imaging-mlal-system">ML/AI Soil Quality Imaging ML/AL System</a></h1>
-<p>A viable strategy for a <strong>$5,000–$10,000 smartphone-based soil imaging system</strong> is not to attempt lab-grade precision on every soil property. Instead, the goal should be to build a <strong>high-throughput triage engine</strong> : use the smartphone camera to classify soil into actionable categories (texture, rough organic matter level, structural condition) and flag samples that warrant a targeted lab test. The AMD Radeon RX 7900 XTX is a strong anchor for this budget because its <strong>24 GB of VRAM</strong> lets you train and run modern vision models locally, avoiding cloud costs and keeping the entire pipeline within the spend.</p>
-<hr>
-<h3 id="-hardware--imaging-protocol-control-what-the-smartphone-cannot"><a class="header" href="#-hardware--imaging-protocol-control-what-the-smartphone-cannot">🛠️ Hardware &amp; Imaging Protocol: Control What the Smartphone Cannot</a></h3>
-<p>The single biggest threat to smartphone soil imaging is <strong>illumination variability and soil moisture content</strong>; the review literature consistently identifies these as the dominant sources of error. A <strong>$200–$500 physical rig</strong> is the highest-ROI investment in the entire project.</p>
-<ul>
-<li><strong>Build a fixed-geometry dark box / collapsible hood</strong> with a phone mount at a constant height. Use <strong>diffused LED strips</strong> (or a high-CRI LED panel) on the sides, not a direct flash. A 3D-printed or laser-cut housing with a matte interior eliminates shadows and specular highlights. Low-cost photometric-stereo rigs using consumer cameras and LED arrays demonstrate that consistent material data can be acquired in seconds with sub-$100 optics.</li>
-<li><strong>Include a color reference card in every image</strong> (e.g., a Munsell chip or a printed X-Rite-style target). Studies show that a <strong>reference color plate</strong> can drastically reduce cross-device and lighting-induced color error, and that <strong>grey-card calibration</strong> in a darkroom setup minimizes cross-sensor bias. This is non-negotiable if you want models trained on one phone to generalize to another.</li>
-<li><strong>Standardize moisture state for the triage path.</strong> For the initial smartphone screening, either (a) dry a thin surface layer with a low-cost IR thermometer and a forced-air fan, or (b) train the model to <strong>predict moisture as a separate output</strong> and treat it as a covariate. The literature confirms that soil moisture is both a confounder and a learnable signal; separating it prevents the texture model from conflating “wet clay” with “loam”.</li>
-</ul>
-<hr>
-<h3 id="-model-architecture-lightweight-first-vision-transformers-second"><a class="header" href="#-model-architecture-lightweight-first-vision-transformers-second">🤖 Model Architecture: Lightweight First, Vision Transformers Second</a></h3>
-<p>The RX 7900 XTX can train both small CNNs and ViTs, but the deployment target—a smartphone—demands <strong>parameter-efficient architectures</strong>. The strategy should use the GPU for <strong>knowledge distillation and fine-tuning</strong>, not for bloated cloud models.</p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Task</th><th>Recommended architecture family</th><th>Why it fits the budget &amp; hardware</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>Soil texture (sand/silt/clay, loam class)</strong></td><td><strong>TinyViT / MobileViT</strong> or a <strong>lightweight CNN (MobileNetV3)</strong></td><td>A 92k-patch soil texture dataset is explicitly designed for lightweight CNNs; ViT variants achieve <strong>98%+ accuracy with ~5.4 M parameters</strong> on soil images, which fits in &lt;1 GB of VRAM during fine-tuning.</td></tr>
-<tr><td><strong>Organic matter (SOM) triage (low/medium/high)</strong></td><td><strong>ResNet-50</strong> or a <strong>hybrid CNN–Transformer</strong> with <strong>deep metric learning</strong></td><td>ResNet-50 has been validated for smartphone SOM imaging, and deep-metric-learning approaches generalize better to heterogeneous field data than direct regression.</td></tr>
-<tr><td><strong>Structural condition (aggregate stability proxy)</strong></td><td><strong>Vision Transformer (ViT) with multimodal fusion</strong></td><td>Soil Intelligence 2.0 demonstrates that a ViT can estimate texture, NPK, and pH from smartphone images, and the RX 7900 XTX’s 24 GB is well-suited for fine-tuning ViTs at 224×224 or 384×384 resolution.</td></tr>
-<tr><td><strong>Multimodal soil-health score</strong></td><td><strong>Late-fusion meta-learner (logistic regression / small MLP)</strong></td><td>Fuse image embeddings with <strong>one low-cost in-situ probe reading</strong> (moisture, pH, or EC). AgriDefend shows that a <strong>$205 edge device</strong> fusing a MobileNetV2 canopy model with a soil probe reaches <strong>87% accuracy</strong> and costs a fifth of commercial nodes.</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>Training strategy on the RX 7900 XTX:</strong> Use <strong>Linux + ROCm</strong> (the GPU is officially supported on Ubuntu/RHEL; Windows support is limited to PyTorch). ROCm exposes PyTorch and TensorFlow with training and inference, plus ONNX Runtime for INT8/INT4 quantization. Train in <strong>FP16</strong> to use the 24 GB VRAM efficiently, then quantize to <strong>INT8 TFLite or ONNX</strong> for smartphone deployment. The GPU’s <strong>960 GB/s bandwidth</strong> is more than sufficient for feeding 224×224 patches at high throughput; the bottleneck will be storage I/O, not compute.</p>
-<hr>
-<h3 id="-data-strategy-public-pretraining--targeted-field-collection"><a class="header" href="#-data-strategy-public-pretraining--targeted-field-collection">📊 Data Strategy: Public Pretraining + Targeted Field Collection</a></h3>
-<p>You do not need to label tens of thousands of images yourself. The budget should split data effort between <strong>public pretraining</strong> and <strong>a small, high-quality calibration set</strong>.</p>
+                        <h1 id="mlai-system-deliverables"><a class="header" href="#mlai-system-deliverables">ML/AI System Deliverables</a></h1>
+<blockquote>
+<p><strong>THE POINT, in four lines. If you read nothing else, read this.</strong></p>
 <ol>
-<li><strong>Pretrain on public soil texture patches.</strong> The <strong>92k Soil Texture Image Patch Dataset</strong> (Loam/Sand/Clay, 224×224 RGB) is a ready-made pretraining corpus; it includes strict isolation to prevent data leakage and is designed for mobile CNNs. Fine-tune the pretrained backbone on your local soils.</li>
-<li><strong>Collect 200–500 local samples with paired lab ground truth.</strong> Spend $1,500–$3,000 on <strong>targeted lab tests</strong> (texture by hydrometer, SOM by loss-on-ignition, pH) for this calibration set. This is the “expensive lab” spend—but it is <strong>one-time</strong>, and it trains the model that will later tell users <em>when</em> to pay for more lab work.</li>
-<li><strong>Augment aggressively for illumination and device invariance.</strong> Use color-space jitter (HSV/CIELAB), gamma shifts, and <strong>synthetic shading</strong> during training. Because every image includes a color reference card, the model can learn to normalize to the card rather than to the raw RGB. Studies on smartphone soil color consistently recommend <strong>reference-target calibration</strong> and <strong>ensemble optimization</strong> to generalize across diverse soils and lighting.</li>
+<li><strong>This is a farm lab, not a university lab.</strong> One man, two lots, a used GPU, a bench in a spare room.
+Success is a tool a farmer could afford and act on — not a paper, not a grant, not a product.</li>
+<li><strong>Everything here is triage.</strong> Three properties a camera can plausibly see, and an honest refusal where
+it cannot. We are picking the lowest hanging fruit, because the tree is enormous and the season is short.</li>
+<li><strong>The small build is deliberate.</strong> A generous machine hides where the limits are; a tight one makes them
+announce themselves. The purpose of the constraint is to find <strong>the exact nature of the constraints</strong>,
+which is the finding that outlives the hardware.</li>
+<li><strong>Bang per buck, not nerd magnet.</strong> Every part, model and dependency must justify itself by the decision
+it changes. If it is in the box to be admired, it comes out of the box.</li>
 </ol>
+</blockquote>
+<p><em>What this lab promises to produce, what it must measure to prove it, what data it has to produce itself,
+what data and models already exist in the world, and the machine it runs on.</em></p>
+<p><strong>What this is.</strong> A <strong>home lab, and a farm lab.</strong> One man, two lots, a used GPU and a bench that fits in a
+spare room or a shop corner. Not a university lab, not a grant program, not a publication mill, and not a
+business plan. The measure of success is not a paper. It is this: <strong>the tools a farmer or a household could
+actually use, at a price they could actually pay, giving answers honest enough to act on.</strong> If a thing here
+needs a grant to exist, it is out of scope; if it needs a $50 sample and a Saturday, it is in scope.</p>
+<p><strong>Two ways to build a lab, and this is the cheap one on purpose.</strong> The strategy here is bang per buck: every
+dollar has to return more capability than the next dollar would, and the build stays small because small is
+faster to learn from. The other strategy — the one that builds the most impressive thing in the room and
+lets the impressive thing become the point, cost as credential and complexity as moat — is what a nerd
+magnet is — a machine built to attract admiration and dependents, where the cost is the proof and the output
+is a screenshot — and it is the opposite of a farm lab. If a part, a dependency, a model or a GPU cannot justify
+itself by the decision it changes, it does not go in the box.</p>
+<p><strong>Scope note.</strong> This book is about soil as material and as life: carbon as substrate, structure, water,
+food and capital, measured on real ground. Carbon sequestered as life is worth more than carbon sequestered
+as accounting. No page in this book argues a warming case, projects a future weather scenario, or dresses soil
+work in policy language. Weather that happened — frost dates, growing-degree days, drought years, station
+records — is agriculture, and it stays.</p>
 <hr>
-<h3 id="-the-triage--lab-referral-logic"><a class="header" href="#-the-triage--lab-referral-logic">🔄 The “Triage → Lab Referral” Logic</a></h3>
-<p>The system’s real value is <strong>not replacing the lab—it is making lab spending surgical</strong>. Design the output as a <strong>three-tier decision</strong>:</p>
-<ul>
-<li><strong>Tier 1 (Confident):</strong> The model’s texture and SOM class have high softmax confidence and the image passes quality checks. Return a <strong>crop-fitness recommendation</strong> directly (e.g., “Loam, moderate SOM—suitable for maize/beans without immediate amendment”).</li>
-<li><strong>Tier 2 (Ambiguous):</strong> Texture is uncertain (e.g., clay-loam boundary) or SOM is in a decision-critical range. The system recommends a <strong>specific, low-cost lab test</strong> (e.g., “Send for hydrometer texture; skip full nutrient panel”).</li>
-<li><strong>Tier 3 (Out-of-distribution / low quality):</strong> The image is too wet, too shadowed, or the soil is outside the training distribution. The system <strong>refuses to guess</strong> and recommends a <strong>standard lab package</strong>. This calibration of uncertainty is what prevents the low-cost system from becoming a liability.</li>
-</ul>
-<p>This logic is consistent with the “Soil Intelligence 2.0” philosophy of providing <strong>preliminary real-time estimates</strong> while reserving deeper analysis for cases where it adds information.</p>
+<h2 id="1-what-a-deliverable-is-here-and-what-it-is-not"><a class="header" href="#1-what-a-deliverable-is-here-and-what-it-is-not">1. What a deliverable is here, and what it is not</a></h2>
+<p><strong>A deliverable is a thing that exists on a date, passes a stated test, and can be rerun by a stranger
+from what was published.</strong> Not a plan, not a promise, not a slide. If it cannot be opened, measured and
+reproduced, it is not a deliverable, it is a hope with a filename.</p>
+<p><strong>Is not</strong> a paper. A paper would be a by-product we do not need. The artifact is the pipeline, the
+dataset, the model card, the scorecard and the log — file formats that survive on a shop computer.</p>
+<p><strong>Is not</strong> novel science for its own sake. The novelty budget is spent on one thing: a repeatable
+measurement loop for <strong>this ground</strong>, cheap enough to run four times a year, honest enough to publish.</p>
+<p><strong>Definition of done, in one line.</strong> Someone with the repository, the hardware list and the published
+protocol can reproduce the number in the scorecard without talking to us.</p>
+<p><strong>The constraint is the instrument.</strong> This build is deliberately underpowered, and that is not a
+compromise to apologise for. A generous machine hides where the limits actually are; a tight one makes them
+announce themselves. The purpose of the practice cap is to find the <strong>exact nature of the constraints</strong> —
+which property, at which image resolution, over how many samples, needs how much memory, how much storage
+and how many hours. That knowledge is the deliverable that outlives the hardware, because it tells the next
+person the smallest machine that would do.</p>
 <hr>
-<h3 id="-budget-allocation-5k-vs-10k"><a class="header" href="#-budget-allocation-5k-vs-10k">💰 Budget Allocation: $5K vs. $10K</a></h3>
+<h2 id="2-the-deliverable-stack"><a class="header" href="#2-the-deliverable-stack">2. The deliverable stack</a></h2>
+<p>Twelve deliverables. Each has an owner-date, an acceptance test, and an artifact. D0 through D3 are the
+foundation and cannot be skipped or reordered. D4 through D8 are the measurement loop. D9 through D11 are
+what separate a farm lab from a man with opinions and a camera.</p>
+<p><strong>Every one of these is triage.</strong> The deliverable is never the most complete answer available; it is the
+<strong>cheapest test that changes a decision</strong>. Texture class and an organic-matter band are the lowest fruit on
+the tree, and the tree is enormous. Pick the fruit you can reach, weigh it, and let the lab do the rest.</p>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>Line item</th><th>Lean ($5K)</th><th>Expanded ($10K)</th></tr>
+<tr><th>ID</th><th>Deliverable</th><th>Artifact</th><th>Acceptance test (pass/fail, no adjectives)</th><th>Due</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>GPU workstation</strong> (RX 7900 XTX + Ryzen 7/9 + 64 GB RAM + 2 TB NVMe)</td><td>$1,800–$2,200</td><td>$2,200–$2,800 (more RAM/storage for larger ViTs)</td></tr>
-<tr><td><strong>Imaging rig(s)</strong> (2–3 collapsible hoods + LED panels + color cards + phone mounts)</td><td>$300–$500</td><td>$700–$1,000 (4–5 rigs for parallel field collection)</td></tr>
-<tr><td><strong>Calibration / ground-truth lab tests</strong> (200–300 samples)</td><td>$1,500–$2,000</td><td>$3,000–$4,000 (500+ samples, include a micronutrient panel on a subset)</td></tr>
-<tr><td><strong>Low-cost soil probes</strong> (moisture/EC/pH) for multimodal fusion</td><td>$150–$250</td><td>$400–$600 (multiple probes + a $205 AgriDefend-style edge node for field validation)</td></tr>
-<tr><td><strong>Software &amp; cloud</strong> (Linux/ROCm is free; optional small cloud burst for ViT pretraining)</td><td>$0–$200</td><td>$300–$500</td></tr>
-<tr><td><strong>Contingency &amp; field logistics</strong></td><td>$500</td><td>$1,000–$1,500</td></tr>
-<tr><td><strong>Total</strong></td><td><strong>~$4,250–$5,150</strong></td><td><strong>~$7,600–$10,400</strong></td></tr>
+<tr><td><strong>D0</strong></td><td><strong>Base machine, built and verified</strong></td><td>build log, <code>bench/</code> results</td><td><code>rocminfo</code> reports <code>gfx1100</code>; <code>torch.cuda.is_available()</code> is <code>True</code>; a 10-minute mixed load runs without thermal throttle past 95 °C junction; tokens/s and images/s recorded</td><td>week 2</td></tr>
+<tr><td><strong>D1</strong></td><td><strong>Capture rig and imaging protocol v1</strong></td><td><code>rig/</code> drawings, <code>PROTOCOL-IMAGING.md</code></td><td>10 repeat images of one homogenised sample give &lt; 3% coefficient of variation on mean CIELAB per channel; colour card recovered in every frame; same sample shot on 2 phones normalises to &lt; 5%</td><td>week 4</td></tr>
+<tr><td><strong>D2</strong></td><td><strong>Local reference set, lot A</strong></td><td><code>data/ref/</code>, checksums, lab PDFs</td><td>N ≥ 80 samples, 3 images each, every row has: site, depth, date, moisture state, lab values, image ids, checksums; zero blank cells</td><td>week 8</td></tr>
+<tr><td><strong>D3</strong></td><td><strong>Dataset v1 published</strong></td><td><code>DATASET.md</code>, schema, <code>manifest.jsonl</code>, archive + DOI</td><td>A stranger downloads it, runs <code>make verify</code>, and gets our checksum; licence and provenance complete</td><td>week 10</td></tr>
+<tr><td><strong>D4</strong></td><td><strong>Triage model v1</strong> (texture class + organic-matter band)</td><td>model card, calibration plot, confusion matrix</td><td>Macro-F1 ≥ 0.80 on held-out <strong>sites</strong> (not held-out images); calibration error &lt; 0.10; OOD detector flags &gt; 90% of deliberately bad inputs</td><td>week 14</td></tr>
+<tr><td><strong>D5</strong></td><td><strong>Referral logic and cost model</strong></td><td><code>REFERRAL.md</code>, decision table</td><td>Expected cost per correct decision beats “always send to lab” and “never send to lab” on the week-12 holdout; every refusal states why</td><td>week 16</td></tr>
+<tr><td><strong>D6</strong></td><td><strong>Spectral arm</strong> (MIR and/or vis-NIR)</td><td><code>spectra/</code>, <code>MODEL-SPECTRA.md</code></td><td>Local model beats the public-library transfer baseline on our own loss-on-ignition; RMSE and bias reported</td><td>week 22</td></tr>
+<tr><td><strong>D7</strong></td><td><strong>Feature store from public sources</strong></td><td><code>features/</code>, point-query script</td><td>Any coordinate in the two lots returns a documented record from each public source, with the source vintage and the query logged</td><td>week 12</td></tr>
+<tr><td><strong>D8</strong></td><td><strong>Reproducibility harness</strong></td><td><code>Makefile</code>, container, <code>make check</code></td><td>Third party reproduces D4’s headline number from D3 and the container, one command</td><td>week 18</td></tr>
+<tr><td><strong>D9</strong></td><td><strong>Field validation, lot B</strong></td><td>field log, scorecard</td><td>Model from lot A degrades less than the stated tolerance on lot B; degradation quantified, not excused</td><td>week 28</td></tr>
+<tr><td><strong>D10</strong></td><td><strong>Seasonal repeat</strong> (4 visits)</td><td><code>seasonal/</code> scorecard</td><td>Same protocol, four dates, drift reported per property</td><td>week 40</td></tr>
+<tr><td><strong>D11</strong></td><td><strong>Handoff</strong></td><td><code>RUNBOOK.md</code>, 1-page scorecard</td><td>A stranger runs one full cycle from the runbook, unaided, in a day</td><td>week 44</td></tr>
 </tbody>
 </table>
 </div>
-<p><strong>The lean build already covers the core loop:</strong> local GPU training, a controlled imaging rig, enough lab ground truth to fine-tune a lightweight model, and a probe for multimodal fusion. The expanded build adds <strong>parallel data collection capacity</strong> and a <strong>field-deployable edge validation node</strong>, which is critical for proving the system works outside the lab.</p>
+<p><strong>The one rule.</strong> No deliverable is accepted on the strength of a photograph, a chart or a paragraph. Each
+one has a test that a suspicious neighbour can run, because the point of the test is that you will have
+forgotten what you meant next March and the notebook will not defend you.</p>
 <hr>
-<h3 id="-risk-mitigation--validation"><a class="header" href="#-risk-mitigation--validation">⚠️ Risk Mitigation &amp; Validation</a></h3>
-<ul>
-<li><strong>Moisture confounding:</strong> Always report soil moisture as a covariate or restrict the triage model to a target moisture range. The literature is clear that ignoring moisture leads to models that learn “wetness” instead of “texture”.</li>
-<li><strong>Device fragmentation:</strong> Validate on at least <strong>three smartphone models</strong> with different sensors. Color-card normalization is the primary defense; if cross-device error remains high, add a <strong>one-time per-device calibration image</strong> to the app onboarding.</li>
-<li><strong>Distribution shift:</strong> Use <strong>self-supervised pretraining</strong> on unlabeled local soil images (masked autoencoding or BYOL) before fine-tuning on the small labeled set. This has been shown to eliminate the need for large annotated datasets in soil classification and enables <strong>real-time smartphone deployment</strong>.</li>
-<li><strong>Don’t overpromise precision:</strong> The system should output <strong>classes and confidence intervals</strong>, not false-precision numeric predictions for pH or NPK. Reserve numeric lab-grade values for the referral path.</li>
-</ul>
+<h2 id="3-what-the-system-is-in-one-page"><a class="header" href="#3-what-the-system-is-in-one-page">3. What “the system” is, in one page</a></h2>
+<p>Three tiers of question, three tiers of cost, and the cheap tier earns the right to answer by knowing when
+it cannot.</p>
+<p><strong>Tier 1 — triage, pennies per sample.</strong> A smartphone image in a fixed rig, colour card in frame, one
+model that returns a texture class and an organic-matter band with a confidence, plus a moisture covariate.
+Output is a decision, not a number: <em>“loam, moderate organic matter, fit for the intended crop without
+amendment”</em>, or <em>“uncertain — send for texture”</em>.</p>
+<p>Tier 1 exists to pick the lowest hanging fruit and nothing else: three properties a camera can plausibly
+see, and a refusal where it cannot. Intelligence gathering is not a sweep of everything knowable; it is
+three questions answered cheaply enough to be asked again next season.</p>
+<p><strong>Tier 2 — targeted lab referral, tens of dollars.</strong> Only the test the decision needs. The model’s job is
+to make the referral surgical: texture only, or loss-on-ignition only, or the full panel because the sample
+is out of distribution.</p>
+<p><strong>Tier 3 — spectral and physical ground truth, hundreds of dollars.</strong> Mid-infrared or vis-NIR on a
+calibration subset, plus the physical tests the two lots need anyway (aggregate stability, infiltration,
+bulk density, penetration resistance). This is what makes Tier 1 honest and is also the data the whole
+book is really about.</p>
+<p><strong>What it deliberately does not do.</strong> No numeric pH or NPK to two decimals from a photograph. No
+replacement for the lab down the road. No claim to generality beyond USDA zones 3–5 until it is tested
+somewhere else, by somebody else, with their own soil.
+Classes and intervals, with a refusal path.</p>
 <hr>
-<h3 id="bottom-line"><a class="header" href="#bottom-line">Bottom Line</a></h3>
-<p>The highest-leverage strategy is to <strong>spend on the imaging rig and calibration data, not on a bigger GPU</strong>. The RX 7900 XTX is already more than enough for the lightweight ViT/CNN models that deploy to smartphones. Use the GPU to <strong>pretrain on public soil patches, distill into a mobile model, and quantize</strong>, while a <strong>$300–$500 physical rig plus a color reference card</strong> solves the problem that no amount of model capacity can fix: inconsistent input. The triage-to-lab referral logic turns the system from a “cheap lab replacement” into a <strong>decision-support tool that makes expensive lab tests more targeted and more valuable</strong>.</p>
+<h2 id="4-data-you-must-obtain-yourself--the-part-nobody-can-hand-you"><a class="header" href="#4-data-you-must-obtain-yourself--the-part-nobody-can-hand-you">4. Data you must obtain yourself — the part nobody can hand you</a></h2>
+<p>This is the irreducible half. Public data tells you what is typical; only your own ground tells you what
+is true there. Everything below is measured on <strong>two lots in NW Iowa</strong>, coordinates recorded once and
+never published in full.</p>
+<h3 id="41-the-soil-sampling-design"><a class="header" href="#41-the-soil-sampling-design">4.1 The soil sampling design</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>Quantity</th><th>Why this and not more</th><th>Unit cost (check today)</th></tr>
+</thead>
+<tbody>
+<tr><td>Sampling points per lot</td><td>20, on a fixed 4×5 grid with a jitter recorded in the log</td><td>20 gives spatial spread and is still doable in one morning per lot</td><td>labour</td></tr>
+<tr><td>Depth increments</td><td>0–15 cm and 15–30 cm</td><td>Topsoil is where the model works; the second increment tests whether it is reading depth or light</td><td>labour</td></tr>
+<tr><td>Composite per point</td><td>5 cores in a 1 m circle, bagged as one</td><td>Cores average away a stone; a single core is a lottery ticket</td><td>labour</td></tr>
+<tr><td>Visits per year</td><td>4 (spring thaw, post-plant, mid-summer, post-harvest)</td><td>Only repetition separates property from weather</td><td>labour</td></tr>
+<tr><td>Hand texture, in-field</td><td>every point, jar test + ribbon</td><td>Free, and it catches lab-sample mix-ups</td><td>~$0</td></tr>
+<tr><td><strong>Reference lab set</strong></td><td><strong>80–120 samples</strong></td><td>Enough to fine-tune a small model; the plan’s expensive line</td><td><strong>$35–$75 per sample</strong></td></tr>
+<tr><td>Lab package (reference set)</td><td>texture by hydrometer, organic matter by loss-on-ignition, pH, EC, Mehlich-3 P and K, CEC</td><td>The minimum that supports triage and later spectral calibration</td><td>included above</td></tr>
+<tr><td><strong>Spectral set</strong></td><td>40–60 of the reference samples, MIR or vis-NIR</td><td>Calibration transfer needs ground truth, not volume</td><td><strong>$25–$60 per sample</strong></td></tr>
+<tr><td>Bulk density</td><td>one per point, once</td><td>Turns concentrations into stocks, which is the only form land value takes</td><td>~$0, own rings</td></tr>
+<tr><td>Aggregate stability</td><td>slake test, every point, twice a year</td><td>Cheap, visual, and the best proxy for structure we can afford</td><td>~$0</td></tr>
+<tr><td>Infiltration</td><td>single-ring, 3 sites per lot per visit</td><td>The soil’s plumbing; tells you what the camera cannot</td><td>~$0</td></tr>
+<tr><td>Moisture</td><td>gravimetric on 20 samples per visit, plus a cheap probe</td><td>The confounder that breaks image models</td><td>~$0</td></tr>
+<tr><td>Penetration resistance</td><td>5 profiles per lot, twice</td><td>Compaction is the most common own goal</td><td>$0–$200 if buying a penetrometer</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>January spend if you do the lazy version:</strong> 100 samples × $50 = <strong>$5,000</strong>, which is the whole budget for
+a number you cannot use yet. <strong>The disciplined version:</strong> 40 samples in the first batch ($2,000), model
+trained, then 60 more only where the model is uncertain — which is how the referral logic pays for itself
+in its first season.</p>
+<p><strong>Buy ground truth like a man picking fruit, not like a man stocking a pantry.</strong> The first forty samples
+are the ones hanging lowest: they answer whether the camera can see texture at all. If it cannot, sixty more
+samples would have bought nothing. The constraint — forty samples, one season, one camera — is what forces
+the question to be asked in that order.### 4.2 Images</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>Quantity</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>Reference sample set</td><td>3 images per sample, two phones, one rig</td><td>Third image is for the repeatability statistic; the second phone is for device invariance</td></tr>
+<tr><td>Moisture states</td><td>dry and as-sampled, on 20 samples</td><td>Trains the moisture covariate instead of hiding it</td></tr>
+<tr><td>Colour card</td><td>every frame</td><td>Non-negotiable; without it, cross-device error eats the model</td></tr>
+<tr><td>Labelled failure cases</td><td>≥ 50 deliberate bad frames</td><td>Wet, shadowed, clumped, card missing — the model must learn to refuse</td></tr>
+<tr><td>Field photos</td><td>20 per visit, unlabelled</td><td>Self-supervised pretraining corpus, free</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="43-records-that-make-it-science"><a class="header" href="#43-records-that-make-it-science">4.3 Records that make it science</a></h3>
+<p>One row per sample, immutable after the visit: site, grid point, depth, date, sampler, moisture state,
+image ids, lab submission id, lab result id, checksum, and a free-text note about anything odd. One row
+per image: camera, rig height, card position, exposure, and whether it passed the quality gate. A missing
+cell is a failed visit, not a rounding error.</p>
+<hr>
+<h2 id="5-what-already-exists-publicly--data"><a class="header" href="#5-what-already-exists-publicly--data">5. What already exists, publicly — data</a></h2>
+<p>Confidence column is honest: <strong>confirmed</strong> means a URL was checked at the time of writing; <strong>verify</strong>
+means the source is known to exist but the details must be re-checked before building on them.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source</th><th>What it holds</th><th>Use here</th><th>Access</th><th>Confidence</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>USDA-NRCS Soil Survey (SSURGO / gSSURGO)</strong></td><td>mapped soil types, texture class, drainage, horizon data at parcel scale</td><td>prior for what should be under each grid point; sanity check on lab results</td><td>Web Soil Survey, Soil Data Access, <code>soilDB</code> R package</td><td>confirmed</td></tr>
+<tr><td><strong>KSSL (Kellogg Soil Survey Laboratory) library</strong></td><td>reference lab methods and a large mid-infrared spectral library on characterised soils</td><td>calibration transfer target for D6</td><td>NRCS lab data pages; bulk via request</td><td>confirmed</td></tr>
+<tr><td><strong>Open Soil Spectral Library (OSSL)</strong></td><td>thousands of vis-NIR and MIR spectra with wet-chemistry labels, plus published modelling code</td><td>the honest baseline your own spectral model must beat</td><td>soilspectroscopy.org</td><td>verify</td></tr>
+<tr><td><strong>ISRIC SoilGrids / OpenLandMap</strong></td><td>global 250 m and finer property maps (texture, organic carbon, pH, bulk density)</td><td>coarse prior and a test of whether your two lots look like the map says</td><td>maps.isric.org, WCS</td><td>confirmed</td></tr>
+<tr><td><strong>POLARIS</strong></td><td>30 m probabilistic soil properties for the continental US</td><td>better-grained prior than SoilGrids for Iowa</td><td>public release</td><td>verify</td></tr>
+<tr><td><strong>NEON</strong></td><td>open soil physical, chemical and microbial data from instrumented sites, with protocols</td><td>methods to copy; microbial reference</td><td>data.neoninc.org</td><td>confirmed</td></tr>
+<tr><td><strong>USDA-NASS Cropland Data Layer</strong></td><td>annual crop cover at 30 m</td><td>what was grown where, and thus what management history to expect</td><td>nass.usda.gov</td><td>confirmed</td></tr>
+<tr><td><strong>NOAA GHCN / Iowa Mesonet</strong></td><td>daily station weather, decades deep</td><td>frost dates, growing-degree days, drought years <strong>that happened</strong></td><td>ncei.noaa.gov, mesonet.agron.iastate.edu</td><td>confirmed</td></tr>
+<tr><td><strong>MGnify, NCBI SRA, JGI IMG/M</strong></td><td>public metagenomes and amplicon runs</td><td>microbiome reference and pipelines if the molecular arm is revived</td><td>ebi.ac.uk/metagenomics</td><td>confirmed</td></tr>
+<tr><td><strong>UNITE, SILVA</strong></td><td>curated ITS and 16S reference databases</td><td>taxonomic assignment</td><td>unite.ut.ee, arb-silva.de</td><td>confirmed</td></tr>
+<tr><td><strong>MycoCosm</strong></td><td>fungal genomes</td><td>white-rot and mycorrhizal reference</td><td>mycocosm.jgi.doe.gov</td><td>confirmed</td></tr>
+<tr><td><strong>Open soil image patch sets</strong> (texture patches, 224×224)</td><td>labelled texture patches for pretraining</td><td>pretraining only; your own ground provides truth</td><td>check licence before use</td><td>verify</td></tr>
+<tr><td><strong>County and state records</strong></td><td>parcel history, drainage tile maps, old aerial photos, well logs</td><td>the archaeology of a reclaimed lot; often the only record of what was dumped there</td><td>county recorder, NRCS field office</td><td>confirmed</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>How to use public data without fooling yourself.</strong> Public maps are priors, not measurements. Every
+public value that enters the feature store is stamped with source, vintage, resolution and the query that
+produced it, and none of them is allowed into the training set as a label. A model trained on SoilGrids
+learns SoilGrids.</p>
+<hr>
+<p><strong>Most of the intelligence you need is already lying on the ground.</strong> You are not going to out-collect the
+USDA, and you should not try; the county soil survey, the KSSL spectra and the public maps are fruit that
+somebody else already picked, and the cheap move is to use them as priors and spend your own money only on
+what is true of <em>your</em> two lots.## 6. What already exists, publicly — models</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Model</th><th>What it is</th><th>Use here</th><th>Confidence</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>ConvNeXt / ViT / MobileViT / TinyViT backbones</strong></td><td>ImageNet weights, mature, small</td><td>fine-tune for texture and organic-matter bands; MobileViT for the phone</td><td>confirmed</td></tr>
+<tr><td><strong>SAM 2 and Cellpose / StarDist</strong></td><td>segmentation, general and microscopy</td><td>aggregates, roots, pore outlines; micro-CT if it comes</td><td>confirmed</td></tr>
+<tr><td><strong>Prithvi (NASA/IBM geospatial foundation model)</strong></td><td>pretrained on multi-temporal satellite imagery, 100M-class variants and larger 2.0 releases</td><td>embeddings for landscape context; fine-tuning examples published</td><td>confirmed</td></tr>
+<tr><td><strong>Clay foundation model</strong></td><td>open geospatial embeddings model</td><td>alternative embedding source; compare, do not marry</td><td>verify</td></tr>
+<tr><td><strong>DOFA / Scale-MAE / SatMAE</strong></td><td>remote-sensing pretraining families</td><td>only if the satellite arm earns its keep</td><td>verify</td></tr>
+<tr><td><strong>TerraMind (ESA/IBM, 2025)</strong></td><td>multimodal Earth-observation foundation model</td><td>watch, do not depend on</td><td>verify</td></tr>
+<tr><td><strong><code>soilDB</code>, <code>aqp</code>, <code>sharpshootR</code> (R)</strong></td><td>SSURGO/NASIS queries and soil analysis</td><td>D7’s plumbing; use what exists</td><td>confirmed</td></tr>
+<tr><td><strong><code>prospectr</code>, <code>signal</code>, <code>mdatools</code> (R), <code>pybaselines</code>, <code>specio</code> (Python)</strong></td><td>spectral preprocessing, calibration transfer</td><td>D6</td><td>confirmed</td></tr>
+<tr><td><strong><code>soiltexture</code> (R)</strong></td><td>texture triangle and class conversion</td><td>keeps class definitions consistent</td><td>confirmed</td></tr>
+<tr><td><strong>llama.cpp / vLLM (ROCm builds)</strong></td><td>local inference</td><td>agent work on the machine without cloud</td><td>confirmed</td></tr>
+<tr><td><strong>Open-weight LLMs (DeepSeek, Qwen, GLM families)</strong></td><td>local reasoning engine</td><td>the agent that drafts protocols and reads papers</td><td>confirmed</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The rule for models.</strong> Every model used is recorded with version, weights hash, licence and the date
+pulled. A number produced by a model whose version cannot be named is a rumour.</p>
+<hr>
+<h2 id="7-rocm-the-machine-configured-and-provable"><a class="header" href="#7-rocm-the-machine-configured-and-provable">7. ROCm: the machine, configured and provable</a></h2>
+<p><strong>The card.</strong> A Radeon RX 7900 XTX, <code>gfx1100</code>, RDNA3, 24 GB, officially supported by ROCm. It has no
+matrix cores: expect roughly a third of a comparable NVIDIA card on FP16 matmul, which is irrelevant here
+because the models are small and the bottleneck is data collection. It is also not an NVIDIA RTX card —
+ROCm is AMD’s stack, and this section is written for the AMD path. If a CUDA card is ever added, the
+Python stays the same but the toolchain forks.</p>
+<p><strong>Distribution reality.</strong> ROCm officially targets Ubuntu and RHEL. Arch is not supported, which does not
+mean it does not work; it means you own the breakage. Two routes:</p>
+<ol>
+<li><strong>Arch packages (preferred on this machine).</strong> <code>rocm-hip-sdk</code>, <code>rocm-opencl-runtime</code>, <code>rocminfo</code>,
+<code>rocm-smi-lib</code>, <code>hipblas</code>, <code>miopen-hip</code>, plus a ROCm build of PyTorch from the AUR or the wheels
+below. Fast, integrates with the rest of the system, breaks on ROCm major bumps.</li>
+<li><strong>Container (preferred for reproducibility).</strong> AMD’s ROCm PyTorch images, datasets and code mounted
+from the host. The host only needs the kernel driver and <code>render</code>/<code>video</code> group membership. This is
+the route D8’s <code>make check</code> should use, because a container is the only way “it worked in March” is
+still true in November.</li>
+</ol>
+<p><strong>Sequence, in order, each step verified before the next.</strong></p>
+<pre><code class="language-bash"># 1. the driver sees it
+lspci -nn | grep -i vga          # expect AMD Navi 31 [Radeon RX 7900 XT/XTX]
+dmesg | grep -i amdgpu | tail   # amdgpu loaded, no ring timeouts
+
+# 2. membership (log out and back in afterwards)
+sudo usermod -aG render,video "$USER"
+
+# 3. the ROCm stack answers
+rocminfo | grep -m1 -A2 gfx      # must print gfx1100
+rocm-smi                         # junction temp, power, clocks
+clinfo | grep -i "device name"  # OpenCL path (Mesa vs ROCm conflict is the usual failure)
+
+# 4. the framework agrees
+python3 -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+python3 -c "import torch; x=torch.randn(4096,4096,device='cuda',dtype=torch.float16); print((x@x).sum().item())"
+
+# 5. watch it under load
+watch -n1 'rocm-smi --showtemp --showpower --showuse'
+</code></pre>
+<p><strong>PyTorch at a pinned ROCm.</strong> Wheels: <code>pip install torch torchvision --index-url https://download.pytorch.org/whl/rocm6.2</code> (substitute the current ROCm the host ships). Do not mix a host
+ROCm from one major version with wheels built for another; that mismatch produces silent numerical
+nonsense or a loader error, and it is the single most common ROCm complaint.</p>
+<p><strong>Do not set <code>HSA_OVERRIDE_GFX_VERSION</code>.</strong> It is the workaround for unsupported cards; <code>gfx1100</code> is
+supported, and the override is how people end up with wrong results and no error.</p>
+<p><strong>Local inference.</strong> <code>llama.cpp</code> with the HIP backend (<code>-DGGML_HIPBLAS=ON -DAMDGPU_TARGETS=gfx1100</code>), then
+record tokens/s in <code>bench/</code>. This is the number that tells you whether agent work stays local.</p>
+<p><strong>The stack is chosen for cost per useful hour, not for a benchmark table.</strong> A container that works in
+November is worth more than a hand-tuned host that is 6% faster in March and broken after the next ROCm
+bump.<strong>Monitoring and power.</strong> <code>rocm-smi</code>, <code>amdgpu_top</code>, and the kernel’s hwmon. Enable a temperature-aware
+watchdog: if junction temperature exceeds 100 °C or the GPU disappears from <code>rocm-smi</code> during a run, the
+job stops rather than cooking. Record idle and load wattage once, because a machine that costs $40 a month
+in electricity is part of the budget.</p>
+<p><strong>Known failure modes, with the fix.</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
+</thead>
+<tbody>
+<tr><td><code>rocminfo</code> fine, PyTorch <code>False</code></td><td>wheel/ROCm version mismatch</td><td>match wheels to host ROCm, or use the container</td></tr>
+<tr><td>First training step takes minutes</td><td>MIOpen compiling kernels</td><td>warm the cache; <code>MIOPEN_FIND_MODE=FAST</code> for development only</td></tr>
+<tr><td>Random wrong results</td><td><code>HSA_OVERRIDE_GFX_VERSION</code> set, or FP16 on an unstable clock</td><td>unset it; cap clocks; verify against CPU for one batch</td></tr>
+<tr><td>GPU drops under load</td><td>cabling, not capacity — 1,200 W is ample</td><td>two separate 8-pin cables, no adapters, reseat the card</td></tr>
+<tr><td>Mesa OpenCL shadows ROCm</td><td>both installed</td><td>pick one path; ROCm’s runtime first in <code>OCL_ICD_VENDORS</code></td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="8-the-build-what-to-buy-and-why-that-and-not-the-other-thing"><a class="header" href="#8-the-build-what-to-buy-and-why-that-and-not-the-other-thing">8. The build: what to buy, and why that and not the other thing</a></h2>
+<p><strong>Already owned and settled:</strong> the <strong>RX 7900 XTX</strong> (335–355 W, 2× 8-pin, triple-slot in most partner
+cards) and an <strong>ASUS TUF Gaming 1200 W 80+ Gold</strong> power supply with the full cable set. Nothing below is
+contingent on buying a PSU.</p>
+<p><strong>The PSU is not the constraint, and that is worth saying plainly.</strong> 1,200 W against a 355 W GPU and a
+120–170 W CPU leaves roughly 600 W of headroom, which covers the transient spikes that make a 7900 XTX
+misbehave on smaller units. Two rules only: <strong>feed the card from two separate 8-pin cables, never one
+daisy-chained pair</strong>, and <strong>do not use adapters</strong> — the cables that came in the box are the cables to use.
+If a run ever drops the GPU under load, the cause to suspect is a shared rail or a loose connector, not
+capacity.</p>
+<p><em>Caveat on the record:</em> ASUS ships more than one 1,200 W TUF unit, and the 12V-2x6 inventory differs
+between them. Nothing in this plan needs that connector — the 7900 XTX takes 8-pin — so the only thing to
+confirm on the box is that two 8-pin PCIe cables are present, which is the standard case at this wattage.</p>
+<h3 id="81-the-core-and-why"><a class="header" href="#81-the-core-and-why">8.1 The core, and why</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Part</th><th>Pick</th><th>Bang-for-buck reasoning</th><th>Alternatives</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>CPU</strong></td><td>Ryzen 9 9900X (12C/24T, 120 W) or 7950X (16C/32T) if the price is right</td><td>Training feeds a GPU from CPU-side decoding and augmentation; 12 fast cores is the knee of the curve. X3D parts cost more for cache that a training loop does not use</td><td>9950X for the last 15%; 9700X if budget-bound</td></tr>
+<tr><td><strong>Motherboard</strong></td><td>B650E or X670E, ATX, one PCIe 5.0/4.0 x16 slot wired from the CPU, 2+ M.2 slots, <strong>Above 4G Decoding and Resizable BAR exposed in BIOS</strong></td><td>The GPU needs x16 from the CPU, not a chipset lane. Two NVMe slots keeps data and OS apart. Exposed 4G/RBAR matters for ROCm stability</td><td>ASUS ProArt X670E-Creator (IO), ASRock B650E Taichi, MSI MAG X670E Tomahawk</td></tr>
+<tr><td><strong>RAM</strong></td><td>2 × 32 GB DDR5-6000 CL30 (64 GB)</td><td>Two sticks, not four: AM5 is far more stable at 6000 with two DIMMs. 64 GB holds a spectral pipeline and the OS comfortably</td><td>2 × 48 GB (96 GB) is the sweet spot for headroom — see §8.1a</td></tr>
+<tr><td><strong>Storage</strong></td><td>1 TB NVMe Gen4 (OS) + 2–4 TB NVMe Gen4 (data/scratch)</td><td>Random-read of image patches saturates before the GPU does. Datasets are small; scratch and checkpoints are not</td><td>single 4 TB if slots are scarce</td></tr>
+<tr><td><strong>Cooling (CPU)</strong></td><td>360 mm AIO (Arctic Liquid Freezer III class) <strong>or</strong> a large dual-tower air cooler</td><td>A 7900 XTX dumps 355 W into the case; a CPU air cooler that recirculates that is a space heater. Air is fine only with strong case airflow</td><td>Peerless Assassin-class air if the case is a mesh tower</td></tr>
+<tr><td><strong>Case</strong></td><td>Mesh front, 3 × 140 mm intake, room for a 360 rad, ≥ 400 mm GPU clearance</td><td>The GPU is the thermal problem, not the CPU. Mesh and three intakes solve it for $100</td><td>Fractal Meshify/Torrent class, Lian Li Lancool class</td></tr>
+<tr><td><strong>PSU</strong></td><td><strong>owned: ASUS TUF Gaming 1200 W Gold, full cabling</strong></td><td>655+ W of headroom against a 355 W card; two separate 8-pin cables cover the transients that smaller units choke on</td><td>buy nothing</td></tr>
+<tr><td><strong>Extras</strong></td><td>2.5 GbE (usually on board), a cheap UPS if the grid is rural</td><td>One bad outage during a 6-hour training run costs more than the UPS</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Rough money, excluding GPU and PSU (both owned):</strong> CPU $350–$550, board $200–$350, RAM $180–$260, storage $180–$320,
+cooler $60–$130, case $90–$150. <strong>Total $1,060–$1,760.</strong> Prices move; the <em>criteria</em> are the deliverable,
+the numbers are today’s.</p>
+<h3 id="81a-memory-capacity-sticks-and-the-honest-ceiling"><a class="header" href="#81a-memory-capacity-sticks-and-the-honest-ceiling">8.1a Memory: capacity, sticks, and the honest ceiling</a></h3>
+<p><strong>Is 64 GB enough? Yes, for everything in §2.</strong> The models are small (5–25 M parameters, 224–384 px
+patches), the datasets are tens of thousands of images, not millions, and the GPU holds the working set.
+Sixty-four gigabytes holds the operating system, a spectral matrix, a cached image set and six DataLoader
+workers without swapping.</p>
+<p><strong>What actually eats RAM, in order:</strong> cached decoded images across workers; mid-infrared spectra once you
+start doing calibration transfer on thousands of rows; micro-CT volumes if that arm is ever revived (a
+512³ volume is a quarter gigabyte each, and augmentation multiplies it); and a local language model, where a
+30 B model at 4-bit wants about 20 GB before anything else runs. None of those four is in the first year.</p>
+<p><strong>Why two sticks and not four.</strong> AM5 is dual channel. Four DIMMs means two per channel, which loads the
+memory controller, forces lower speeds and makes memory training fragile — the classic “fine for a week,
+then a random crash under load.” Two sticks at 6000 CL30 is the configuration the platform was designed
+for. This is one of the few places where less is faster.</p>
+<p><strong>Why not two 96 GB sticks.</strong> Because there is no such consumer part. 96 GB on AM5 is reached as
+<strong>2 × 48 GB</strong>; 96 GB modules are registered or multiplexed server DIMMs and do not go in a desktop board.
+Anyone quoting a 2 × 96 GB desktop build is quoting a different platform.</p>
+<p><strong>Why not two 64 GB sticks (128 GB).</strong> Three reasons, in order of importance:</p>
+<ol>
+<li><strong>Support is conditional.</strong> 64 GB unbuffered DIMMs need a recent AGESA and a board whose QVL lists
+them. It works on many current AM5 boards and fails on others, and the failure is not a clean no-boot —
+it is instability under load, which is the worst kind.</li>
+<li><strong>Cost per gigabyte is worse.</strong> The high-density sticks carry a premium for capacity this work does not
+use in year one.</li>
+<li><strong>Speed falls.</strong> Large-capacity dual-rank kits commonly settle at 5200–5600 rather than 6000, and memory
+bandwidth is what feeds the CPU-side augmentation loop.</li>
+</ol>
+<p><strong>If you want headroom, buy 2 × 48 GB.</strong> Same two-stick discipline, better price per gigabyte, inside the
+platform’s supported envelope, and 96 GB covers the spectral pipeline and a local model at the same time.
+The money not spent on 128 GB buys the second NVMe, which is the bottleneck you will actually hit.</p>
+<p><strong>ECC: not for this machine, and here is the honest reasoning.</strong> Error-correcting memory matters when a
+flipped bit silently corrupts a result someone else will rely on. This is a farm lab: the numbers get
+checked against a jar of soil and a lab invoice, they are repeated next season, and a wrong answer shows up
+as a bad crop decision long before it shows up as a retraction. The cost of ECC here is a workstation
+platform, registered DIMMs and a case of its own. That money buys more ground truth, and better ground truth
+buys more accuracy than ECC ever will. Recorded as a decision, not an oversight — and if this ever starts
+producing numbers that other people depend on, the decision reverses.</p>
+<h3 id="82-bios-settings-that-matter-in-order"><a class="header" href="#82-bios-settings-that-matter-in-order">8.2 BIOS settings that matter, in order</a></h3>
+<ol>
+<li><strong>Above 4G Decoding: Enabled. Resizable BAR: Enabled.</strong> ROCm allocates large buffers; without these the
+driver falls back or fails.</li>
+<li><strong>EXPO off until the machine is proven.</strong> Run at JEDEC for the first week, then enable EXPO and re-test.
+Half of all “random crash under load” stories are memory training.</li>
+<li><strong>IOMMU: Auto/Enabled</strong>, and leave SVM alone unless running VMs.</li>
+<li><strong>Fan curve: aggressive above 70 °C</strong>, because the GPU’s heat is the case’s problem.</li>
+<li><strong>No overclocking of anything, ever, on a machine that produces numbers.</strong> A 3% faster run is not worth
+a corrupted result.</li>
+</ol>
+<h3 id="83-first-boot-verification-in-the-order-that-catches-failures"><a class="header" href="#83-first-boot-verification-in-the-order-that-catches-failures">8.3 First-boot verification, in the order that catches failures</a></h3>
+<pre><code class="language-bash"># thermal
+sensors | grep -E "Tctl|edge|junction"
+# memory, 1 hour before trusting anything
+command -v memtester &amp;&amp; sudo memtester 48G 1
+# storage
+sudo smartctl -a /dev/nvme0 | head -20
+# GPU stability, 10 minutes
+python3 - &lt;&lt;'PY'
+import torch, time
+a = torch.randn(8192, 8192, device="cuda", dtype=torch.float16)
+t = time.time()
+for _ in range(200): b = a @ a
+torch.cuda.synchronize()
+print(f"{200/(time.time()-t):.1f} matmuls/s")
+PY
+# and record it
+mkdir -p bench &amp;&amp; date &gt; bench/D0-first-boot.txt
+</code></pre>
+<p><strong>Write the numbers down.</strong> D0 is not “the machine boots.” D0 is a file with a date, a kernel version, a
+PyTorch version, a matmul rate, a tokens/s figure and a junction temperature in it.</p>
+<p><strong>And record the ceiling while you are at it.</strong> The bench file should say where this machine stops: the
+largest image batch that fits in 24 GB, the biggest model that trains overnight, the dataset that no longer
+fits. That paragraph is the most valuable page in the build section, because it is the only honest answer to
+“what would the next machine have to be?</p>
+<hr>
+<h2 id="9-budget-with-the-gpu-already-in-hand"><a class="header" href="#9-budget-with-the-gpu-already-in-hand">9. Budget, with the GPU already in hand</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Line</th><th>Lean</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>Core build (CPU, board, RAM, storage, cooler, case)</td><td>$1,060–$1,760</td><td>§8.1</td></tr>
+<tr><td>Imaging rig (hood, LED panel, colour cards, mounts)</td><td>$200–$400</td><td>two rigs; the highest-ROI money in the project</td></tr>
+<tr><td>Reference lab, first batch (40 samples × $50)</td><td>$2,000</td><td>trains the first model; later batches only where uncertain</td></tr>
+<tr><td>Spectral subset (30 samples × $40)</td><td>$1,200</td><td>the honest route to D6</td></tr>
+<tr><td>Probes (moisture, EC, pH) + penetrometer</td><td>$200–$400</td><td>moisture is the covariate that saves the model</td></tr>
+<tr><td>Lab consumables, bags, rings, stakes, ladder</td><td>$100–$200</td><td></td></tr>
+<tr><td><strong>Total, year one</strong></td><td><strong>$4,760–$5,960</strong></td><td>excluding GPU and PSU, both already owned</td></tr>
+</tbody>
+</table>
+</div>
+<p>**What to spend last, not first.**<strong>The budget is the instrument, not an apology.</strong> A number of this size forces the order of work: ground
+truth before capacity, rig before GPU, one lot before two. Bang per buck is not a slogan about being cheap;
+it is a method for finding out which dollar was actually doing the work. A bigger GPU. The 7900 XTX is already more than the data justifies.
+Money goes into the rig and the ground truth, which is where a cheap camera gets its accuracy.</p>
+<hr>
+<h2 id="10-risks-and-what-would-tell-you-early"><a class="header" href="#10-risks-and-what-would-tell-you-early">10. Risks, and what would tell you early</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Risk</th><th>Early signal</th><th>Response</th></tr>
+</thead>
+<tbody>
+<tr><td>Moisture confound dominates the model</td><td>class confusions track the wet/dry labels</td><td>add moisture output, restrict to a state, or add the probe</td></tr>
+<tr><td>Two lots are not enough to generalise</td><td>lot B degrades past tolerance at D9</td><td>publish the limit; do not pretend; add a third site</td></tr>
+<tr><td>Lab cost runs away</td><td>first batch exceeds $60/sample at n=40</td><td>cut to texture + organic matter only; skip the nutrient panel</td></tr>
+<tr><td>ROCm breaks on an update</td><td><code>torch.cuda.is_available()</code> false after upgrade</td><td>container route; pin versions; never upgrade mid-experiment</td></tr>
+<tr><td>The card throttles</td><td>junction &gt; 95 °C under load</td><td>case airflow, undervolt, cap power 10%</td></tr>
+<tr><td>The build never finishes</td><td>parts arriving over months</td><td>buy the whole core at once, or borrow a machine for D1–D3</td></tr>
+<tr><td>Deliverables become documentation</td><td>no artifact with a date</td><td>the D-table is the schedule; a deliverable without a test is deleted</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="11-the-first-ninety-days-dated"><a class="header" href="#11-the-first-ninety-days-dated">11. The first ninety days, dated</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Weeks</th><th>What exists at the end</th></tr>
+</thead>
+<tbody>
+<tr><td>1–2</td><td>Core build complete on the owned PSU, cable routing checked, D0 bench file written</td></tr>
+<tr><td>3–4</td><td>Rig built, protocol written, D1 repeatability proven on one sample</td></tr>
+<tr><td>5–8</td><td>20 grid points on lot A sampled, 40 samples at the lab, D2 complete</td></tr>
+<tr><td>9–10</td><td>D3 published with checksums and a stranger’s verification</td></tr>
+<tr><td>11–12</td><td>D7 feature store querying both lots from SSURGO and SoilGrids</td></tr>
+<tr><td>13–14</td><td>D4 triage model, macro-F1 and calibration reported honestly</td></tr>
+<tr><td>15–16</td><td>D5 referral logic; the first season’s lab spend, cut</td></tr>
+</tbody>
+</table>
+</div>
+<p>If week 14 arrives with no model, the failure is upstream and the answer is not a bigger model. It is
+week 5’s sampling sheet, or week 3’s rig, or week 1’s build log.</p>
+<hr>
+<h2 id="12-bottom-line"><a class="header" href="#12-bottom-line">12. Bottom line</a></h2>
+<p><em>If a skimmer reads one paragraph of this document, it should be this one.</em></p>
+<p><strong>A farm lab picks the lowest hanging fruit with the cheapest machine that can reach it, writes down where
+that machine stopped, and hands the next person a smaller bill.</strong> The three questions are texture, organic
+matter and structure, and the fourth answer is “I do not know, send it to the lab.” The GPU is already more
+compute than the data justifies, which is the correct amount: enough to stop thinking about compute, not
+enough to stop thinking about the constraint. Nothing enters the box because it is impressive. That is the
+whole method, and everything above is bookkeeping for it.</p>
+<p><strong>Build the machine once, to spec, and write its numbers down. Photograph soil in a box with a colour card,
+every time, forever. Buy ground truth where it decides something, and never anywhere else. Publish the
+dataset so a stranger can check it, and publish the model card so a stranger can break it.</strong></p>
+<p><strong>Bang per buck is the discipline, and triage is the product.</strong> Six properties would be a research
+programme; three, plus a refusal, is a tool a farmer can run in a season. The constrained machine is not the
+short version of a bigger plan; it is the only honest way to learn where the limits are — and the limits are
+the findings.The card you already own is enough. What is scarce is not compute; it is the sample you did not take, the
+card you did not put in frame, and the checksum you did not write down.</p>
 
                     </main>
 

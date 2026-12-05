@@ -329,7 +329,7 @@ confirm on the box is that two 8-pin PCIe cables are present, which is the stand
 
 > **REVIEW THE BUILD BEFORE YOU ORDER ANYTHING.** The numbers in the fifth column are approximate and
 > roughly current, not quotes — and the parts below are a starting configuration, not a shopping list. Walk
-> the checklist in §8.3 before a single box arrives, because returns cost more time than reviews, and one
+> the checklist in §8.1b before a single box arrives, because returns cost more time than reviews, and one
 > wrong part turns a weekend build into a month of waiting.
 
 **The ranges are approximate on purpose.** Retailers answer this machine with `403` and the search engines
@@ -337,24 +337,6 @@ serve challenge pages, so nothing here is a live quote; memory and flash prices 
 64 GB kit that was $200 two years ago is not $200 now. Treat every figure as ±20% and price the build the
 same week you buy it. If the total lands above the top of the range, buy less storage rather than slower
 silicon.
-
-### 8.1b Before you order: the six checks
-
-| Check | Why it bites if you skip it |
-|---|---|
-| **Board BIOS supports the CPU out of the box** | A board flashed for an older AGESA will not post a newer chip, and many boards cannot flash without a CPU |
-| **RAM kit is on the board's QVL at the speed you intend** | 6000 CL30 on a 2-DIMM kit is usually fine; "usually" is not a guarantee, and the failure is instability under load, not a won't-boot |
-| **GPU length and slot thickness fit the case** | 7900 XTX partner cards run 320–345 mm and three slots; a mid-tower that "supports 360 mm" often means with the front fans removed |
-| **Cooler clears the RAM and the GPU backplate** | A 360 rad in the top is the safe answer; a 170 mm air cooler over tall DIMMs is not |
-| **PSU cables reach, separately** | Two separate 8-pin PCIe cables, no daisy-chain, no adapters; measure the run in the case you actually buy |
-| **M.2 slots are not shared with the x16 slot** | On some boards populating the second M.2 drops the GPU to x8, which halves memory bandwidth to the card |
-
-**Only then order**, in one go if you can: the build is a system, and a machine assembled over three months is
-a machine whose D0 date keeps moving.
-
-**Rough money, excluding GPU and PSU (both owned):** CPU $350–$550, board $200–$350, RAM $180–$260, storage $180–$320,
-cooler $60–$130, case $90–$150. **Total $1,060–$1,760.** Prices move; the *criteria* are the deliverable,
-the numbers are today's.
 
 ### 8.1a Memory: capacity, sticks, and the honest ceiling
 
@@ -398,6 +380,24 @@ as a bad crop decision long before it shows up as a retraction. The cost of ECC 
 platform, registered DIMMs and a case of its own. That money buys more ground truth, and better ground truth
 buys more accuracy than ECC ever will. Recorded as a decision, not an oversight — and if this ever starts
 producing numbers that other people depend on, the decision reverses.
+
+### 8.1b Before you order: the six checks
+
+| Check | Why it bites if you skip it |
+|---|---|
+| **Board BIOS supports the CPU out of the box** | A board flashed for an older AGESA will not post a newer chip, and many boards cannot flash without a CPU |
+| **RAM kit is on the board's QVL at the speed you intend** | 6000 CL30 on a 2-DIMM kit is usually fine; "usually" is not a guarantee, and the failure is instability under load, not a won't-boot |
+| **GPU length and slot thickness fit the case** | 7900 XTX partner cards run 320–345 mm and three slots; a mid-tower that "supports 360 mm" often means with the front fans removed |
+| **Cooler clears the RAM and the GPU backplate** | A 360 rad in the top is the safe answer; a 170 mm air cooler over tall DIMMs is not |
+| **PSU cables reach, separately** | Two separate 8-pin PCIe cables, no daisy-chain, no adapters; measure the run in the case you actually buy |
+| **M.2 slots are not shared with the x16 slot** | On some boards populating the second M.2 drops the GPU to x8, which halves memory bandwidth to the card |
+
+**Only then order**, in one go if you can: the build is a system, and a machine assembled over three months is
+a machine whose D0 date keeps moving.
+
+**Rough money, excluding GPU and PSU (both owned):** CPU $350–$550, board $200–$350, RAM $180–$260, storage $180–$320,
+cooler $60–$130, case $90–$150. **Total $1,060–$1,760.** Prices move; the *criteria* are the deliverable,
+the numbers are today's.
 
 ### 8.2 BIOS settings that matter, in order
 

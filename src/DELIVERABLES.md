@@ -316,16 +316,41 @@ confirm on the box is that two 8-pin PCIe cables are present, which is the stand
 
 ### 8.1 The core, and why
 
-| Part | Pick | Bang-for-buck reasoning | Alternatives |
-|---|---|---|---|
-| **CPU** | Ryzen 9 9900X (12C/24T, 120 W) or 7950X (16C/32T) if the price is right | Training feeds a GPU from CPU-side decoding and augmentation; 12 fast cores is the knee of the curve. X3D parts cost more for cache that a training loop does not use | 9950X for the last 15%; 9700X if budget-bound |
-| **Motherboard** | B650E or X670E, ATX, one PCIe 5.0/4.0 x16 slot wired from the CPU, 2+ M.2 slots, **Above 4G Decoding and Resizable BAR exposed in BIOS** | The GPU needs x16 from the CPU, not a chipset lane. Two NVMe slots keeps data and OS apart. Exposed 4G/RBAR matters for ROCm stability | ASUS ProArt X670E-Creator (IO), ASRock B650E Taichi, MSI MAG X670E Tomahawk |
-| **RAM** | 2 × 32 GB DDR5-6000 CL30 (64 GB) | Two sticks, not four: AM5 is far more stable at 6000 with two DIMMs. 64 GB holds a spectral pipeline and the OS comfortably | 2 × 48 GB (96 GB) is the sweet spot for headroom — see §8.1a |
-| **Storage** | 1 TB NVMe Gen4 (OS) + 2–4 TB NVMe Gen4 (data/scratch) | Random-read of image patches saturates before the GPU does. Datasets are small; scratch and checkpoints are not | single 4 TB if slots are scarce |
-| **Cooling (CPU)** | 360 mm AIO (Arctic Liquid Freezer III class) **or** a large dual-tower air cooler | A 7900 XTX dumps 355 W into the case; a CPU air cooler that recirculates that is a space heater. Air is fine only with strong case airflow | Peerless Assassin-class air if the case is a mesh tower |
-| **Case** | Mesh front, 3 × 140 mm intake, room for a 360 rad, ≥ 400 mm GPU clearance | The GPU is the thermal problem, not the CPU. Mesh and three intakes solve it for $100 | Fractal Meshify/Torrent class, Lian Li Lancool class |
-| **PSU** | **owned: ASUS TUF Gaming 1200 W Gold, full cabling** | 655+ W of headroom against a 355 W card; two separate 8-pin cables cover the transients that smaller units choke on | buy nothing |
-| **Extras** | 2.5 GbE (usually on board), a cheap UPS if the grid is rural | One bad outage during a 6-hour training run costs more than the UPS | — |
+| Part | Pick | Bang-for-buck reasoning | Alternatives | Street price, 2026-12-05 (verify) |
+|---|---|---|---|---|
+| **CPU** | Ryzen 9 9900X (12C/24T, 120 W) or 7950X (16C/32T) if the price is right | Training feeds a GPU from CPU-side decoding and augmentation; 12 fast cores is the knee of the curve. X3D parts cost more for cache that a training loop does not use | 9950X for the last 15%; 9700X if budget-bound | $400–$520 (9900X); $450–$600 (7950X) |
+| **Motherboard** | B650E or X670E, ATX, one PCIe 5.0/4.0 x16 slot wired from the CPU, 2+ M.2 slots, **Above 4G Decoding and Resizable BAR exposed in BIOS** | The GPU needs x16 from the CPU, not a chipset lane. Two NVMe slots keeps data and OS apart. Exposed 4G/RBAR matters for ROCm stability | ASUS ProArt X670E-Creator (IO), ASRock B650E Taichi, MSI MAG X670E Tomahawk | $220–$340 (B650E); $450–$520 (ProArt X670E) |
+| **RAM** | 2 × 32 GB DDR5-6000 CL30 (64 GB) | Two sticks, not four: AM5 is far more stable at 6000 with two DIMMs. 64 GB holds a spectral pipeline and the OS comfortably | 2 × 48 GB (96 GB) is the sweet spot for headroom — see §8.1a | $220–$380 for 2×32 GB — rising; 2×48 GB $380–$600 |
+| **Storage** | 1 TB NVMe Gen4 (OS) + 2–4 TB NVMe Gen4 (data/scratch) | Random-read of image patches saturates before the GPU does. Datasets are small; scratch and checkpoints are not | single 4 TB if slots are scarce | $80–$130 (1 TB Gen4); $260–$420 (4 TB Gen4) |
+| **Cooling (CPU)** | 360 mm AIO (Arctic Liquid Freezer III class) **or** a large dual-tower air cooler | A 7900 XTX dumps 355 W into the case; a CPU air cooler that recirculates that is a space heater. Air is fine only with strong case airflow | Peerless Assassin-class air if the case is a mesh tower | $110–$150 (360 AIO); $45–$70 (dual-tower air) |
+| **Case** | Mesh front, 3 × 140 mm intake, room for a 360 rad, ≥ 400 mm GPU clearance | The GPU is the thermal problem, not the CPU. Mesh and three intakes solve it for $100 | Fractal Meshify/Torrent class, Lian Li Lancool class | $100–$170 (mesh mid-tower) |
+| **PSU** | **owned: ASUS TUF Gaming 1200 W Gold, full cabling** | 655+ W of headroom against a 355 W card; two separate 8-pin cables cover the transients that smaller units choke on | buy nothing | $0 — owned |
+| **Extras** | 2.5 GbE (usually on board), a cheap UPS if the grid is rural | One bad outage during a 6-hour training run costs more than the UPS | — | $0–$120 (UPS, if wanted) |
+
+> **REVIEW THE BUILD BEFORE YOU ORDER ANYTHING.** The numbers in the fifth column are approximate and
+> roughly current, not quotes — and the parts below are a starting configuration, not a shopping list. Walk
+> the checklist in §8.3 before a single box arrives, because returns cost more time than reviews, and one
+> wrong part turns a weekend build into a month of waiting.
+
+**The ranges are approximate on purpose.** Retailers answer this machine with `403` and the search engines
+serve challenge pages, so nothing here is a live quote; memory and flash prices have been climbing, and a
+64 GB kit that was $200 two years ago is not $200 now. Treat every figure as ±20% and price the build the
+same week you buy it. If the total lands above the top of the range, buy less storage rather than slower
+silicon.
+
+### 8.1b Before you order: the six checks
+
+| Check | Why it bites if you skip it |
+|---|---|
+| **Board BIOS supports the CPU out of the box** | A board flashed for an older AGESA will not post a newer chip, and many boards cannot flash without a CPU |
+| **RAM kit is on the board's QVL at the speed you intend** | 6000 CL30 on a 2-DIMM kit is usually fine; "usually" is not a guarantee, and the failure is instability under load, not a won't-boot |
+| **GPU length and slot thickness fit the case** | 7900 XTX partner cards run 320–345 mm and three slots; a mid-tower that "supports 360 mm" often means with the front fans removed |
+| **Cooler clears the RAM and the GPU backplate** | A 360 rad in the top is the safe answer; a 170 mm air cooler over tall DIMMs is not |
+| **PSU cables reach, separately** | Two separate 8-pin PCIe cables, no daisy-chain, no adapters; measure the run in the case you actually buy |
+| **M.2 slots are not shared with the x16 slot** | On some boards populating the second M.2 drops the GPU to x8, which halves memory bandwidth to the card |
+
+**Only then order**, in one go if you can: the build is a system, and a machine assembled over three months is
+a machine whose D0 date keeps moving.
 
 **Rough money, excluding GPU and PSU (both owned):** CPU $350–$550, board $200–$350, RAM $180–$260, storage $180–$320,
 cooler $60–$130, case $90–$150. **Total $1,060–$1,760.** Prices move; the *criteria* are the deliverable,

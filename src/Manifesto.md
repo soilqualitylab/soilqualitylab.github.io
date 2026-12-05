@@ -1,14 +1,14 @@
-# 52 weeks: mycoremediation, soil ecosystems and perennial systems
+# Project Initiation: 52 weeks of Literature Review
 
-*An annotated bibliography, one week at a time. Free. Self-led. No tool required.*
+PREPARATION for developing [the initial ML/AI system deliverable of the project](DELIVERABLES.md)... this starts with much deeper background in topics such as mycoremediation, soil ecosystems and perennial systems
 
-**Standing exclusion: the warming frame.** The anthropogenic climate hypothesis was AGGRESSIVELY REMOVED the scope in this reading list and in everything downstream of it. Warming, emissions, greenhouse-gas mitigation, "climate-smart", climate scenarios and projections, climate attribution, net zero and atmospheric carbon removal are excluded from any future search. Weather that happened is agriculture — frost dates, growing-degree days, drought years — and stays.
+***A relatively simple annotated bibliography, developed one week at a time. Obviously FREE. Self-led on the AWESOME repository model of GitHub lists. No tools/gear required.***
 
 ---
 
 ## Block 1 · Weeks 1–4 · Soil ecosystems: foundations
 
-**Season (Jan) and practice.** Indoors. Ground frozen in zones 3–5. Map the lots, read, look at last autumn's litter under a hand lens.
+**Season (Jan) and practice.** Indoors. Ground frozen in zones 3–5. Get out the camera and take tons of pictures. Possibly map the lots or exploring simple mapping software that is readily available, mostly just look at images and use AI to analyze and assist in questions and reading, look at last autumn's litter under much, much greater scrutiny.
 
 ### Week 1 · 2027-01-04 · Soil food webs and biodiversity
 

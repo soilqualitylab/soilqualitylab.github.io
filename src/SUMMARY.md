@@ -2,6 +2,22 @@
 
 - [ML/AI Ops Engineering Development](Manifesto.md)
 
+  - [Causal Engineering BASB Methodology](./nested/METHODOLOGY.md)
+    - [Projects](./1.Projects/Template.md)
+    - [Areas](./2.Areas/Template.md)
+      - [Foundation Model Topics](./2.Areas/00FoundationModelTopics.md) 
+    - [Resources](./3.Resources/Template.md)
+    - [Archives](./4.Archives/Template.md)
+
+  - [Strategic BASB Roadmap](./nested/ROADMAP.md)
+  - [Intelligence Gathering and References](References.md)
+      - [Resource Management Methodologies In Personal Knowledge Engineering](./nested/nested/001_1.md)
+      - [Note Capturing Systems In Personal Knowledge Management](./nested/nested/001_2.md)
+  - [Research Dashboard/Repositories](RESEARCH_DASHBOARD.md)
+
+
+- [ML/AI System Deliverables](DELIVERABLES.md)
+  - [Community Development Pipeline](./PIPELINE.md)
   - [Phase 1](1.md)
       - [Module 1](./nested/001.md) ... 
       - [Module 2](./nested/002.md) ... 
@@ -32,16 +48,3 @@
   - [Phase 3](3.md)
   - [Phase 4](4.md)
 
-- [Deliverables](DELIVERABLES.md)
-  - [Pipeline](./PIPELINE.md)
-  - [Research Dashboard](RESEARCH_DASHBOARD.md)
-  - [Methodology](./nested/METHODOLOGY.md)
-    - [Projects](./1.Projects/Template.md)
-    - [Areas](./2.Areas/Template.md)
-      - [Foundation Model Topics](./2.Areas/00FoundationModelTopics.md) 
-    - [Resources](./3.Resources/Template.md)
-    - [Archives](./4.Archives/Template.md)
-  - [Roadmap](./nested/ROADMAP.md)
-  - [References](References.md)
-      - [Resource Management Methodologies In Personal Knowledge Engineering](./nested/nested/001_1.md)
-      - [Note Capturing Systems In Personal Knowledge Management](./nested/nested/001_2.md)

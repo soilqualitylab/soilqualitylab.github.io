@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Phase 4 - Soil Quality Lab Reading List</title>
+        <title>Using the Laboratory -- Phase 4 - An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</title>
 
 
         <!-- Custom HTML head -->
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-27aa0cc3.js";
+            window.path_to_searchindex_js = "searchindex-8d8012e8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-f6dc2680.js"></script>
+        <script src="toc-89017066.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
+                    <h1 class="menu-title">An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,307 +174,214 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="deployment--applications-phase"><a class="header" href="#deployment--applications-phase"><strong>Deployment &amp; Applications Phase</strong></a></h1>
-<h2 id="modules-76-100"><a class="header" href="#modules-76-100">Modules 76-100</a></h2>
-<p><strong>Module 76: Model Serving Infrastructure for Agriculture</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Differentiate between general-purpose APIs (Module 20) and high-performance model serving infrastructure.</li>
-<li><strong>Hour 3-4:</strong> Introduce TensorFlow Serving architecture, including the SavedModel format and the model server binary.</li>
-<li><strong>Hour 5-6:</strong> Deploy a TensorFlow model and interact with its REST and gRPC APIs for high-throughput inference.</li>
-<li><strong>Hour 7-8:</strong> Introduce TorchServe architecture, including model archives (.mar files) and management/inference APIs.</li>
-<li><strong>Hour 9-10:</strong> Implement model versioning policies and perform canary deployments for safe, zero-downtime model updates.</li>
-<li><strong>Hour 11-12:</strong> Optimize for throughput using dynamic batching and deploying on GPU-enabled hardware.</li>
-<li><strong>Hour 13-14:</strong> Design a scalable architecture using Kubernetes auto-scaling for seasonal load and a CDN for geographic distribution.</li>
-<li><strong>Final Challenge:</strong> Deploy a soil property prediction model on Kubernetes using TorchServe, complete with a versioning and auto-scaling strategy.</li>
-</ul>
+                        <h1 id="phase-4--the-pipeline-as-the-product"><a class="header" href="#phase-4--the-pipeline-as-the-product">Phase 4 — The Pipeline as the Product</a></h1>
+<p><em>Modules 76–100. Twenty-five investigations into the thing that actually ships: a knowledge pipeline that turns
+reading, sampling and imaging into claims a man can act on, visible on a dashboard, reproducible next year.</em></p>
+<p><strong>The reframing.</strong> The old Phase 4 was model serving, Kubernetes, TorchServe, blockchain carbon credits and
+API platforms — deployment for a business that does not exist. <strong>This phase deploys the thing you have:
+<a href="PIPELINE.html">PIPELINE</a> → <a href="RESEARCH_DASHBOARD.html">RESEARCH_DASHBOARD</a>.</strong> The soil work is the worked example,
+the images are the test data, and the models are workers in the pipeline. The deliverable is not a service; it
+is a <strong>capability you can demonstrate to one farmer, one extension agent, or one neighbour</strong> in an afternoon.</p>
+<p><strong>The one-sentence objective.</strong> <em>Given a question about these two plots, how quickly can this system produce a
+claim with its source, its method, its confidence and its cost — and how quickly can a stranger check it?</em></p>
 <hr>
-<p><strong>Module 77: Mobile Application Development for Field Sampling</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the principles of mobile app development for offline-first, field-based data collection.</li>
-<li><strong>Hour 3-4:</strong> Design a user interface (UI) and user experience (UX) for efficient field data entry on a mobile device.</li>
-<li><strong>Hour 5-6:</strong> Build the core application using a cross-platform framework like React Native or Flutter.</li>
-<li><strong>Hour 7-8:</strong> Implement offline capability using a local mobile database (e.g., SQLite) and data synchronization logic.</li>
-<li><strong>Hour 9-10:</strong> Integrate with the device’s native hardware, including GPS for location tagging and the camera for sample photos.</li>
-<li><strong>Hour 11-12:</strong> Deploy an optimized, on-device model (from Module 22) for real-time feedback and quality control.</li>
-<li><strong>Hour 13-14:</strong> Implement secure data submission from the mobile app to the central API.</li>
-<li><strong>Final Challenge:</strong> Build a complete mobile app for soil sampling that works offline, captures location and photo data, and provides on-device soil color classification.</li>
-</ul>
+<h2 id="block-a--modules-7681--make-the-dashboard-real"><a class="header" href="#block-a--modules-7681--make-the-dashboard-real">Block A · Modules 76–81 · Make the dashboard real</a></h2>
+<h3 id="76--six-tiles-and-no-more"><a class="header" href="#76--six-tiles-and-no-more">76 · Six tiles and no more</a></h3>
+<p><strong>Question.</strong> Which six numbers would make you cancel a week’s work if they moved the wrong way?
+<strong>Reuse.</strong> The tile set already named in Phase 2: <code>D-SOURCE</code>, <code>D-CLAIM</code>, <code>D-CONTRADICTION</code>, <code>D-PROVENANCE</code>,
+<code>D-COST</code>, <code>D-STALE</code>. Nothing new.
+<strong>Do.</strong> Implement all six from one pre-build script over frontmatter and <code>claims.jsonl</code>.
+<strong>Artifact and gate.</strong> <code>tools/dashboard.py</code> plus a <code>make dashboard</code> target; every tile renders after
+<code>mdbook build</code>.
+<strong>Pipeline → dashboard.</strong> P5 → all tiles.</p>
+<h3 id="77--the-tile-that-tells-you-what-to-read-next"><a class="header" href="#77--the-tile-that-tells-you-what-to-read-next">77 · The tile that tells you what to read next</a></h3>
+<p><strong>Question.</strong> Of everything in the inbox, which item would change the most decisions?
+<strong>Reuse.</strong> Claim-graph centrality: how many existing claims depend on the item’s topic. The Causal.Engineering
+graph again, at farm scale.
+<strong>Do.</strong> Rank the inbox by dependency count, not by recency.
+<strong>Artifact and gate.</strong> <code>D-NEXT</code> tile; the ranking justified per item by a named dependent claim.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-CLAIM</code>.</p>
+<h3 id="78--staleness-is-a-feature-not-an-accident"><a class="header" href="#78--staleness-is-a-feature-not-an-accident">78 · Staleness is a feature, not an accident</a></h3>
+<p><strong>Question.</strong> Which claims have outlived their review date, and which have been superseded silently?
+<strong>Reuse.</strong> The <code>vintage</code> frontmatter field; published half-lives for soil-property measurements from your own
+revisits (Phase 1, module 20).
+<strong>Do.</strong> Auto-flag anything past its half-life; require an explicit supersede record to clear it.
+<strong>Artifact and gate.</strong> <code>D-STALE</code> with a review date per claim; nothing disappears, it ages.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-STALE</code>.</p>
+<h3 id="79--the-contradiction-tile-earns-its-place"><a class="header" href="#79--the-contradiction-tile-earns-its-place">79 · The contradiction tile earns its place</a></h3>
+<p><strong>Question.</strong> Can a reader see, in one screen, the two claims that cannot both be true and the experiment that
+settles them?
+<strong>Reuse.</strong> <code>contradictions-ranked.md</code> from Phase 3, module 67.
+<strong>Do.</strong> One row per contradiction: claim A, claim B, cost to settle, who depends on it.
+<strong>Artifact and gate.</strong> <code>D-CONTRADICTION</code> renders with at least three live rows from your own corpus.
+<strong>Pipeline → dashboard.</strong> P3 → <code>D-CONTRADICTION</code>.</p>
+<h3 id="80--print-the-assumptions-on-the-page"><a class="header" href="#80--print-the-assumptions-on-the-page">80 · Print the assumptions on the page</a></h3>
+<p><strong>Question.</strong> Where does a reader see what this system assumes, without reading the whole book?
+<strong>Reuse.</strong> The <code>ASSUMPTIONS.md</code> idea and the manifesto’s own bets table.
+<strong>Do.</strong> A tile listing the ten assumptions the pipeline rests on, each with its kill condition.
+<strong>Artifact and gate.</strong> <code>D-ASSUMPTION</code> section, versioned; changes to it appear in the weekly review diff.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="81--the-dashboard-on-the-phone-in-the-field"><a class="header" href="#81--the-dashboard-on-the-phone-in-the-field">81 · The dashboard on the phone, in the field</a></h3>
+<p><strong>Question.</strong> Can you check a sample against the corpus while standing in the plot?
+<strong>Reuse.</strong> mdBook’s static output and GitHub Pages; no app, no login, no service.
+<strong>Do.</strong> Load the built book on the phone offline; click a grid point and read its history.
+<strong>Artifact and gate.</strong> Screenshot plus latency; works with no signal after first load.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-SOURCE</code>.</p>
 <hr>
-<p><strong>Module 78: Decision Support System Integration</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Survey the landscape of commercial Farm Management Information Systems (FMIS) and Decision Support Systems (DSS).</li>
-<li><strong>Hour 3-4:</strong> Introduce the key data interoperability standards in agriculture, such as ADAPT and ISO 11783 (ISOBUS).</li>
-<li><strong>Hour 5-6:</strong> Build a data connector to ingest field boundary and historical yield data from a popular FMIS.</li>
-<li><strong>Hour 7-8:</strong> Design an API client that pushes model predictions (e.g., nitrogen recommendations) back to the FMIS.</li>
-<li><strong>Hour 9-10:</strong> Create prescription maps (e.g., variable rate fertility maps) in formats compatible with farm equipment.</li>
-<li><strong>Hour 11-12:</strong> Handle the challenges of data cleaning and semantic harmonization between different platform standards.</li>
-<li><strong>Hour 13-14:</strong> Develop a workflow that uses our model API to generate and deliver a variable rate prescription to a farm manager.</li>
-<li><strong>Final Challenge:</strong> Build a complete integration that pulls field data from a farm management platform, sends it to your model API, and pushes a variable rate prescription map back.</li>
-</ul>
+<h2 id="block-b--modules-8287--the-pipeline-end-to-end"><a class="header" href="#block-b--modules-8287--the-pipeline-end-to-end">Block B · Modules 82–87 · The pipeline, end to end</a></h2>
+<h3 id="82--from-a-paper-to-a-filed-claim-in-one-command"><a class="header" href="#82--from-a-paper-to-a-filed-claim-in-one-command">82 · From a paper to a filed claim in one command</a></h3>
+<p><strong>Question.</strong> What is the shortest path from “I found this paper” to “it is a claim with a span, on a tile”?
+<strong>Reuse.</strong> The Phase-2 ingestion approach, the Phase-3 extractor and the gate from module 64.
+<strong>Do.</strong> <code>make file URL=…</code> that clips, normalises, extracts, checks the span, and proposes a PARA location.
+<strong>Artifact and gate.</strong> One command, one commit, one row in <code>claims.jsonl</code>; a rejected span fails loudly.
+<strong>Pipeline → dashboard.</strong> P0 → P4 → P5.</p>
+<h3 id="83--from-a-sample-to-a-filed-claim"><a class="header" href="#83--from-a-sample-to-a-filed-claim">83 · From a sample to a filed claim</a></h3>
+<p><strong>Question.</strong> What is the shortest path from a bag of soil to a row the dashboard can query?
+<strong>Reuse.</strong> The Phase-1 manifest, the Phase-2 schema, the lab PDF extractor from module 65.
+<strong>Do.</strong> <code>make sample SITE=B3 DEPTH=0-15</code> that creates the record, expects the images and the lab result, and
+refuses to file until both exist.
+<strong>Artifact and gate.</strong> A sample record with no blank cells, or a visible refusal.
+<strong>Pipeline → dashboard.</strong> P0 → P1 → P2 → P5.</p>
+<h3 id="84--from-a-question-to-a-plan"><a class="header" href="#84--from-a-question-to-a-plan">84 · From a question to a plan</a></h3>
+<p><strong>Question.</strong> Given “is the garden plot more compacted than the backyard?”, what does the system produce?
+<strong>Reuse.</strong> The claim graph, the contradiction list and the E-series ladder: the answer is a protocol, not prose.
+<strong>Do.</strong> <code>make ask "…"</code> returns: relevant claims, their confidence, the missing measurement, the protocol, and
+its cost.
+<strong>Artifact and gate.</strong> A generated plan a stranger can execute; every step traceable to a claim or a gap.
+<strong>Pipeline → dashboard.</strong> P2 → P6.</p>
+<h3 id="85--the-weekly-review-mechanised"><a class="header" href="#85--the-weekly-review-mechanised">85 · The weekly review, mechanised</a></h3>
+<p><strong>Question.</strong> What does the Sunday hour actually consist of, and what can the script do first?
+<strong>Reuse.</strong> The Rule of Bruno’s weekly review shape; the <code>D-STALE</code>, <code>D-CONTRADICTION</code> and <code>D-COST</code> tiles.
+<strong>Do.</strong> A generated one-page review: what arrived, what contradicts, what aged, what it cost, what to prune.
+<strong>Artifact and gate.</strong> <code>notes/reviews/YYYY-WW.md</code> regenerated weekly; the human edits, never retypes.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
+<h3 id="86--archiving-without-lying"><a class="header" href="#86--archiving-without-lying">86 · Archiving without lying</a></h3>
+<p><strong>Question.</strong> When a claim dies, where does it go so the death is recorded rather than erased?
+<strong>Reuse.</strong> PARA’s archive rule; the Causal.Engineering “keep the corpses” convention.
+<strong>Do.</strong> Supersede records: old claim, new claim, reason, date, and the experiment that decided it.
+<strong>Artifact and gate.</strong> <code>4.Archives/claims/</code> with a supersede index; <code>D-STALE</code> clears only via a supersede.
+<strong>Pipeline → dashboard.</strong> P4 → <code>D-STALE</code>.</p>
+<h3 id="87--backup-that-survives-the-machine"><a class="header" href="#87--backup-that-survives-the-machine">87 · Backup that survives the machine</a></h3>
+<p><strong>Question.</strong> What does it cost to lose this repository, and what is the cheapest insurance?
+<strong>Reuse.</strong> <code>restic</code> or <code>borg</code> to an external disk; git remote for text; a printed copy of the sample manifest.
+<strong>Do.</strong> Restore to a clean directory and rebuild the book from it.
+<strong>Artifact and gate.</strong> A restore test with a date and a duration; the manifest proven readable without a computer.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-PROVENANCE</code>.</p>
 <hr>
-<p><strong>Module 79: Precision Agriculture Equipment Interface</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the in-cab environment of agricultural machinery and the role of terminals and controllers.</li>
-<li><strong>Hour 3-4:</strong> Cover the fundamentals of the CAN bus protocol used for communication between electronic control units (ECUs) in vehicles.</li>
-<li><strong>Hour 5-6:</strong> Implement a solution to read real-time data (e.g., GPS position, speed, implement status) from a CAN bus simulator.</li>
-<li><strong>Hour 7-8:</strong> Introduce the ISO 11783 (ISOBUS) standard for plug-and-play interoperability between tractors and implements.</li>
-<li><strong>Hour 9-10:</strong> Design and implement a variable-rate control algorithm based on real-time model predictions.</li>
-<li><strong>Hour 11-12:</strong> Send control commands to an implement simulator to adjust application rates on the fly.</li>
-<li><strong>Hour 13-14:</strong> Address the safety and reliability requirements for software that controls physical machinery.</li>
-<li><strong>Final Challenge:</strong> Create a complete software loop that reads soil sensor data, runs an on-device model, and sends variable-rate control commands to a simulated fertilizer spreader.</li>
-</ul>
+<h2 id="block-c--modules-8894--demonstrate-it-to-a-human"><a class="header" href="#block-c--modules-8894--demonstrate-it-to-a-human">Block C · Modules 88–94 · Demonstrate it to a human</a></h2>
+<h3 id="88--the-one-page-answer-for-a-farmer"><a class="header" href="#88--the-one-page-answer-for-a-farmer">88 · The one-page answer for a farmer</a></h3>
+<p><strong>Question.</strong> What does a person who will never read this book need on a single page?
+<strong>Reuse.</strong> The referral table from Phase 1, module 17; the cost model from module 18.
+<strong>Do.</strong> One page: what the system says, what it does not say, what a lab test costs, what to do next.
+<strong>Artifact and gate.</strong> <code>handouts/farmer-one-page.md</code>, tested on one actual farmer or extension agent.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
+<h3 id="89--the-demonstration-that-takes-an-afternoon"><a class="header" href="#89--the-demonstration-that-takes-an-afternoon">89 · The demonstration that takes an afternoon</a></h3>
+<p><strong>Question.</strong> Can you show the whole loop, live, in three hours, with no slides?
+<strong>Reuse.</strong> One sample, the rig, the phone, the laptop, the dashboard.
+<strong>Do.</strong> Sample, photograph, classify, show the claim, show the cost, show the refusal case.
+<strong>Artifact and gate.</strong> <code>notes/demo-script.md</code> timed to the minute, rehearsed twice; the failure case included.
+<strong>Pipeline → dashboard.</strong> All stages.</p>
+<h3 id="90--when-the-system-says-i-do-not-know"><a class="header" href="#90--when-the-system-says-i-do-not-know">90 · When the system says “I do not know”</a></h3>
+<p><strong>Question.</strong> How do you explain a refusal to someone who came for an answer?
+<strong>Reuse.</strong> The false-accept threshold from Phase 1, module 16; the OOD detector.
+<strong>Do.</strong> Script the refusal, with the reason and the next step; show it three times to three people.
+<strong>Artifact and gate.</strong> <code>notes/refusal-script.md</code>; the reader’s understanding checked, not assumed.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-CLAIM</code>.</p>
+<h3 id="91--teaching-it-to-one-person"><a class="header" href="#91--teaching-it-to-one-person">91 · Teaching it to one person</a></h3>
+<p><strong>Question.</strong> Can somebody else run the loop in a day, from the runbook, without you?
+<strong>Reuse.</strong> The Phase-1 <code>RUNBOOK.md</code>; the dashboard; nothing else.
+<strong>Do.</strong> One person, one day, your chair empty.
+<strong>Artifact and gate.</strong> Their notes on where they got stuck; the runbook patched before the second attempt.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
+<h3 id="92--what-the-local-extension-office-wants"><a class="header" href="#92--what-the-local-extension-office-wants">92 · What the local extension office wants</a></h3>
+<p><strong>Question.</strong> Does anything here matter to the people who already advise farmers?
+<strong>Reuse.</strong> Their existing soil-test interpretation sheets; align vocabulary rather than invent it.
+<strong>Do.</strong> One conversation, one question: what would make this worth their attention, and what would make it a
+nuisance.
+<strong>Artifact and gate.</strong> <code>notes/extension-feedback.md</code>; their words, unedited.
+<strong>Pipeline → dashboard.</strong> P2 → <code>D-CLAIM</code>.</p>
+<h3 id="93--the-claim-a-stranger-can-check-in-five-minutes"><a class="header" href="#93--the-claim-a-stranger-can-check-in-five-minutes">93 · The claim a stranger can check in five minutes</a></h3>
+<p><strong>Question.</strong> What does a checkable claim look like to somebody with no context?
+<strong>Reuse.</strong> The span-in-source gate; the run directory; the model card.
+<strong>Do.</strong> Take one claim and build the five-minute path: source span, method, data hash, run, dashboard row.
+<strong>Artifact and gate.</strong> A stranger reproduces the claim inside five minutes, timed.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="94--publishing-without-overselling"><a class="header" href="#94--publishing-without-overselling">94 · Publishing without overselling</a></h3>
+<p><strong>Question.</strong> What is safe to publish, and what would be a claim you cannot defend?
+<strong>Reuse.</strong> The book’s own refusals section; the rule that no number appears without its interval.
+<strong>Do.</strong> Publish the notes, the claims and the model cards; withhold exact coordinates and raw lab identifiers.
+<strong>Artifact and gate.</strong> A published page with a “what this cannot tell you” section that is not boilerplate.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
 <hr>
-<p><strong>Module 80: Regulatory Compliance for Agricultural AI</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Survey the global landscape of data privacy regulations relevant to agriculture (e.g., GDPR, CCPA).</li>
-<li><strong>Hour 3-4:</strong> Discuss the principles of algorithmic accountability, fairness, and transparency in the context of AI.</li>
-<li><strong>Hour 5-6:</strong> Implement robust audit trails for all model predictions and data access, creating a tamper-evident log.</li>
-<li><strong>Hour 7-8:</strong> Integrate explainable AI (XAI) techniques like SHAP or LIME to generate human-understandable explanations for model predictions.</li>
-<li><strong>Hour 9-10:</strong> Navigate the specific regulations governing agricultural data and environmental reporting.</li>
-<li><strong>Hour 11-12:</strong> Design a “data governance” framework that documents data lineage, model versions, and intended use.</li>
-<li><strong>Hour 13-14:</strong> Prepare documentation and reports required for a third-party algorithmic audit.</li>
-<li><strong>Final Challenge:</strong> Build a wrapper around a trained model that not only returns a prediction but also logs the request and generates a SHAP-based explanation for the output.</li>
-</ul>
+<h2 id="block-d--modules-95100--the-capability-one-year-on"><a class="header" href="#block-d--modules-95100--the-capability-one-year-on">Block D · Modules 95–100 · The capability, one year on</a></h2>
+<h3 id="95--retrain-on-the-whole-year"><a class="header" href="#95--retrain-on-the-whole-year">95 · Retrain on the whole year</a></h3>
+<p><strong>Question.</strong> Does the model trained on four seasons beat the one trained on one?
+<strong>Reuse.</strong> The Phase-1 and Phase-3 pipelines; the seasonal drift study (module 20).
+<strong>Do.</strong> Retrain, compare per-visit, and report the drift the model absorbed.
+<strong>Artifact and gate.</strong> <code>runs/Y2-full/</code>; per-visit metrics, not a pooled average.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="96--the-question-that-the-system-cannot-answer"><a class="header" href="#96--the-question-that-the-system-cannot-answer">96 · The question that the system cannot answer</a></h3>
+<p><strong>Question.</strong> Which question about your soil is still out of reach, and what would reach it?
+<strong>Reuse.</strong> The “not yet possible” list from Phase 1, module 23.
+<strong>Do.</strong> Choose one, write the protocol and its price; file it as the year-two proposal.
+<strong>Artifact and gate.</strong> <code>notes/open-question.md</code>; a costed protocol, not a wish.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
+<h3 id="97--prune-the-pipeline-itself"><a class="header" href="#97--prune-the-pipeline-itself">97 · Prune the pipeline itself</a></h3>
+<p><strong>Question.</strong> Which stage of the pipeline cost more than it returned this year?
+<strong>Reuse.</strong> <code>D-COST</code> and <code>D-SOURCE</code>, over twelve months.
+<strong>Do.</strong> Delete one stage or one tool, and record what broke.
+<strong>Artifact and gate.</strong> A smaller pipeline, with the deletion justified by twelve weeks of counts.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-COST</code>.</p>
+<h3 id="98--hand-it-over"><a class="header" href="#98--hand-it-over">98 · Hand it over</a></h3>
+<p><strong>Question.</strong> If you stopped tomorrow, what would a successor need?
+<strong>Reuse.</strong> <code>RUNBOOK.md</code>, the schema, the manifest, the model cards, the claims ledger, the review notes.
+<strong>Do.</strong> A single <code>HANDOVER.md</code> that links the seven artifacts and states what is unfinished.
+<strong>Artifact and gate.</strong> A successor can name the three current limitations without asking you.
+<strong>Pipeline → dashboard.</strong> All stages.</p>
+<h3 id="99--the-annual-report-five-pages"><a class="header" href="#99--the-annual-report-five-pages">99 · The annual report, five pages</a></h3>
+<p><strong>Question.</strong> What did the year produce that a stranger would call knowledge?
+<strong>Reuse.</strong> The notes, the claims, the contradictions resolved, the runs.
+<strong>Do.</strong> Five pages: the questions, the numbers, the failures, the cost, the open question.
+<strong>Artifact and gate.</strong> <code>notes/YEAR-TWO.md</code>; every claim carries its source and its interval.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
+<h3 id="100--decide-what-this-laboratory-is"><a class="header" href="#100--decide-what-this-laboratory-is">100 · Decide what this laboratory is</a></h3>
+<p><strong>Question.</strong> After two years: is this a research project, a farm tool, a teaching artifact, or a habit?
+<strong>Reuse.</strong> Your own numbers: cost per cycle, cost per answered question, how many decisions it changed.
+<strong>Do.</strong> Choose one, write it down, and cut whatever the other three require. Then set the next year’s single
+experiment.
+<strong>Artifact and gate.</strong> <code>notes/WHAT-THIS-IS.md</code>, one page, dated, with the cut list attached.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
 <hr>
-<p><strong>Module 81: Carbon Credit Quantification Systems</strong></p>
+<h2 id="what-phase-4-refuses"><a class="header" href="#what-phase-4-refuses">What Phase 4 refuses</a></h2>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce the fundamentals of soil carbon markets and the role of MRV (Monitoring, Reporting, Verification) platforms.</li>
-<li><strong>Hour 3-4:</strong> Design a data model for establishing a farm’s historical carbon baseline using both measurements and models.</li>
-<li><strong>Hour 5-6:</strong> Implement the principle of “additionality” by modeling a “business-as-usual” scenario and comparing it to the project scenario.</li>
-<li><strong>Hour 7-8:</strong> Build a system that integrates soil sampling data, model predictions, and management practice information.</li>
-<li><strong>Hour 9-10:</strong> Incorporate uncertainty quantification (from Module 61) to report carbon credits with confidence intervals.</li>
-<li><strong>Hour 11-12:</strong> Use the blockchain concepts from Module 21 to create a transparent and auditable registry for issued credits.</li>
-<li><strong>Hour 13-14:</strong> Generate the documentation and audit trail a land buyer, a lender or a supply-chain customer would actually accept for a measured soil-carbon improvement.</li>
-<li><strong>Final Challenge:</strong> Develop a complete MRV platform that takes farm data, runs a soil carbon model, and issues versioned, auditable carbon credit estimates.</li>
+<li><strong>No service, no platform, no API product.</strong> One machine, one static site, one farmer at a time. An API serves
+users who do not exist; a dashboard serves the man who built it.</li>
+<li><strong>No Kubernetes, no TorchServe, no autoscaling.</strong> The load is: one man, four visits a year, and a laptop.</li>
+<li><strong>No blockchain, no carbon credits, no registry.</strong> Soil carbon as productive capital on your own two lots;
+nothing that needs a consensus mechanism.</li>
+<li><strong>No growth.</strong> No onboarding, no user acquisition, no metrics that count other people’s attention. If a second
+person uses it, they clone the repository and read the runbook.</li>
 </ul>
+<p><strong>The test for every module in this phase:</strong> after it, one of three things is true — a stranger can check a
+claim faster, a decision changed, or the pipeline got smaller. If none of those, the module was decoration.</p>
 <hr>
-<p><strong>Module 82: Supply Chain Integration for Soil Health</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Map the agricultural supply chain from farm to consumer and identify key decision points.</li>
-<li><strong>Hour 3-4:</strong> Design a system that links soil health metrics and management practices to downstream outcomes like crop yield and quality.</li>
-<li><strong>Hour 5-6:</strong> Build a predictive model that forecasts a farm’s potential yield and protein content based on soil model outputs.</li>
-<li><strong>Hour 7-8:</strong> Interface with commodity market data APIs to connect soil health to potential financial outcomes.</li>
-<li><strong>Hour 9-10:</strong> Implement a basic food traceability system that links a final product back to the field and management practices it came from.</li>
-<li><strong>Hour 11-12:</strong> Explore how soil health data can be used to verify sustainability claims for consumer-facing brands.</li>
-<li><strong>Hour 13-14:</strong> Design a data-sharing architecture that securely connects on-farm data with supply chain partners.</li>
-<li><strong>Final Challenge:</strong> Build a prototype system that predicts the “sustainability score” of a bushel of wheat based on the soil management and health data of its source field.</li>
-</ul>
-<hr>
-<p><strong>Module 83: Field Loss and Water-Quality Accounting</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Define the losses that leave a field and cost the farmer money: nitrate, sediment, phosphorus, and the nitrogen that escapes as gas.</li>
-<li><strong>Hour 3-4:</strong> Quantify what stays: water purification in the root zone, infiltration, water holding capacity, and habitat for beneficial insects and pollinators.</li>
-<li><strong>Hour 5-6:</strong> Build a model that estimates the pounds of nitrogen lost from on-farm applications and the timing that loses the most.</li>
-<li><strong>Hour 7-8:</strong> Integrate the soil nitrogen model to predict nitrate leaching and N₂O losses from the rooting zone.</li>
-<li><strong>Hour 9-10:</strong> Model the impact of soil management on water cycles, including infiltration, runoff, and erosion.</li>
-<li><strong>Hour 11-12:</strong> Combine these sub-models into a field-loss accounting tool for a given management practice, priced in dollars of fertilizer and topsoil.</li>
-<li><strong>Hour 13-14:</strong> Create visualizations and reports that communicate the trade-offs of a management practice to the farmer who is paying for the losses.</li>
-<li><strong>Final Challenge:</strong> Develop a field-loss accounting tool that takes a set of management practices and outputs the pounds of nitrogen, tons of soil and inches of water the practice loses or keeps, with a dollar figure attached to each.</li>
-</ul>
-<hr>
-<p><strong>Module 84: Farmer-Centric Interface Design</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the principles of user-centered design and their application to an agricultural audience.</li>
-<li><strong>Hour 3-4:</strong> Conduct user research and develop “farmer personas” to guide the design process.</li>
-<li><strong>Hour 5-6:</strong> Design and prototype an intuitive dashboard for displaying complex soil information using a tool like Figma.</li>
-<li><strong>Hour 7-8:</strong> Implement the principle of “progressive disclosure” to avoid overwhelming users with data.</li>
-<li><strong>Hour 9-10:</strong> Build interactive visualizations (maps, charts) that allow farmers to explore their own data.</li>
-<li><strong>Hour 11-12:</strong> Write clear, concise, and actionable recommendations based on model outputs, avoiding technical jargon.</li>
-<li><strong>Hour 13-14:</strong> Implement context-sensitive help and “just-in-time” educational content within the interface.</li>
-<li><strong>Final Challenge:</strong> Build a working, interactive web dashboard using a framework like Dash or Streamlit that presents a farmer with their soil carbon map and actionable insights.</li>
-</ul>
-<hr>
-<p><strong>Module 85: Multi-Language Support for Global Deployment</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concepts of internationalization (i18n) and localization (l10n) in software development.</li>
-<li><strong>Hour 3-4:</strong> Implement a framework for externalizing all user-facing strings from the application code.</li>
-<li><strong>Hour 5-6:</strong> Build a workflow for managing translations into multiple languages (e.g., Spanish, Portuguese, French).</li>
-<li><strong>Hour 7-8:</strong> Handle the localization of numbers, dates, and measurement units (e.g., acres vs. hectares, lbs/acre vs. kg/ha).</li>
-<li><strong>Hour 9-10:</strong> Adapt the application to handle different regional soil classification systems and terminologies.</li>
-<li><strong>Hour 11-12:</strong> Address the challenges of displaying and processing data in right-to-left (RTL) languages.</li>
-<li><strong>Hour 13-14:</strong> Design a deployment strategy that serves the correct localized version of the application based on the user’s region.</li>
-<li><strong>Final Challenge:</strong> Take the dashboard from the previous module and fully internationalize it, providing translations and unit conversions for at least two different languages/regions.</li>
-</ul>
-<hr>
-<p><strong>Module 86: Cost-Benefit Analysis Frameworks</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the fundamental principles of agricultural economics and cost-benefit analysis.</li>
-<li><strong>Hour 3-4:</strong> Build a model of farm operational costs, including inputs (seed, fertilizer) and activities (tillage, planting).</li>
-<li><strong>Hour 5-6:</strong> Integrate commodity price projections, including market volatility, from external data sources.</li>
-<li><strong>Hour 7-8:</strong> Combine the cost model with our soil and yield prediction models to forecast a practice’s net return.</li>
-<li><strong>Hour 9-10:</strong> Implement a discounted cash flow (DCF) analysis to evaluate the long-term profitability of soil health investments.</li>
-<li><strong>Hour 11-12:</strong> Incorporate the uncertainty from our models into a probabilistic cost-benefit analysis using Monte Carlo simulation.</li>
-<li><strong>Hour 13-14:</strong> Create visualizations that show the range of potential financial outcomes under different scenarios.</li>
-<li><strong>Final Challenge:</strong> Build a tool that takes a proposed management change (e.g., adopting cover crops) and produces a 5-year probabilistic forecast of its financial return on investment.</li>
-</ul>
-<hr>
-<p><strong>Module 87: Weather History, Drought and Seasonal Risk from Local Records</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Assemble the local record: nearest station data, cooperative observer logs, and any on-farm notes going back decades.</li>
-<li><strong>Hour 3-4:</strong> Compute growing-degree days, first and last frost dates, and the distribution of frost-free intervals year by year.</li>
-<li><strong>Hour 5-6:</strong> Build drought and wetness indices from local precipitation and mark the years the garden or the pasture actually failed.</li>
-<li><strong>Hour 7-8:</strong> Quantify the range the site has already seen — driest spring, wettest June, coldest January — and set the boundary of what we model to that observed range.</li>
-<li><strong>Hour 9-10:</strong> Feed the observed range into the soil water and thermal models, so a planting plan is tested against fifty years that happened rather than fifty years imagined.</li>
-<li><strong>Hour 11-12:</strong> Build a “bad year” stress test: a 1988-style drought, a 1993-style wet spring, a late-May frost, and check which practices survive each.</li>
-<li><strong>Hour 13-14:</strong> Publish the record as a table the household uses — planting dates, water needs, which beds fail first — and update it every year.</li>
-<li><strong>Final Challenge:</strong> Produce a one-page site history from local records: frost dates, rainfall range, and the three worst years since 1970, with the soil-water consequences computed rather than assumed.</li>
-</ul>
-<hr>
-<p><strong>Module 88: Policy Decision Support Tools</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Analyze the needs of policymakers and land use planners for regional-scale soil information.</li>
-<li><strong>Hour 3-4:</strong> Scale up our soil models to run across large geographic areas like a county or watershed.</li>
-<li><strong>Hour 5-6:</strong> Implement multi-stakeholder optimization, balancing competing objectives (e.g., maximizing agricultural output vs. minimizing water pollution).</li>
-<li><strong>Hour 7-8:</strong> Design a scenario-based interface where a planner can ask “what if” questions (e.g., “what if we reforest 10% of the marginal farmland?”).</li>
-<li><strong>Hour 9-10:</strong> Model the impact of different conservation policies (e.g., subsidies for cover cropping) on regional environmental outcomes.</li>
-<li><strong>Hour 11-12:</strong> Create summary reports and visualizations designed for a non-technical, policy-making audience.</li>
-<li><strong>Hour 13-14:</strong> Handle the trade-offs and uncertainties in regional planning and communicate them effectively.</li>
-<li><strong>Final Challenge:</strong> Build an interactive web application that allows a user to select different land use policies for a watershed and see the projected impact on soil erosion and carbon sequestration.</li>
-</ul>
-<hr>
-<p><strong>Module 89: Extension Service Training Platforms</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the role of agricultural extension services and the principles of adult education and knowledge transfer.</li>
-<li><strong>Hour 3-4:</strong> Design modular, educational content that explains the output of our soil models to agricultural advisors.</li>
-<li><strong>Hour 5-6:</strong> Build a “case-based” learning platform, where advisors can work through real-world examples from their region.</li>
-<li><strong>Hour 7-8:</strong> Create interactive tools and simulators that allow advisors to explore the effects of different management practices.</li>
-<li><strong>Hour 9-10:</strong> Develop a “train-the-trainer” program and associated materials.</li>
-<li><strong>Hour 11-12:</strong> Implement a certification or badging system to track advisor proficiency with the new tools.</li>
-<li><strong>Hour 13-14:</strong> Build a feedback mechanism for advisors to report issues and contribute local knowledge back to the model developers.</li>
-<li><strong>Final Challenge:</strong> Develop and package a complete training module for agricultural advisors on how to interpret and use the output of the project’s nitrogen recommendation model.</li>
-</ul>
-<hr>
-<p><strong>Module 90: Citizen Science Data Collection</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Explore the potential of citizen science for collecting large-scale soil health data.</li>
-<li><strong>Hour 3-4:</strong> Design simple, low-cost soil observation protocols that can be performed by non-experts.</li>
-<li><strong>Hour 5-6:</strong> Build a mobile-first web application for crowdsourcing soil observations (e.g., location, color, texture by feel).</li>
-<li><strong>Hour 7-8:</strong> Implement gamification techniques (points, badges, leaderboards) to encourage and sustain user engagement.</li>
-<li><strong>Hour 9-10:</strong> Develop a robust data quality control pipeline that uses a combination of automated checks and expert review to validate citizen science data.</li>
-<li><strong>Hour 11-12:</strong> Use machine learning to identify the most reliable contributors and up-weight their data.</li>
-<li><strong>Hour 13-14:</strong> Create data visualizations and feedback loops that show contributors how their data is being used.</li>
-<li><strong>Final Challenge:</strong> Build a complete citizen science platform for mapping soil color, including the data collection app and a public-facing map of the results.</li>
-</ul>
-<hr>
-<p><strong>Module 91: Research Data Management Plans</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the FAIR principles (Findable, Accessible, Interoperable, Reusable) for scientific data management.</li>
-<li><strong>Hour 3-4:</strong> Design a comprehensive Data Management Plan (DMP) for a large-scale soil AI research project.</li>
-<li><strong>Hour 5-6:</strong> Implement a metadata strategy using a standardized schema (e.g., Dublin Core, ISO 19115).</li>
-<li><strong>Hour 7-8:</strong> Establish a system for assigning persistent identifiers (e.g., DOIs) to datasets and models.</li>
-<li><strong>Hour 9-10:</strong> Build a public-facing data repository or portal for sharing the project’s FAIR data products.</li>
-<li><strong>Hour 11-12:</strong> Implement data licensing and access control policies for different levels of data sensitivity.</li>
-<li><strong>Hour 13-14:</strong> Design a long-term data archiving and preservation strategy.</li>
-<li><strong>Final Challenge:</strong> Write a complete, grant-ready Data Management Plan for the “Global Soil Data Commons” project itself.</li>
-</ul>
-<hr>
-<p><strong>Module 92: Performance Monitoring in Production</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of MLOps and the need for continuous monitoring of models after deployment.</li>
-<li><strong>Hour 3-4:</strong> Implement a logging system to capture all model predictions and the input features used to make them.</li>
-<li><strong>Hour 5-6:</strong> Build automated systems to detect “data drift”—a shift in the distribution of incoming data compared to the training data.</li>
-<li><strong>Hour 7-8:</strong> Implement systems to detect “concept drift,” where the underlying relationships in the world change over time.</li>
-<li><strong>Hour 9-10:</strong> Create dashboards and automated alerts that trigger when model performance degrades or data drift is detected.</li>
-<li><strong>Hour 11-12:</strong> Design and implement a semi-automated retraining pipeline that is triggered by the monitoring system.</li>
-<li><strong>Hour 13-14:</strong> Develop a strategy for versioning and managing the entire lifecycle of a model from training to retirement.</li>
-<li><strong>Final Challenge:</strong> Set up a complete monitoring system for a deployed soil moisture prediction model, including a dashboard and an automated alert for data drift.</li>
-</ul>
-<hr>
-<p><strong>Module 93: A/B Testing for Model Improvements</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the principles of A/B testing (or randomized controlled trials) for validating model improvements.</li>
-<li><strong>Hour 3-4:</strong> Design an experiment to test if a new version of a soil model provides better recommendations than the old version.</li>
-<li><strong>Hour 5-6:</strong> Implement the infrastructure to serve different model versions to different users (or fields) simultaneously.</li>
-<li><strong>Hour 7-8:</strong> Address the challenge of spatial correlation and confounding from weather in agricultural field trials.</li>
-<li><strong>Hour 9-10:</strong> Use statistical power analysis to determine the required sample size and duration for a meaningful experiment.</li>
-<li><strong>Hour 11-12:</strong> Build a pipeline to collect the results and perform a rigorous statistical analysis of the A/B test.</li>
-<li><strong>Hour 13-14:</strong> Interpret the results and make a data-driven decision on whether to roll out the new model to all users.</li>
-<li><strong>Final Challenge:</strong> Design a complete A/B test to validate whether a new, deep learning-based nitrogen recommendation model leads to better outcomes than a traditional, simpler model.</li>
-</ul>
-<hr>
-<p><strong>Module 94: Disaster Response Systems</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Analyze the information needs of emergency response agencies after large-scale disasters like floods, fires, and droughts.</li>
-<li><strong>Hour 3-4:</strong> Build a rapid response pipeline that uses satellite imagery (e.g., Sentinel, Landsat) to assess the extent of soil degradation.</li>
-<li><strong>Hour 5-6:</strong> Adapt soil erosion and stability models to forecast post-fire debris flow and landslide risk.</li>
-<li><strong>Hour 7-8:</strong> Develop models to predict the impact of flooding and salinization on long-term soil productivity.</li>
-<li><strong>Hour 9-10:</strong> Design a communication system to deliver critical, time-sensitive soil information to first responders and land managers.</li>
-<li><strong>Hour 11-12:</strong> Implement protocols for rapid model validation and calibration using post-disaster field data.</li>
-<li><strong>Hour 13-14:</strong> Integrate the system with other disaster response platforms.</li>
-<li><strong>Final Challenge:</strong> Build a complete system that can, within 24 hours of a major wildfire, produce a map of the areas at highest risk for post-fire soil erosion.</li>
-</ul>
-<hr>
-<p><strong>Module 95: Long-Term Experiment Design</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Discuss the unique challenges of designing experiments for slow-moving soil processes that take years or decades.</li>
-<li><strong>Hour 3-4:</strong> Implement statistical power analysis to determine the number of plots and years needed to detect a meaningful change in soil carbon.</li>
-<li><strong>Hour 5-6:</strong> Design advanced experimental setups like randomized block designs to account for spatial variability.</li>
-<li><strong>Hour 7-8:</strong> Use the active learning principles from Module 62 to design “adaptive” experiments that can be modified over time.</li>
-<li><strong>Hour 9-10:</strong> Develop a strategy for selecting optimal long-term monitoring sites using geospatial data.</li>
-<li><strong>Hour 11-12:</strong> Create a comprehensive data management and archiving plan to ensure the experiment’s value for future generations.</li>
-<li><strong>Hour 13-14:</strong> Integrate economic analysis to ensure the long-term financial viability of the experiment.</li>
-<li><strong>Final Challenge:</strong> Design a complete, 20-year-long experimental plan to validate the long-term effectiveness of a novel soil carbon sequestration strategy.</li>
-</ul>
-<hr>
-<p><strong>Module 96: Technology Transfer &amp; Commercialization</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the fundamentals of intellectual property (IP), including patents, copyrights, and trade secrets.</li>
-<li><strong>Hour 3-4:</strong> Analyze the different business models for soil intelligence services (e.g., SaaS, consulting, data licensing).</li>
-<li><strong>Hour 5-6:</strong> Develop a comprehensive “go-to-market” strategy for a new soil AI product.</li>
-<li><strong>Hour 7-8:</strong> Create a financial model and pitch deck for a potential startup based on the project’s technology.</li>
-<li><strong>Hour 9-10:</strong> Navigate the process of university technology transfer and licensing agreements.</li>
-<li><strong>Hour 11-12:</strong> Understand the landscape of venture capital and other funding sources for AgTech startups.</li>
-<li><strong>Hour 13-14:</strong> Develop a plan for building a team, managing product development, and acquiring the first customers.</li>
-<li><strong>Final Challenge:</strong> Write a complete business plan and investor pitch deck for a startup company based on one of the foundation models developed in the course.</li>
-</ul>
-<hr>
-<p><strong>Module 97: International Collaboration Frameworks</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Analyze the challenges and opportunities of large-scale, international scientific collaborations.</li>
-<li><strong>Hour 3-4:</strong> Draft Memoranda of Understanding (MOUs) and data sharing agreements for multi-institutional projects.</li>
-<li><strong>Hour 5-6:</strong> Navigate the complexities of cross-border data transfer, data sovereignty, and international privacy laws.</li>
-<li><strong>Hour 7-8:</strong> Implement technical solutions for federated data analysis that allow collaboration without centralizing sensitive data.</li>
-<li><strong>Hour 9-10:</strong> Design governance structures for international projects, including steering committees and publication policies.</li>
-<li><strong>Hour 11-12:</strong> Address the cultural and linguistic challenges of working in a global team.</li>
-<li><strong>Hour 13-14:</strong> Develop a strategy for ensuring equitable access to data and technology for partners in developing countries.</li>
-<li><strong>Final Challenge:</strong> Draft a comprehensive collaboration and data sharing agreement for a new global soil microbiome research consortium.</li>
-</ul>
-<hr>
-<p><strong>Module 98: Funding &amp; Grant Writing for Soil AI</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Survey the major government (e.g., NSF, USDA, ARPA-E) and foundation funding agencies that support agricultural AI research.</li>
-<li><strong>Hour 3-4:</strong> Deconstruct a funding opportunity announcement (FOA) to understand its goals and requirements.</li>
-<li><strong>Hour 5-6:</strong> Master the art of writing a compelling narrative that links a specific technical approach to a broader societal impact.</li>
-<li><strong>Hour 7-8:</strong> Develop a detailed research plan with clear objectives, timelines, and deliverables.</li>
-<li><strong>Hour 9-10:</strong> Create a budget and budget justification for a large-scale research project.</li>
-<li><strong>Hour 11-12:</strong> Write the “Broader Impacts” and “Data Management Plan” sections of a grant proposal.</li>
-<li><strong>Hour 13-14:</strong> Understand the peer review process and how to respond to reviewer comments.</li>
-<li><strong>Final Challenge:</strong> Write a complete, 15-page grant proposal to a major funding agency for a new research project based on the course’s themes.</li>
-</ul>
-<hr>
-<p><strong>Module 99: Scientific Publication &amp; Dissemination</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Analyze the different types of scientific publications (e.g., conference papers, journal articles, preprints) and their target audiences.</li>
-<li><strong>Hour 3-4:</strong> Master the structure of a scientific paper that bridges soil science and machine learning.</li>
-<li><strong>Hour 5-6:</strong> Create high-quality data visualizations and figures for publication.</li>
-<li><strong>Hour 7-8:</strong> Write a clear, concise, and compelling abstract and introduction.</li>
-<li><strong>Hour 9-10:</strong> Navigate the peer review process, including writing effective rebuttal letters to reviewers.</li>
-<li><strong>Hour 11-12:</strong> Implement a fully reproducible workflow, packaging the paper’s code, data, and models for sharing.</li>
-<li><strong>Hour 13-14:</strong> Develop a broader dissemination strategy, including conference presentations, blog posts, and open-source software releases.</li>
-<li><strong>Final Challenge:</strong> Write a complete, publication-ready scientific manuscript based on the results of one of the course’s capstone projects.</li>
-</ul>
-<hr>
-<p><strong>Module 100: Future Horizons in Soil Intelligence</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Explore the potential applications of quantum computing and quantum machine learning for complex soil system simulation.</li>
-<li><strong>Hour 3-4:</strong> Discuss the integration of synthetic biology and engineered microbes with soil management.</li>
-<li><strong>Hour 5-6:</strong> Envision the future of autonomous agriculture with fleets of soil-sensing and soil-managing robots.</li>
-<li><strong>Hour 7-8:</strong> Analyze the ethical and societal implications of large-scale, AI-driven soil engineering.</li>
-<li><strong>Hour 9-10:</strong> Brainstorm and develop novel foundation model concepts that are not yet in the current portfolio.</li>
-<li><strong>Hour 11-12:</strong> Design a “moonshot” research agenda for a 10-year soil intelligence research program.</li>
-<li><strong>Hour 13-14:</strong> Debate and discuss the long-term future of humanity’s relationship with the soil.</li>
-<li><strong>Final Challenge:</strong> Develop and present a compelling, 15-minute “vision talk” (in the style of a TED talk) on the future of soil intelligence and its role in planetary stewardship.</li>
-</ul>
+<h2 id="the-whole-four-phase-arc-on-one-page"><a class="header" href="#the-whole-four-phase-arc-on-one-page">The whole four-phase arc, on one page</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Phase</th><th>The question</th><th>The evidence it worked</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>1</strong></td><td>What can a phone in a fixed box tell us about these two plots?</td><td>a baseline number, a confusion matrix with intervals, and a refusal rate</td></tr>
+<tr><td><strong>2</strong></td><td>What can the phone not see, and how does it enter the pipeline?</td><td>every datastream normalised to one schema, stamped with method and vintage, counted on a tile</td></tr>
+<tr><td><strong>3</strong></td><td>Which public model, on which rented GPU, at what cost per answered question?</td><td>three kept models, calibrated, distilled, with a model card each</td></tr>
+<tr><td><strong>4</strong></td><td>Can a stranger check a claim in five minutes, and does the pipeline get smaller each year?</td><td>a handover, a five-page report, and one deleted stage</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The deliverable, stated once more, because it is the only thing that matters: a knowledge capability on two
+plots of real ground, that cost less than $10,000, that a stranger can check, and that answers a question no
+published map could answer for you.</strong></p>
 
                     </main>
 
@@ -484,6 +391,9 @@
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
 
+                            <a rel="next prefetch" href="References.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
 
                         <div style="clear: both"></div>
                     </nav>
@@ -495,6 +405,9 @@
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
 
+                    <a rel="next prefetch" href="References.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
             </nav>
 
         </div>

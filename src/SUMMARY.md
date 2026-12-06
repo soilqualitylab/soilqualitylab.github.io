@@ -1,24 +1,8 @@
 # Summary
 
-- [ML/AI Ops Engineering Development](Manifesto.md)
-
-  - [Causal Engineering BASB Methodology](./nested/METHODOLOGY.md)
-    - [Projects](./1.Projects/Template.md)
-    - [Areas](./2.Areas/Template.md)
-      - [Foundation Model Topics](./2.Areas/00FoundationModelTopics.md) 
-    - [Resources](./3.Resources/Template.md)
-    - [Archives](./4.Archives/Template.md)
-
-  - [Strategic BASB Roadmap](./nested/ROADMAP.md)
-  - [Intelligence Gathering and References](References.md)
-      - [Resource Management Methodologies In Personal Knowledge Engineering](./nested/nested/001_1.md)
-      - [Note Capturing Systems In Personal Knowledge Management](./nested/nested/001_2.md)
-  - [Research Dashboard/Repositories](RESEARCH_DASHBOARD.md)
-
-
-- [ML/AI System Deliverables](DELIVERABLES.md)
-  - [Community Development Pipeline](./PIPELINE.md)
-  - [Phase 1](1.md)
+- [Putting the ML/AI Lab To Use](DELIVERABLES.md)
+  - [Reusing Existing Resources -- Community Development](./PIPELINE.md)
+  - [Using the Laboratory -- Phase 1](1.md)
       - [Module 1](./nested/001.md) ... 
       - [Module 2](./nested/002.md) ... 
       - [Module 3](./nested/003.md) ...   
@@ -44,7 +28,28 @@
       - [Module 23](./nested/023.md) ...   
       - [Module 24](./nested/024.md) ... 
       - [Module 25](./nested/025.md) ...  
-  - [Phase 2](2.md)
-  - [Phase 3](3.md)
-  - [Phase 4](4.md)
+  - [Using the Laboratory -- Phase 2](2.md)
+  - [Using the Laboratory -- Phase 3](3.md)
+  - [Using the Laboratory -- Phase 4](4.md)
+
+
+  - [Intelligence Gathering, Background, Extending Experience](References.md)
+      - [Resource Management Methodologies In Personal Knowledge Engineering](./nested/nested/001_1.md)
+      - [Note Capturing Systems In Personal Knowledge Management](./nested/nested/001_2.md)
+      
+  - [Research Dashboard/Repositories/Models](RESEARCH_DASHBOARD.md)
+
+
+- [Causal Engineering BASB Methodology](./nested/METHODOLOGY.md)
+    - [Projects](./1.Projects/Template.md)
+    - [Areas](./2.Areas/Template.md)
+      - [Foundation Model Topics](./2.Areas/00FoundationModelTopics.md) 
+    - [Resources](./3.Resources/Template.md)
+    - [Archives](./4.Archives/Template.md)
+
+  - [Long-Term Strategic BASB Roadmap Using AI/Agentic Workflows](./nested/ROADMAP.md)
+
+
+- [ML/AI Ops Engineering Development](Manifesto.md)
+
 

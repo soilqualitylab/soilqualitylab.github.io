@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Phase 3 - Soil Quality Lab Reading List</title>
+        <title>Using the Laboratory -- Phase 3 - An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</title>
 
 
         <!-- Custom HTML head -->
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-27aa0cc3.js";
+            window.path_to_searchindex_js = "searchindex-8d8012e8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-f6dc2680.js"></script>
+        <script src="toc-89017066.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
+                    <h1 class="menu-title">An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,307 +174,194 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="model-development-phase"><a class="header" href="#model-development-phase"><strong>Model Development Phase</strong></a></h1>
-<h2 id="modules-51-75"><a class="header" href="#modules-51-75">Modules 51-75</a></h2>
-<p><strong>Module 51: Transformer Architectures for Soil Sequence Data</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Review sequence modeling with RNNs/LSTMs and their limitations in capturing long-range dependencies.</li>
-<li><strong>Hour 3-4:</strong> Introduce the self-attention mechanism as the core innovation of the Transformer architecture.</li>
-<li><strong>Hour 5-6:</strong> Build a complete Transformer block, including multi-head attention and position-wise feed-forward networks.</li>
-<li><strong>Hour 7-8:</strong> Implement pre-training strategies like Masked Language Modeling (BERT-style) for soil metagenomic data.</li>
-<li><strong>Hour 9-10:</strong> Develop tokenization strategies for DNA sequences, genes, and metabolic pathways.</li>
-<li><strong>Hour 11-12:</strong> Fine-tune a pre-trained “Soil-BERT” model for a downstream task like predicting soil functional potential.</li>
-<li><strong>Hour 13-14:</strong> Visualize and interpret attention maps to identify which genes or pathways are interacting to drive predictions.</li>
-<li><strong>Final Challenge:</strong> Fine-tune a transformer on metagenomic data to predict a soil sample’s capacity for denitrification.</li>
-</ul>
+                        <h1 id="phase-3--models-on-rented-compute-reusing-public-weights"><a class="header" href="#phase-3--models-on-rented-compute-reusing-public-weights">Phase 3 — Models on Rented Compute, Reusing Public Weights</a></h1>
+<p><em>Modules 51–75. Twenty-five investigations into training, distilling and trusting models when the GPU is rented
+by the hour and the weights were trained by somebody else.</em></p>
+<p><strong>The reframing.</strong> The old Phase 3 was transformer architecture, pre-training from scratch, and multi-task
+learning — a research programme for a team with a cluster. This phase assumes you have <strong>a 24 GB card at home,
+a 10 GB card in a Windows box, and rented CUDA by the hour</strong>, and that you will <strong>never pre-train a foundation
+model</strong>. You will fine-tune, distil, calibrate, and check whether the published model survives contact with two
+plots in Iowa.</p>
+<p><strong>The rule.</strong> Every module answers one of three questions: <em>does a public model beat my baseline on my data</em>,
+<em>what does it cost per answered question</em>, or <em>when should I not trust it</em>. A module that answers none of those
+is architecture tourism.</p>
+<p><strong>Where it sits in the pipeline.</strong> Models are not the product; they are the <strong>P2 workhorses</strong> — they read
+papers and extract claims, they classify images and emit claims, and they feed the dashboard. A model that does
+not put a row in <code>claims.jsonl</code> or a tile on the dashboard has not earned its GPU hours.</p>
 <hr>
-<p><strong>Module 52: Graph Neural Networks for Biogeochemical Cycles</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce Graph Neural Networks (GNNs) and the concept of learning on graph-structured data.</li>
-<li><strong>Hour 3-4:</strong> Model a biogeochemical cycle (e.g., nitrogen cycle) as a graph of compounds and reactions.</li>
-<li><strong>Hour 5-6:</strong> Implement the message passing algorithm, the core mechanism for GNNs to aggregate neighborhood information.</li>
-<li><strong>Hour 7-8:</strong> Build a Graph Convolutional Network (GCN) to predict the state of a node (compound concentration) based on its neighbors.</li>
-<li><strong>Hour 9-10:</strong> Incorporate environmental data (e.g., temperature, moisture) as features on the graph’s nodes or edges.</li>
-<li><strong>Hour 11-12:</strong> Use GNNs to predict reaction rates and identify bottlenecks in a metabolic pathway.</li>
-<li><strong>Hour 13-14:</strong> Design and train a GNN to model the entire soil nitrogen cycle and forecast N₂O emissions.</li>
-<li><strong>Final Challenge:</strong> Build a dynamic GNN that predicts changes in phosphorus availability based on microbial and mineralogical inputs.</li>
-</ul>
+<h2 id="block-a--modules-5156--the-baseline-the-split-and-the-honest-number"><a class="header" href="#block-a--modules-5156--the-baseline-the-split-and-the-honest-number">Block A · Modules 51–56 · The baseline, the split, and the honest number</a></h2>
+<h3 id="51--re-establish-the-baseline-on-the-full-dataset"><a class="header" href="#51--re-establish-the-baseline-on-the-full-dataset">51 · Re-establish the baseline on the full dataset</a></h3>
+<p><strong>Question.</strong> With 120 labelled samples, does the Phase-1 classical baseline still hold?
+<strong>Reuse.</strong> The Phase-1 code, the same features, the same split. <code>scikit-learn</code> is enough.
+<strong>Do.</strong> Re-run E1 with the larger set; report the confidence interval, not a point estimate.
+<strong>Artifact and gate.</strong> <code>runs/E1-full/</code>; the number every model this phase must beat, with its interval.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="52--splits-that-survive-a-season"><a class="header" href="#52--splits-that-survive-a-season">52 · Splits that survive a season</a></h3>
+<p><strong>Question.</strong> Do the splits still hold after four visits, or has leakage crept in through time?
+<strong>Reuse.</strong> The Phase-1 <code>splits/</code> file; add the visit as a blocking factor.
+<strong>Do.</strong> Compare random-by-point against leave-one-visit-out; report both.
+<strong>Artifact and gate.</strong> <code>splits/v2/</code>; the leakage quantified, and the metric convention written down.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="53--transfer-learning-with-a-public-backbone"><a class="header" href="#53--transfer-learning-with-a-public-backbone">53 · Transfer learning with a public backbone</a></h3>
+<p><strong>Question.</strong> Which pretrained backbone wins on 120 soil images: MobileNetV3, TinyViT, ConvNeXt-T?
+<strong>Reuse.</strong> ImageNet weights; Hugging Face <code>timm</code>; published fine-tuning recipes.
+<strong>Do.</strong> Three backbones, same split, same schedule, three seeds each.
+<strong>Artifact and gate.</strong> <code>runs/E2-backbones/</code> with mean and spread; the winner named with its seed variance.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="54--how-much-of-the-backbone-to-unfreeze"><a class="header" href="#54--how-much-of-the-backbone-to-unfreeze">54 · How much of the backbone to unfreeze</a></h3>
+<p><strong>Question.</strong> Is linear probing enough, or does full fine-tuning buy anything on 120 samples?
+<strong>Reuse.</strong> The standard progressive-unfreezing schedule; do not invent a new one.
+<strong>Do.</strong> Probe, then unfreeze the last block, then all; same split.
+<strong>Artifact and gate.</strong> <code>runs/E2-unfreeze/</code>; learning curves for each regime.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-LEARNED</code>.</p>
+<h3 id="55--augmentation-that-respects-the-physics"><a class="header" href="#55--augmentation-that-respects-the-physics">55 · Augmentation that respects the physics</a></h3>
+<p><strong>Question.</strong> Which augmentations are legitimate for soil, and which teach the model a lie?
+<strong>Reuse.</strong> Published photometric augmentation for material images; the rig’s own variability as the guide.
+<strong>Do.</strong> Test three policies: none, photometric only, photometric plus geometric.
+<strong>Artifact and gate.</strong> <code>notes/augmentation-policy.md</code>; each transform justified or banned, with a reason.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-CONTRADICTION</code> (where policy and result disagree).</p>
+<h3 id="56--the-number-that-matters-cost-per-answered-question"><a class="header" href="#56--the-number-that-matters-cost-per-answered-question">56 · The number that matters: cost per answered question</a></h3>
+<p><strong>Question.</strong> What does one correct triage decision cost, on each node?
+<strong>Reuse.</strong> The Phase-1 E7 cost model; extend it with GPU hours and electricity.
+<strong>Do.</strong> Compute cost per correct decision for CPU, the 10 GB card, the 24 GB card and rented CUDA.
+<strong>Artifact and gate.</strong> <code>notes/cost-per-answer.md</code>, one row per node, with the break-even point stated.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
 <hr>
-<p><strong>Module 53: Physics-Informed Neural Networks for Soil Processes</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of Physics-Informed Neural Networks (PINNs) and the problem of data scarcity in physical modeling.</li>
-<li><strong>Hour 3-4:</strong> Formulate the partial differential equations (PDEs) governing key soil processes like water flow (Richards’ equation).</li>
-<li><strong>Hour 5-6:</strong> Implement automatic differentiation to calculate the derivatives of the neural network’s output with respect to its inputs.</li>
-<li><strong>Hour 7-8:</strong> Construct a composite loss function that penalizes both the data mismatch and the violation of the physical PDE.</li>
-<li><strong>Hour 9-10:</strong> Build a PINN to solve a simple advection-diffusion equation for solute transport in soil.</li>
-<li><strong>Hour 11-12:</strong> Embed conservation laws (conservation of mass, energy) directly into the neural network’s loss function.</li>
-<li><strong>Hour 13-14:</strong> Apply PINNs to solve inverse problems, such as estimating soil hydraulic properties from moisture sensor data.</li>
-<li><strong>Final Challenge:</strong> Develop a PINN that models reactive transport of a contaminant, respecting both flow and reaction kinetics.</li>
-</ul>
+<h2 id="block-b--modules-5762--compress-distil-and-fit-on-a-phone"><a class="header" href="#block-b--modules-5762--compress-distil-and-fit-on-a-phone">Block B · Modules 57–62 · Compress, distil, and fit on a phone</a></h2>
+<h3 id="57--distil-the-winner-into-something-that-fits"><a class="header" href="#57--distil-the-winner-into-something-that-fits">57 · Distil the winner into something that fits</a></h3>
+<p><strong>Question.</strong> How much accuracy does a 4× smaller student lose?
+<strong>Reuse.</strong> Published distillation recipes; <code>torchvision</code> quantisation utilities; no new algorithm.
+<strong>Do.</strong> Distil the block-B winner into a MobileNet-sized student; compare on the same split.
+<strong>Artifact and gate.</strong> <code>runs/E2-distil/</code>; the accuracy/parameter trade-off plotted.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="58--quantise-to-int8-and-check-the-damage"><a class="header" href="#58--quantise-to-int8-and-check-the-damage">58 · Quantise to int8 and check the damage</a></h3>
+<p><strong>Question.</strong> What breaks when the model runs in integer arithmetic?
+<strong>Reuse.</strong> Post-training quantisation with a representative calibration set; standard tooling.
+<strong>Do.</strong> Compare float, int8 dynamic, int8 static on your own images, including the failure cases.
+<strong>Artifact and gate.</strong> <code>runs/E2-int8/</code>; per-class degradation, not a single accuracy number.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="59--run-it-on-the-phone-offline"><a class="header" href="#59--run-it-on-the-phone-offline">59 · Run it on the phone, offline</a></h3>
+<p><strong>Question.</strong> Does the quantised model actually run on the device in the field?
+<strong>Reuse.</strong> TFLite or ONNX Runtime mobile; an existing sample app rather than a new one.
+<strong>Do.</strong> Load the model, classify 20 images, measure latency and battery cost.
+<strong>Artifact and gate.</strong> <code>mobile/</code> with a screenshot, latency table and the model’s hash.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="60--where-the-model-is-confidently-wrong"><a class="header" href="#60--where-the-model-is-confidently-wrong">60 · Where the model is confidently wrong</a></h3>
+<p><strong>Question.</strong> On the images the model gets wrong, is it wrong loudly or quietly?
+<strong>Reuse.</strong> The calibration and reject-option work from Phase 1, module 16; temperature scaling.
+<strong>Do.</strong> Sort errors by confidence; report the reliability diagram.
+<strong>Artifact and gate.</strong> <code>runs/E6-calibration/</code>; the false-accept rate at the deployed threshold.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-CLAIM</code>.</p>
+<h3 id="61--a-second-opinion-from-a-spectral-model"><a class="header" href="#61--a-second-opinion-from-a-spectral-model">61 · A second opinion from a spectral model</a></h3>
+<p><strong>Question.</strong> When the image model and the spectral model disagree, which one is right more often?
+<strong>Reuse.</strong> The Phase-2 transfer model; the 30-sample spectral subset.
+<strong>Do.</strong> Build the disagreement set, resolve it with lab truth, report per-model precision on that subset.
+<strong>Artifact and gate.</strong> <code>runs/S3-fusion/</code>; the ensemble rule chosen from data, not taste.
+<strong>Pipeline → dashboard.</strong> P3 → <code>D-CONTRADICTION</code>.</p>
+<h3 id="62--distil-the-decision-not-the-network"><a class="header" href="#62--distil-the-decision-not-the-network">62 · Distil the decision, not the network</a></h3>
+<p><strong>Question.</strong> Would a hand-written decision tree on the model’s outputs beat the model in practice?
+<strong>Reuse.</strong> <code>sklearn.tree</code> on the model’s soft outputs plus the moisture probe; interpretability for free.
+<strong>Do.</strong> Fit the tree, compare to the network on the same split, and read the tree aloud.
+<strong>Artifact and gate.</strong> <code>runs/E7-tree/</code>; if the tree matches the model, ship the tree.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-LEARNED</code>.</p>
 <hr>
-<p><strong>Module 54: Variational Autoencoders for Soil Property Generation</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Review the architecture of autoencoders and introduce the probabilistic latent space of Variational Autoencoders (VAEs).</li>
-<li><strong>Hour 3-4:</strong> Implement the dual loss function of a VAE: reconstruction loss plus the Kullback-Leibler divergence.</li>
-<li><strong>Hour 5-6:</strong> Train a VAE on a large soil database to learn a compressed, continuous representation of soil properties.</li>
-<li><strong>Hour 7-8:</strong> Generate new, synthetic soil samples by sampling from the learned latent space and passing them through the decoder.</li>
-<li><strong>Hour 9-10:</strong> Build a Conditional VAE (CVAE) that can generate samples belonging to a specific soil type (e.g., “generate a typical Andisol”).</li>
-<li><strong>Hour 11-12:</strong> Implement pedological constraints by adding a penalty to the loss function for physically impossible outputs.</li>
-<li><strong>Hour 13-14:</strong> Use the VAE’s latent space for scenario exploration, such as interpolating between two different soil types.</li>
-<li><strong>Final Challenge:</strong> Train a CVAE to generate realistic soil property data for a rare soil order to augment a training dataset.</li>
-</ul>
+<h2 id="block-c--modules-6368--models-as-readers-the-pipelines-other-half"><a class="header" href="#block-c--modules-6368--models-as-readers-the-pipelines-other-half">Block C · Modules 63–68 · Models as readers: the pipeline’s other half</a></h2>
+<h3 id="63--an-agent-that-extracts-claims-with-spans"><a class="header" href="#63--an-agent-that-extracts-claims-with-spans">63 · An agent that extracts claims, with spans</a></h3>
+<p><strong>Question.</strong> Can a local model turn a paper into claim rows that a stranger can check?
+<strong>Reuse.</strong> An open-weight model (DeepSeek/Qwen/GLM class) via <code>llama.cpp</code>; the Causal.Engineering claim schema;
+the 20 hand-written claims from Phase 2, module 46, as the gold set.
+<strong>Do.</strong> Extract claims from ten papers; compare to hand extraction; measure precision, recall and cost per row.
+<strong>Artifact and gate.</strong> <code>claims/agent-v1.jsonl</code>; agreement with the gold set reported, with every row carrying a
+quoted span.
+<strong>Pipeline → dashboard.</strong> P2 → <code>D-CLAIM</code>.</p>
+<h3 id="64--the-gate-that-stops-unsourced-claims"><a class="header" href="#64--the-gate-that-stops-unsourced-claims">64 · The gate that stops unsourced claims</a></h3>
+<p><strong>Question.</strong> What check makes an invented citation impossible to file?
+<strong>Reuse.</strong> The <code>manifesto-gates.py</code> pattern: a script that fails when a span is not found in the source text.
+<strong>Do.</strong> Write <code>make check-claims</code>: every claim’s span must appear verbatim in the cited file.
+<strong>Artifact and gate.</strong> The check, plus ten deliberately bad claims that it rejects.
+<strong>Pipeline → dashboard.</strong> P2 → <code>D-PROVENANCE</code>.</p>
+<h3 id="65--reading-a-table-in-a-pdf"><a class="header" href="#65--reading-a-table-in-a-pdf">65 · Reading a table in a PDF</a></h3>
+<p><strong>Question.</strong> Can the numerical results be extracted without hand-copying?
+<strong>Reuse.</strong> <code>camelot</code>, <code>pdfplumber</code>, or an existing table-extraction model; do not build one.
+<strong>Do.</strong> Extract ten tables from your own lab PDFs and the papers behind them; verify against the page images.
+<strong>Artifact and gate.</strong> <code>features/pdf-tables/</code>; field-level accuracy per table reported.
+<strong>Pipeline → dashboard.</strong> P1 → <code>D-SOURCE</code>.</p>
+<h3 id="66--dedupe-across-sources"><a class="header" href="#66--dedupe-across-sources">66 · Dedupe across sources</a></h3>
+<p><strong>Question.</strong> How much of the corpus is the same finding reported four times?
+<strong>Reuse.</strong> Embedding similarity from a small local model, or TF-IDF; the same tool as Phase 2, module 47.
+<strong>Do.</strong> Cluster the claim set; count distinct findings under multiple citations.
+<strong>Artifact and gate.</strong> <code>notes/dedupe.md</code>; the duplicate rate quantified.
+<strong>Pipeline → dashboard.</strong> P3 → <code>D-CONTRADICTION</code>.</p>
+<h3 id="67--contradiction-triage-with-a-kill-condition-each"><a class="header" href="#67--contradiction-triage-with-a-kill-condition-each">67 · Contradiction triage, with a kill condition each</a></h3>
+<p><strong>Question.</strong> Of the contradictions found, which one experiment would settle most of them?
+<strong>Reuse.</strong> The claim graph idea from Causal.Engineering: rank by how many nodes depend on the answer.
+<strong>Do.</strong> Score each contradiction by information gained per dollar; pick one to test.
+<strong>Artifact and gate.</strong> <code>contradictions-ranked.md</code>; the top item has a costed protocol attached.
+<strong>Pipeline → dashboard.</strong> P3 → <code>D-CONTRADICTION</code>.</p>
+<h3 id="68--what-the-agent-costs-per-claim"><a class="header" href="#68--what-the-agent-costs-per-claim">68 · What the agent costs per claim</a></h3>
+<p><strong>Question.</strong> Tokens and dollars per verified claim row, on each model you can run?
+<strong>Reuse.</strong> The cost extractor already in the MZB book; per-model usage from the API.
+<strong>Do.</strong> Run the extraction on three models, same ten papers, same schema; log cost and accuracy.
+<strong>Artifact and gate.</strong> <code>notes/claim-cost.md</code>; cost per <em>verified</em> claim, not per claim produced.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
 <hr>
-<p><strong>Module 55: Temporal Convolutional Networks for Soil Monitoring</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Discuss the limitations of Recurrent Neural Networks (RNNs) for very long time-series data.</li>
-<li><strong>Hour 3-4:</strong> Introduce the architecture of Temporal Convolutional Networks (TCNs), focusing on causal, dilated convolutions.</li>
-<li><strong>Hour 5-6:</strong> Implement a residual block, a key component for training deep TCNs.</li>
-<li><strong>Hour 7-8:</strong> Design a TCN to handle the irregular timestamps common in soil sensor networks using time-aware embeddings.</li>
-<li><strong>Hour 9-10:</strong> Build a TCN to forecast future soil moisture based on past sensor readings and weather data.</li>
-<li><strong>Hour 11-12:</strong> Develop strategies for handling missing data within the TCN framework.</li>
-<li><strong>Hour 13-14:</strong> Apply TCNs to classify time-series events, such as identifying a nutrient leaching event from sensor data.</li>
-<li><strong>Final Challenge:</strong> Build a TCN model that predicts next-day soil temperature at multiple depths from a network of soil sensors.</li>
-</ul>
+<h2 id="block-d--modules-6975--renting-compute-without-renting-trouble"><a class="header" href="#block-d--modules-6975--renting-compute-without-renting-trouble">Block D · Modules 69–75 · Renting compute without renting trouble</a></h2>
+<h3 id="69--a-container-that-reproduces-yesterday"><a class="header" href="#69--a-container-that-reproduces-yesterday">69 · A container that reproduces yesterday</a></h3>
+<p><strong>Question.</strong> Can a rented instance reproduce your local run byte for byte?
+<strong>Reuse.</strong> A Dockerfile based on an existing ROCm or CUDA image; pinned wheels; no hand-installed anything.
+<strong>Do.</strong> Run the same config locally and on a rented instance; diff the metrics.
+<strong>Artifact and gate.</strong> <code>docker/</code> plus a diff under tolerance; seeds and versions recorded.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="70--rent-by-the-hour-stop-on-the-clock"><a class="header" href="#70--rent-by-the-hour-stop-on-the-clock">70 · Rent by the hour, stop on the clock</a></h3>
+<p><strong>Question.</strong> What does an overnight sweep actually cost, and what is the cheapest schedule that finishes it?
+<strong>Reuse.</strong> Provider spot pricing; a snapshot after each run; a hard timer that kills the instance.
+<strong>Do.</strong> Run one sweep of twelve configs; log wall time, GPU hours and dollars.
+<strong>Artifact and gate.</strong> <code>notes/rental-sweep.md</code>; cost per config, and the rule for when renting beats owning.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="71--when-the-model-does-not-fit"><a class="header" href="#71--when-the-model-does-not-fit">71 · When the model does not fit</a></h3>
+<p><strong>Question.</strong> At what model size does 24 GB stop being enough, and what is the cheapest way around it?
+<strong>Reuse.</strong> Gradient checkpointing, mixed precision, LoRA/QLoRA, sequence packing — all published.
+<strong>Do.</strong> Take one model past the card’s limit and make it fit three ways; report the cost of each.
+<strong>Artifact and gate.</strong> <code>notes/memory-ladder.md</code>; the threshold documented in GB, not in adjectives.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-COST</code>.</p>
+<h3 id="72--reproducibility-under-a-deadline"><a class="header" href="#72--reproducibility-under-a-deadline">72 · Reproducibility under a deadline</a></h3>
+<p><strong>Question.</strong> What is the minimum recorded state needed to rerun a rented experiment in six months?
+<strong>Reuse.</strong> Lockfile, container tag, seed, data hash, provider image id, and the config file. Nothing else.
+<strong>Do.</strong> Kill an instance, restore from the record, rerun; compare.
+<strong>Artifact and gate.</strong> <code>runs/&lt;id&gt;/provenance.json</code> that actually works after a restart.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-PROVENANCE</code>.</p>
+<h3 id="73--model-cards-written-for-a-suspicious-reader"><a class="header" href="#73--model-cards-written-for-a-suspicious-reader">73 · Model cards, written for a suspicious reader</a></h3>
+<p><strong>Question.</strong> What must a model card say so that a stranger can decide not to use it?
+<strong>Reuse.</strong> Published model-card conventions and the dataset-datasheet idea; keep it to one page.
+<strong>Do.</strong> Write cards for the image model, the spectral model and the claim extractor.
+<strong>Artifact and gate.</strong> <code>models/*/CARD.md</code>, each naming its failure modes and its measured false-accept rate.
+<strong>Pipeline → dashboard.</strong> P5 → <code>D-CLAIM</code>.</p>
+<h3 id="74--the-regression-that-nobody-notices"><a class="header" href="#74--the-regression-that-nobody-notices">74 · The regression that nobody notices</a></h3>
+<p><strong>Question.</strong> After a retrain, which samples got worse?
+<strong>Reuse.</strong> Paired comparison on a fixed test set; the confusion-matrix diff, not a single accuracy number.
+<strong>Do.</strong> Retrain quarterly; diff per-sample predictions; list the newly wrong.
+<strong>Artifact and gate.</strong> <code>runs/&lt;id&gt;/regression-diff.md</code>; the count reported, and the cause investigated.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-STALE</code>.</p>
+<h3 id="75--what-this-phase-learned-about-models-on-this-ground"><a class="header" href="#75--what-this-phase-learned-about-models-on-this-ground">75 · What this phase learned about models, on this ground</a></h3>
+<p><strong>Question.</strong> Which model family, at which size, on which node, is the cheapest thing that works here?
+<strong>Reuse.</strong> Your own <code>D-COST</code> and <code>D-CLAIM</code> tiles across the whole phase.
+<strong>Do.</strong> Write one page: the three models you will keep, the ones you retired, and the cost per answered
+question for each.
+<strong>Artifact and gate.</strong> <code>notes/phase-3-review.md</code>; every claim backed by a run directory.
+<strong>Pipeline → dashboard.</strong> P6 → <code>D-LEARNED</code>.</p>
 <hr>
-<p><strong>Module 56: Neural Ordinary Differential Equations for Soil Dynamics</strong></p>
+<h2 id="what-phase-3-refuses"><a class="header" href="#what-phase-3-refuses">What Phase 3 refuses</a></h2>
 <ul>
-<li><strong>Hour 1-2:</strong> Introduce Ordinary Differential Equations (ODEs) as a way to model continuous-time dynamics in soil systems.</li>
-<li><strong>Hour 3-4:</strong> Frame a residual neural network as a discrete-time ODE and introduce the Neural ODE concept.</li>
-<li><strong>Hour 5-6:</strong> Implement a basic Neural ODE using a black-box ODE solver and a neural network to learn the derivative function.</li>
-<li><strong>Hour 7-8:</strong> Understand and implement the adjoint method for efficient, memory-less backpropagation through the ODE solver.</li>
-<li><strong>Hour 9-10:</strong> Train a Neural ODE to model the continuous dynamics of soil organic matter decomposition from time-series data.</li>
-<li><strong>Hour 11-12:</strong> Handle irregularly-sampled time series by naturally solving the ODE at any desired time point.</li>
-<li><strong>Hour 13-14:</strong> Use Neural ODEs to build continuous-time generative models for time-series data.</li>
-<li><strong>Final Challenge:</strong> Develop a Neural ODE that learns the dynamics of microbial population change from sparse, irregular measurements.</li>
+<li><strong>No pre-training from scratch.</strong> Not a foundation model, not “Soil-BERT”, not a domain-specific transformer
+trained on your 1,700 images. Fine-tune or distil what exists.</li>
+<li><strong>No architecture search.</strong> Three backbones is an experiment; thirty is a hobby with a GPU bill.</li>
+<li><strong>No benchmark chasing.</strong> A model that improves ImageNet accuracy and does not improve <code>D-COST</code> on your plots
+is irrelevant this year.</li>
+<li><strong>No rented instance left running.</strong> Snapshot, then terminate; unattended GPU hours are the most expensive way
+to learn nothing.</li>
 </ul>
-<hr>
-<p><strong>Module 57: Attention Mechanisms for Multi-Scale Integration</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Review the concept of attention in sequence models and its application in Transformers.</li>
-<li><strong>Hour 3-4:</strong> Design a hierarchical dataset representing soil at multiple scales (e.g., pore, aggregate, profile, landscape).</li>
-<li><strong>Hour 5-6:</strong> Implement a basic attention mechanism that learns to weight the importance of different soil layers in a profile.</li>
-<li><strong>Hour 7-8:</strong> Build a hierarchical attention network that first learns to summarize pore-scale information into an aggregate representation, then aggregates to a profile.</li>
-<li><strong>Hour 9-10:</strong> Apply attention to multimodal data, learning to weight the importance of spectral vs. chemical vs. biological inputs.</li>
-<li><strong>Hour 11-12:</strong> Use cross-attention to integrate landscape-scale remote sensing data with point-scale profile information.</li>
-<li><strong>Hour 13-14:</strong> Visualize attention weights to interpret the model and understand which scales and features are driving predictions.</li>
-<li><strong>Final Challenge:</strong> Build a multi-scale attention model that predicts field-scale infiltration by attending to micro-CT pore network data.</li>
-</ul>
-<hr>
-<p><strong>Module 58: Adversarial Training for Domain Adaptation</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the problem of “domain shift” in soil science (e.g., a model trained on lab data fails on field data).</li>
-<li><strong>Hour 3-4:</strong> Review the architecture of Generative Adversarial Networks (GANs).</li>
-<li><strong>Hour 5-6:</strong> Implement a Domain-Adversarial Neural Network (DANN), where a feature extractor is trained to be good at the main task but bad at predicting the data’s domain.</li>
-<li><strong>Hour 7-8:</strong> Apply DANN to transfer a spectral prediction model from a source laboratory instrument to a different target instrument.</li>
-<li><strong>Hour 9-10:</strong> Use adversarial training to adapt a model trained on data from one climate zone (e.g., temperate) to perform well in another (e.g., tropical).</li>
-<li><strong>Hour 11-12:</strong> Handle the challenge of unsupervised domain adaptation where the target domain has no labels.</li>
-<li><strong>Hour 13-14:</strong> Explore other adversarial methods for improving model robustness and generalization.</li>
-<li><strong>Final Challenge:</strong> Use adversarial training to adapt a soil moisture model trained on data from one watershed to a new, unlabeled watershed.</li>
-</ul>
-<hr>
-<p><strong>Module 59: Meta-Learning for Few-Shot Soil Classification</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the challenge of “few-shot learning” for classifying rare soil types where only a handful of examples exist.</li>
-<li><strong>Hour 3-4:</strong> Cover the philosophy of meta-learning or “learning to learn.”</li>
-<li><strong>Hour 5-6:</strong> Implement Prototypical Networks, which learn a metric space where classification can be performed by finding the nearest class prototype.</li>
-<li><strong>Hour 7-8:</strong> Apply Prototypical Networks to a soil classification task with many common classes and a few rare ones.</li>
-<li><strong>Hour 9-10:</strong> Implement Model-Agnostic Meta-Learning (MAML), an optimization-based approach that learns a model initialization that can be quickly adapted to a new class.</li>
-<li><strong>Hour 11-12:</strong> Train a MAML model on a variety of soil classification tasks to find a good general-purpose initialization.</li>
-<li><strong>Hour 13-14:</strong> Evaluate the performance of these meta-learning models on their ability to classify a new, unseen soil type with only five examples.</li>
-<li><strong>Final Challenge:</strong> Develop a meta-learning system that can rapidly build a classifier for a newly identified soil contaminant with minimal labeled data.</li>
-</ul>
-<hr>
-<p><strong>Module 60: Causal Inference for Management Effects</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Differentiate between correlation and causation (“correlation is not causation”) in observational soil data.</li>
-<li><strong>Hour 3-4:</strong> Introduce the fundamentals of causal graphical models and do-calculus.</li>
-<li><strong>Hour 5-6:</strong> Build a Structural Causal Model (SCM) that represents the assumed causal relationships between weather, management, and soil properties.</li>
-<li><strong>Hour 7-8:</strong> Use methods like propensity score matching to estimate the causal effect of an intervention (e.g., cover cropping) from observational data.</li>
-<li><strong>Hour 9-10:</strong> Address the challenge of unmeasured confounding variables in complex soil systems.</li>
-<li><strong>Hour 11-12:</strong> Implement advanced methods like causal forests or deep learning-based causal models.</li>
-<li><strong>Hour 13-14:</strong> Handle confounding from spatial and temporal correlation in agricultural datasets.</li>
-<li><strong>Final Challenge:</strong> Use a causal inference framework to estimate the true effect of no-till agriculture on soil carbon from a large, observational farm database.</li>
-</ul>
-<hr>
-<p><strong>Module 61: Ensemble Methods for Uncertainty Quantification</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Discuss why a single point prediction is insufficient and the need for reliable prediction intervals.</li>
-<li><strong>Hour 3-4:</strong> Implement Deep Ensembles, where multiple neural networks are trained independently and their predictions are averaged.</li>
-<li><strong>Hour 5-6:</strong> Use the variance of the ensemble’s predictions as a robust measure of model uncertainty.</li>
-<li><strong>Hour 7-8:</strong> Implement Monte Carlo Dropout, a Bayesian approximation that can estimate uncertainty from a single model by using dropout at test time.</li>
-<li><strong>Hour 9-10:</strong> Build prediction intervals for a soil property prediction model using both deep ensembles and MC Dropout.</li>
-<li><strong>Hour 11-12:</strong> Calibrate the model’s uncertainty estimates to ensure they are statistically reliable.</li>
-<li><strong>Hour 13-14:</strong> Use the quantified uncertainty for risk assessment in decision support systems.</li>
-<li><strong>Final Challenge:</strong> Build and calibrate a deep ensemble to provide 95% prediction intervals for a soil nutrient prediction model.</li>
-</ul>
-<hr>
-<p><strong>Module 62: Active Learning for Optimal Sampling</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of active learning, where the model itself decides what data it needs to learn from.</li>
-<li><strong>Hour 3-4:</strong> Differentiate between exploration (sampling in regions of high uncertainty) and exploitation (sampling to improve the decision boundary).</li>
-<li><strong>Hour 5-6:</strong> Implement uncertainty sampling, where the acquisition function selects new sampling locations where the model is least certain.</li>
-<li><strong>Hour 7-8:</strong> Use an ensemble model (from Module 61) to provide the uncertainty estimates for the acquisition function.</li>
-<li><strong>Hour 9-10:</strong> Implement other acquisition functions, such as query-by-committee and expected model change.</li>
-<li><strong>Hour 11-12:</strong> Design a complete, closed-loop active learning system for a soil mapping campaign.</li>
-<li><strong>Hour 13-14:</strong> Balance the cost of sampling with the expected information gain to create a budget-constrained sampling plan.</li>
-<li><strong>Final Challenge:</strong> Design an active learning workflow that iteratively suggests the next 10 optimal sampling locations to improve a soil carbon map.</li>
-</ul>
-<hr>
-<p><strong>Module 63: Multi-Task Learning for Soil Properties</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of Multi-Task Learning (MTL) and the benefits of learning correlated tasks together.</li>
-<li><strong>Hour 3-4:</strong> Understand the mechanisms of MTL: implicit data augmentation and regularization from shared representations.</li>
-<li><strong>Hour 5-6:</strong> Implement hard parameter sharing, where a shared neural network trunk branches out to task-specific heads.</li>
-<li><strong>Hour 7-8:</strong> Build an MTL model to simultaneously predict pH, soil organic carbon, and CEC from the same set of inputs.</li>
-<li><strong>Hour 9-10:</strong> Implement soft parameter sharing and other more advanced MTL architectures.</li>
-<li><strong>Hour 11-12:</strong> Address the challenge of task balancing in the loss function to prevent one task from dominating the training.</li>
-<li><strong>Hour 13-14:</strong> Use MTL to improve the performance on a data-scarce task by leveraging information from a related, data-rich task.</li>
-<li><strong>Final Challenge:</strong> Build a multi-task deep learning model that predicts 10 different soil properties simultaneously from spectral data.</li>
-</ul>
-<hr>
-<p><strong>Module 64: Reinforcement Learning for Management Optimization</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the framework of Reinforcement Learning (RL): agents, environments, states, actions, and rewards.</li>
-<li><strong>Hour 3-4:</strong> Formulate a soil management problem (e.g., irrigation scheduling) as an RL problem.</li>
-<li><strong>Hour 5-6:</strong> Build a simulated soil environment that the RL agent can interact with and learn from.</li>
-<li><strong>Hour 7-8:</strong> Implement a basic Q-learning algorithm for a discrete action space.</li>
-<li><strong>Hour 9-10:</strong> Scale up to deep reinforcement learning using Deep Q-Networks (DQNs) for more complex problems.</li>
-<li><strong>Hour 11-12:</strong> Train a DQN agent to learn an optimal fertilization strategy over a growing season to maximize yield while minimizing leaching.</li>
-<li><strong>Hour 13-14:</strong> Address the challenges of delayed rewards and the credit assignment problem in long-term soil management.</li>
-<li><strong>Final Challenge:</strong> Train an RL agent to determine the optimal sequence of tillage and cover cropping over a 5-year period to maximize soil carbon.</li>
-</ul>
-<hr>
-<p><strong>Module 65: Gaussian Processes for Spatial Prediction</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Revisit geostatistics and introduce Gaussian Processes (GPs) as a probabilistic, non-parametric approach to regression.</li>
-<li><strong>Hour 3-4:</strong> Understand the role of the kernel function in defining the assumptions of the GP (e.g., smoothness).</li>
-<li><strong>Hour 5-6:</strong> Design custom kernels that incorporate soil-forming factors and pedological knowledge.</li>
-<li><strong>Hour 7-8:</strong> Implement a basic GP regression model for a soil mapping task.</li>
-<li><strong>Hour 9-10:</strong> Address the cubic scaling problem of GPs and implement scalable approximations like sparse GPs.</li>
-<li><strong>Hour 11-12:</strong> Use deep kernel learning to combine the flexibility of neural networks with the uncertainty quantification of GPs.</li>
-<li><strong>Hour 13-14:</strong> Apply GPs to time-series data for sensor network interpolation and forecasting.</li>
-<li><strong>Final Challenge:</strong> Implement a scalable Gaussian Process model to create a soil organic carbon map with associated uncertainty for an entire county.</li>
-</ul>
-<hr>
-<p><strong>Module 66: Recurrent Networks for Microbial Succession</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the challenge of modeling time-series microbial community data (compositional, sparse, and dynamic).</li>
-<li><strong>Hour 3-4:</strong> Implement a basic Recurrent Neural Network (RNN) and demonstrate the vanishing gradient problem.</li>
-<li><strong>Hour 5-6:</strong> Build more powerful recurrent architectures like LSTMs and GRUs for modeling long-term dependencies.</li>
-<li><strong>Hour 7-8:</strong> Adapt the output layer of an LSTM to handle compositional data that sums to one (e.g., using a softmax activation).</li>
-<li><strong>Hour 9-10:</strong> Address the high sparsity and zero-inflation of microbial data using zero-inflated loss functions.</li>
-<li><strong>Hour 11-12:</strong> Train an LSTM to predict the future state of a microbial community following a disturbance.</li>
-<li><strong>Hour 13-14:</strong> Use the model to identify key driver species and understand the rules of community assembly.</li>
-<li><strong>Final Challenge:</strong> Develop an LSTM model that forecasts the succession of a soil microbial community after a fire.</li>
-</ul>
-<hr>
-<p><strong>Module 67: Convolutional Networks for Spectral Analysis</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Frame soil spectral analysis as a 1D signal processing problem suitable for Convolutional Neural Networks (CNNs).</li>
-<li><strong>Hour 3-4:</strong> Design and implement a 1D CNN architecture for predicting soil properties from Vis-NIR or MIR spectra.</li>
-<li><strong>Hour 5-6:</strong> Understand how the convolutional filters learn to recognize specific spectral features (absorption peaks, slopes).</li>
-<li><strong>Hour 7-8:</strong> Train a 1D CNN for a quantitative prediction task and compare its performance to traditional PLS models.</li>
-<li><strong>Hour 9-10:</strong> Introduce hyperspectral imagery and the need for spectral-spatial analysis.</li>
-<li><strong>Hour 11-12:</strong> Implement a 3D CNN (or a 2D CNN + 1D CNN hybrid) to classify pixels in a hyperspectral image, using both spatial context and spectral signatures.</li>
-<li><strong>Hour 13-14:</strong> Use techniques like saliency maps to visualize which wavelengths and spatial regions the CNN is focusing on.</li>
-<li><strong>Final Challenge:</strong> Build a spectral-spatial CNN to create a map of soil mineralogy from a hyperspectral image of an exposed soil profile.</li>
-</ul>
-<hr>
-<p><strong>Module 68: Diffusion Models for Soil Structure Generation</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of generative modeling for physical structures and the limitations of GANs and VAEs for this task.</li>
-<li><strong>Hour 3-4:</strong> Understand the theory of Denoising Diffusion Probabilistic Models (DDPMs): the forward (noising) and reverse (denoising) processes.</li>
-<li><strong>Hour 5-6:</strong> Implement the forward noising process that gradually adds Gaussian noise to a 3D soil pore network image.</li>
-<li><strong>Hour 7-8:</strong> Build and train the core neural network (typically a U-Net) that learns to predict the noise at each step of the reverse process.</li>
-<li><strong>Hour 9-10:</strong> Implement the reverse sampling loop that generates a realistic 3D image from pure noise.</li>
-<li><strong>Hour 11-12:</strong> Condition the diffusion model on soil properties, enabling it to generate a pore network for a soil with a specific texture or carbon content.</li>
-<li><strong>Hour 13-14:</strong> Validate the physical realism of the generated structures by comparing their morphological properties to real micro-CT scans.</li>
-<li><strong>Final Challenge:</strong> Train a conditional diffusion model to generate realistic, 3D soil aggregate structures for different tillage systems.</li>
-</ul>
-<hr>
-<p><strong>Module 69: Mixture of Experts for Soil Type Specialization</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the “Mixture of Experts” (MoE) concept as a way to build highly specialized yet general models.</li>
-<li><strong>Hour 3-4:</strong> Understand the MoE architecture: a set of “expert” sub-models and a “gating network” that learns which expert to trust for a given input.</li>
-<li><strong>Hour 5-6:</strong> Implement a basic MoE model where each expert is a simple feed-forward network specialized for a specific soil type.</li>
-<li><strong>Hour 7-8:</strong> Train the gating network to learn a soft, probabilistic routing of inputs to the experts.</li>
-<li><strong>Hour 9-10:</strong> Apply an MoE to a global soil dataset, allowing the model to learn specialized representations for different pedological regimes.</li>
-<li><strong>Hour 11-12:</strong> Address the load balancing problem to ensure that all experts are utilized during training.</li>
-<li><strong>Hour 13-14:</strong> Explore the sparse MoE architecture used in large language models for massively scaling the number of parameters.</li>
-<li><strong>Final Challenge:</strong> Build a Mixture of Experts model for spectral prediction, where the gating network routes spectra to experts specialized in organic, carbonate-rich, or iron-rich soils.</li>
-</ul>
-<hr>
-<p><strong>Module 70: Contrastive Learning for Soil Similarity</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of self-supervised representation learning and the limitations of supervised learning when labels are scarce.</li>
-<li><strong>Hour 3-4:</strong> Understand the core idea of contrastive learning: pulling “similar” samples together and pushing “dissimilar” samples apart in an embedding space.</li>
-<li><strong>Hour 5-6:</strong> Implement a Siamese network architecture for learning these representations.</li>
-<li><strong>Hour 7-8:</strong> Design data augmentation strategies to create “positive pairs” of similar soil data (e.g., two subsamples from the same horizon, or a spectrum with added noise).</li>
-<li><strong>Hour 9-10:</strong> Implement a contrastive loss function like InfoNCE or Triplet Loss.</li>
-<li><strong>Hour 11-12:</strong> Train a contrastive learning model on a large, unlabeled soil dataset to learn a meaningful embedding for soil similarity.</li>
-<li><strong>Hour 13-14:</strong> Evaluate the learned representations by using them as features for a downstream task with few labels.</li>
-<li><strong>Final Challenge:</strong> Use contrastive learning on a large, unlabeled spectral library to learn embeddings that can be used for few-shot classification of soil types.</li>
-</ul>
-<hr>
-<p><strong>Module 71: Neural Architecture Search for Soil Models</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce Neural Architecture Search (NAS) as the process of automating the design of neural networks.</li>
-<li><strong>Hour 3-4:</strong> Define the three components of NAS: the search space, the search strategy, and the performance estimation strategy.</li>
-<li><strong>Hour 5-6:</strong> Implement a simple, random search-based NAS to find a good architecture for a soil prediction task.</li>
-<li><strong>Hour 7-8:</strong> Use more advanced search strategies like reinforcement learning or evolutionary algorithms.</li>
-<li><strong>Hour 9-10:</strong> Address the computational cost of NAS with techniques like parameter sharing and one-shot models.</li>
-<li><strong>Hour 11-12:</strong> Implement multi-objective NAS, optimizing for both model accuracy and a constraint like inference speed on an edge device.</li>
-<li><strong>Hour 13-14:</strong> Apply NAS to find an optimal CNN architecture for a spectral analysis task.</li>
-<li><strong>Final Challenge:</strong> Use a NAS framework to automatically design a neural network that achieves the best accuracy for predicting soil carbon while staying within a specified size limit for edge deployment.</li>
-</ul>
-<hr>
-<p><strong>Module 72: Federated Learning for Privacy-Preserving Training</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Review the fundamentals of Federated Learning (FL) and the need for privacy in agricultural data.</li>
-<li><strong>Hour 3-4:</strong> Implement the Federated Averaging (FedAvg) algorithm in a simulated environment.</li>
-<li><strong>Hour 5-6:</strong> Address the challenge of non-IID (Not Independent and Identically Distributed) data, where each farm’s data distribution is different.</li>
-<li><strong>Hour 7-8:</strong> Implement algorithms like FedProx that are more robust to non-IID data.</li>
-<li><strong>Hour 9-10:</strong> Incorporate privacy-enhancing technologies like secure aggregation to prevent the server from seeing individual model updates.</li>
-<li><strong>Hour 11-12:</strong> Add differential privacy to the client-side training to provide formal privacy guarantees.</li>
-<li><strong>Hour 13-14:</strong> Design a complete, secure, and privacy-preserving FL system for a consortium of farms.</li>
-<li><strong>Final Challenge:</strong> Build and simulate a federated learning system to train a yield prediction model across 100 farms with non-IID data without centralizing the data.</li>
-</ul>
-<hr>
-<p><strong>Module 73: Knowledge Distillation for Model Compression</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of knowledge distillation: training a small “student” model to mimic a large, powerful “teacher” model.</li>
-<li><strong>Hour 3-4:</strong> Understand the different types of knowledge that can be distilled, including the final predictions (logits) and intermediate feature representations.</li>
-<li><strong>Hour 5-6:</strong> Implement a basic response-based distillation, where the student’s loss function includes a term for matching the teacher’s soft labels.</li>
-<li><strong>Hour 7-8:</strong> Apply this technique to compress a large soil spectral model into a smaller one suitable for edge deployment.</li>
-<li><strong>Hour 9-10:</strong> Implement feature-based distillation, where the student is also trained to match the teacher’s internal activation patterns.</li>
-<li><strong>Hour 11-12:</strong> Explore self-distillation, where a model teaches itself to become more efficient.</li>
-<li><strong>Hour 13-14:</strong> Combine knowledge distillation with other compression techniques like pruning and quantization for maximum effect.</li>
-<li><strong>Final Challenge:</strong> Use knowledge distillation to compress a large ensemble of soil property prediction models into a single, fast, and accurate student model.</li>
-</ul>
-<hr>
-<p><strong>Module 74: Bayesian Neural Networks for Probabilistic Prediction</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Revisit uncertainty and contrast the deterministic weights of a standard neural network with the probabilistic weights of a Bayesian Neural Network (BNN).</li>
-<li><strong>Hour 3-4:</strong> Understand the core idea of BNNs: to learn a probability distribution over each weight in the network, not just a single value.</li>
-<li><strong>Hour 5-6:</strong> Implement Variational Inference (VI) as a scalable method for approximating the posterior distribution of the weights.</li>
-<li><strong>Hour 7-8:</strong> Build and train a simple BNN using VI for a soil regression task.</li>
-<li><strong>Hour 9-10:</strong> Use the trained BNN to generate prediction intervals by performing multiple forward passes and observing the variance in the output.</li>
-<li><strong>Hour 11-12:</strong> Explore Markov Chain Monte Carlo (MCMC) methods as a more exact but computationally expensive alternative to VI.</li>
-<li><strong>Hour 13-14:</strong> Calibrate the uncertainty produced by the BNN to ensure it is reliable for decision-making.</li>
-<li><strong>Final Challenge:</strong> Develop a Bayesian neural network that provides calibrated confidence intervals for its soil carbon predictions.</li>
-</ul>
-<hr>
-<p><strong>Module 75: Symbolic Regression for Interpretable Models</strong></p>
-<ul>
-<li><strong>Hour 1-2:</strong> Introduce the concept of symbolic regression: searching for a simple mathematical formula that fits the data, rather than a black-box neural network.</li>
-<li><strong>Hour 3-4:</strong> Contrast symbolic regression with traditional linear/polynomial regression.</li>
-<li><strong>Hour 5-6:</strong> Implement a genetic programming-based approach to symbolic regression, where equations are evolved over time.</li>
-<li><strong>Hour 7-8:</strong> Use a modern symbolic regression library (e.g., PySR) to discover an equation that predicts a soil property.</li>
-<li><strong>Hour 9-10:</strong> Address the trade-off between the accuracy of an equation and its complexity (the Pareto front).</li>
-<li><strong>Hour 11-12:</strong> Use physics-informed symbolic regression to guide the search towards equations that respect known physical laws.</li>
-<li><strong>Hour 13-14:</strong> Integrate symbolic regression with deep learning to find interpretable formulas that explain what a neural network has learned.</li>
-<li><strong>Final Challenge:</strong> Use symbolic regression to discover a simple, interpretable formula for predicting soil water retention from texture and organic matter content.</li>
-</ul>
+<p><strong>The test for every module in this phase:</strong> it must end with a number in a run directory, a cost in <code>D-COST</code>,
+and a claim in <code>claims.jsonl</code> or a decision in <code>notes/</code>. Otherwise it was architecture tourism.</p>
 
                     </main>
 

@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>ML/AI System Deliverables - Soil Quality Lab Reading List</title>
+        <title>Putting the ML/AI Lab To Use - An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</title>
 
 
         <!-- Custom HTML head -->
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-27aa0cc3.js";
+            window.path_to_searchindex_js = "searchindex-8d8012e8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-f6dc2680.js"></script>
+        <script src="toc-89017066.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
+                    <h1 class="menu-title">An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,510 +174,479 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="mlai-system-deliverables"><a class="header" href="#mlai-system-deliverables">ML/AI System Deliverables</a></h1>
-<blockquote>
-<p><strong>THE POINT, in four lines. If you read nothing else, read this.</strong></p>
-<ol>
-<li><strong>This is a farm lab, not a university lab.</strong> One man, two lots, a used GPU, a bench in a spare room.
-Success is a tool a farmer could afford and act on — not a paper, not a grant, not a product.</li>
-<li><strong>Everything here is triage.</strong> Three properties a camera can plausibly see, and an honest refusal where
-it cannot. We are picking the lowest hanging fruit, because the tree is enormous and the season is short.</li>
-<li><strong>The small build is deliberate.</strong> A generous machine hides where the limits are; a tight one makes them
-announce themselves. The purpose of the constraint is to find <strong>the exact nature of the constraints</strong>,
-which is the finding that outlives the hardware.</li>
-<li><strong>Bang per buck, not nerd magnet.</strong> Every part, model and dependency must justify itself by the decision
-it changes. If it is in the box to be admired, it comes out of the box.</li>
-</ol>
-</blockquote>
-<p><em>What this lab promises to produce, what it must measure to prove it, what data it has to produce itself,
-what data and models already exist in the world, and the machine it runs on.</em></p>
-<p><strong>What this is.</strong> A <strong>home lab, and a farm lab.</strong> One man, two lots, a used GPU and a bench that fits in a
-spare room or a shop corner. Not a university lab, not a grant program, not a publication mill, and not a
-business plan. The measure of success is not a paper. It is this: <strong>the tools a farmer or a household could
-actually use, at a price they could actually pay, giving answers honest enough to act on.</strong> If a thing here
-needs a grant to exist, it is out of scope; if it needs a $50 sample and a Saturday, it is in scope.</p>
-<p><strong>Two ways to build a lab, and this is the cheap one on purpose.</strong> The strategy here is bang per buck: every
-dollar has to return more capability than the next dollar would, and the build stays small because small is
-faster to learn from. The other strategy — the one that builds the most impressive thing in the room and
-lets the impressive thing become the point, cost as credential and complexity as moat — is what a nerd
-magnet is — a machine built to attract admiration and dependents, where the cost is the proof and the output
-is a screenshot — and it is the opposite of a farm lab. If a part, a dependency, a model or a GPU cannot justify
-itself by the decision it changes, it does not go in the box.</p>
-<p><strong>Scope note.</strong> This book is about soil as material and as life: carbon as substrate, structure, water,
-food and capital, measured on real ground. Carbon sequestered as life is worth more than carbon sequestered
-as accounting. No page in this book argues a warming case, projects a future weather scenario, or dresses soil
-work in policy language. Weather that happened — frost dates, growing-degree days, drought years, station
-records — is agriculture, and it stays.</p>
+                        <h1 id="putting-the-system-to-use"><a class="header" href="#putting-the-system-to-use">Putting the System To Use</a></h1>
+<h3 id="what-we-are-building-as-the-first-deliverable"><a class="header" href="#what-we-are-building-as-the-first-deliverable"><a href="Manifesto.html">What We Are Building As The First Deliverable</a></a></h3>
+<h2 id="the-larger-rationale"><a class="header" href="#the-larger-rationale">The Larger Rationale</a></h2>
+<p>We should understand the future deliverables.  In other words, it might help to recall the rationale for why we are using ML/AI technology to help us look at soil … let’s understand <em>… approximately where we think we’re trying to go.</em></p>
+<h3 id="soil-quality-foundation-models-transforming-earths-living-skin"><a class="header" href="#soil-quality-foundation-models-transforming-earths-living-skin">Soil Quality Foundation Models: Transforming Earth’s Living Skin</a></h3>
+<p><em>We describe the motivation for our <a href="#table-2-curated-portfolio-of-100-soil-quality-foundation-model-concepts">curated portfolio of 100 Soil Quality Foundation Model Concepts</a> that we are developing to revolutionize soil science and enable planetary-scale restoration.</em></p>
+<p><strong>Scope note, 2026-11-30.</strong> This book is about soil as material and as life: carbon as substrate, structure, food and capital, measured on real ground. The anthropogenic-warming hypothesis is out of scope here, permanently. Carbon sequestered as life is worth more than carbon sequestered as accounting, and neither this book nor the laboratory that keeps it will argue a warming case, model an emissions scenario, or dress soil work in climate-policy language. Weather that happened — frost dates, growing-degree days, drought years, station records — is agriculture, and it stays.</p>
+<p>The prevailing narrative of artificial intelligence in environmental science has focused on climate modeling and ecosystem monitoring from above. Yet beneath our feet lies the most critical and complex frontier for AI-driven discovery: soil—the living skin of our planet that regulates carbon cycles, supports all terrestrial life, and determines the fate of human civilization. This report posits that the next transformative application of foundation models lies in understanding, predicting, and ultimately engineering soil systems. The emergence of these Soil Quality Foundation Models (SQFMs) represents a paradigm shift from reactive soil management to predictive soil engineering, enabling humanity to transform degraded lands into productive ecosystems and reverse millennia of soil destruction.</p>
+<p>This analysis identifies four key domains essential for this transformation: <strong>Soil Microbiome &amp; Molecular Dynamics</strong>, where models navigate the incomprehensible complexity of soil’s living matrix; <strong>Soil Physics &amp; Structure</strong>, where they predict the three-dimensional architecture that governs water, air, and root movement; <strong>Soil Chemistry &amp; Mineralogy</strong>, where they unravel the biogeochemical cycles that sustain life; and <strong>Ecosystem &amp; Landscape Processes</strong>, where they forecast how local interventions cascade into regional transformations. A fifth critical domain, <strong>Laboratory &amp; Sensing Integration</strong>, bridges the gap between precise measurements and field-scale applications.</p>
+<p>To realize this vision, this report presents a curated portfolio of 100 high-impact foundation model concepts, each designed to address specific bottlenecks in soil restoration and carbon sequestration. However, success hinges on overcoming the primary challenge: the fragmentation and scarcity of comprehensive soil data. The core strategic recommendation is therefore a coordinated global effort to build open “Soil Data Commons” that integrate laboratory analyses, field measurements, and remote sensing into unified training datasets. This initiative, coupled with a strategy that creates virtuous cycles between computational modeling and field experimentation, forms the critical path to unlocking soil’s potential as living carbon capital and the foundation for expanding Earth’s habitable and productive lands.</p>
 <hr>
-<h2 id="1-what-a-deliverable-is-here-and-what-it-is-not"><a class="header" href="#1-what-a-deliverable-is-here-and-what-it-is-not">1. What a deliverable is here, and what it is not</a></h2>
-<p><strong>A deliverable is a thing that exists on a date, passes a stated test, and can be rerun by a stranger
-from what was published.</strong> Not a plan, not a promise, not a slide. If it cannot be opened, measured and
-reproduced, it is not a deliverable, it is a hope with a filename.</p>
-<p><strong>Is not</strong> a paper. A paper would be a by-product we do not need. The artifact is the pipeline, the
-dataset, the model card, the scorecard and the log — file formats that survive on a shop computer.</p>
-<p><strong>Is not</strong> novel science for its own sake. The novelty budget is spent on one thing: a repeatable
-measurement loop for <strong>this ground</strong>, cheap enough to run four times a year, honest enough to publish.</p>
-<p><strong>Definition of done, in one line.</strong> Someone with the repository, the hardware list and the published
-protocol can reproduce the number in the scorecard without talking to us.</p>
-<p><strong>The constraint is the instrument.</strong> This build is deliberately underpowered, and that is not a
-compromise to apologise for. A generous machine hides where the limits actually are; a tight one makes them
-announce themselves. The purpose of the practice cap is to find the <strong>exact nature of the constraints</strong> —
-which property, at which image resolution, over how many samples, needs how much memory, how much storage
-and how many hours. That knowledge is the deliverable that outlives the hardware, because it tells the next
-person the smallest machine that would do.</p>
-<hr>
-<h2 id="2-the-deliverable-stack"><a class="header" href="#2-the-deliverable-stack">2. The deliverable stack</a></h2>
-<p>Twelve deliverables. Each has an owner-date, an acceptance test, and an artifact. D0 through D3 are the
-foundation and cannot be skipped or reordered. D4 through D8 are the measurement loop. D9 through D11 are
-what separate a farm lab from a man with opinions and a camera.</p>
-<p><strong>Every one of these is triage.</strong> The deliverable is never the most complete answer available; it is the
-<strong>cheapest test that changes a decision</strong>. Texture class and an organic-matter band are the lowest fruit on
-the tree, and the tree is enormous. Pick the fruit you can reach, weigh it, and let the lab do the rest.</p>
+<h2 id="part-i-the-soil-crisis-and-the-promise-of-ai-driven-restoration"><a class="header" href="#part-i-the-soil-crisis-and-the-promise-of-ai-driven-restoration"><strong>Part I: The Soil Crisis and the Promise of AI-Driven Restoration</strong></a></h2>
+<p>This introductory section establishes why soil quality foundation models represent a unique and urgent opportunity, differentiating them from general environmental AI applications and positioning them as essential tools for planetary restoration.</p>
+<h3 id="11-the-hidden-crisis-beneath-our-feet"><a class="header" href="#11-the-hidden-crisis-beneath-our-feet"><strong>1.1 The Hidden Crisis Beneath Our Feet</strong></a></h3>
+<p>Humanity faces a soil crisis of existential proportions. One-third of Earth’s soils are already severely degraded, with 24 billion tons of fertile soil lost annually to erosion, salinization, and desertification. This degradation not only threatens food security for a growing population but also represents a massive missed opportunity for carbon sequestration. Healthy soils contain more carbon than the atmosphere and vegetation combined, yet degraded soils have lost 50-70% of their original carbon stocks, contributing significantly to atmospheric CO₂ levels.</p>
+<p>The complexity of soil systems has historically defied comprehensive understanding. A single gram of soil contains billions of microorganisms, thousands of species, and countless chemical reactions occurring simultaneously across scales from nanometers to meters. Traditional soil science, limited by reductionist approaches and sparse data, has struggled to predict how interventions at one scale cascade through the system. This knowledge gap has left humanity essentially blind to the consequences of soil management decisions until degradation becomes irreversible.</p>
+<p>The advent of high-throughput sequencing, advanced spectroscopy, and satellite monitoring has begun generating unprecedented volumes of soil data. However, without the computational tools to integrate and interpret this data deluge, we remain unable to unlock soil’s regenerative potential. Foundation models offer the transformative capability to learn the hidden patterns and principles governing soil systems, enabling us to not just halt degradation but actively engineer soil formation and enhancement at scales from microbial communities to continental landscapes.</p>
+<h3 id="12-defining-soil-quality-foundation-models-from-description-to-prescription"><a class="header" href="#12-defining-soil-quality-foundation-models-from-description-to-prescription"><strong>1.2 Defining Soil Quality Foundation Models: From Description to Prescription</strong></a></h3>
+<p>A Soil Quality Foundation Model (SQFM) is formally defined as a large-scale deep learning model pre-trained on diverse soil datasets—including genomic sequences, spectroscopic signatures, physical measurements, and satellite observations—that can be adapted to predict soil properties, forecast system responses, and optimize management interventions. Unlike agricultural AI that focuses on crop yield optimization, SQFMs target the fundamental processes that create and sustain soil itself.</p>
+<p>The critical distinction between SQFMs and general environmental models lies in their focus on <em>emergence and self-organization</em>. Soil is not merely a medium for plant growth but a complex adaptive system where life and minerals co-evolve to create new properties. A successful SQFM must capture how microbial communities self-organize to form stable aggregates, how organic matter and minerals interact to sequester carbon for millennia, and how degraded substrates can be transformed into living soil. This requires models that go beyond pattern recognition to understand the generative processes that create soil from non-soil.</p>
+<p>This focus on soil genesis and quality introduces unique technical challenges. Unlike climate models that operate with well-defined physical equations, soil processes emerge from the interactions of biological, chemical, and physical phenomena across ten orders of magnitude in scale. SQFMs must simultaneously respect thermodynamic constraints while capturing the creative potential of biological systems to build ordered structures from disorder. This balance between physical realism and biological innovation defines the core challenge in developing models that can guide humanity’s effort to restore Earth’s living skin.</p>
+<h3 id="13-a-comparative-framework-for-soil-intelligence"><a class="header" href="#13-a-comparative-framework-for-soil-intelligence"><strong>1.3 A Comparative Framework for Soil Intelligence</strong></a></h3>
+<p>To crystallize the unique requirements of SQFMs, the following framework contrasts them with existing environmental and agricultural AI applications, highlighting the distinct challenges and opportunities in soil-focused foundation models.</p>
+<p><strong>Table 1: Comparative Framework for Environmental Foundation Models</strong></p>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>ID</th><th>Deliverable</th><th>Artifact</th><th>Acceptance test (pass/fail, no adjectives)</th><th>Due</th></tr>
+<tr><th style="text-align: left">Dimension</th><th style="text-align: left">Climate/Weather Models</th><th style="text-align: left">Agricultural AI</th><th style="text-align: left">Soil Quality Foundation Models</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>D0</strong></td><td><strong>Base machine, built and verified</strong></td><td>build log, <code>bench/</code> results</td><td><code>rocminfo</code> reports <code>gfx1100</code>; <code>torch.cuda.is_available()</code> is <code>True</code>; a 10-minute mixed load runs without thermal throttle past 95 °C junction; tokens/s and images/s recorded</td><td>week 2</td></tr>
-<tr><td><strong>D1</strong></td><td><strong>Capture rig and imaging protocol v1</strong></td><td><code>rig/</code> drawings, <code>PROTOCOL-IMAGING.md</code></td><td>10 repeat images of one homogenised sample give &lt; 3% coefficient of variation on mean CIELAB per channel; colour card recovered in every frame; same sample shot on 2 phones normalises to &lt; 5%</td><td>week 4</td></tr>
-<tr><td><strong>D2</strong></td><td><strong>Local reference set, lot A</strong></td><td><code>data/ref/</code>, checksums, lab PDFs</td><td>N ≥ 80 samples, 3 images each, every row has: site, depth, date, moisture state, lab values, image ids, checksums; zero blank cells</td><td>week 8</td></tr>
-<tr><td><strong>D3</strong></td><td><strong>Dataset v1 published</strong></td><td><code>DATASET.md</code>, schema, <code>manifest.jsonl</code>, archive + DOI</td><td>A stranger downloads it, runs <code>make verify</code>, and gets our checksum; licence and provenance complete</td><td>week 10</td></tr>
-<tr><td><strong>D4</strong></td><td><strong>Triage model v1</strong> (texture class + organic-matter band)</td><td>model card, calibration plot, confusion matrix</td><td>Macro-F1 ≥ 0.80 on held-out <strong>sites</strong> (not held-out images); calibration error &lt; 0.10; OOD detector flags &gt; 90% of deliberately bad inputs</td><td>week 14</td></tr>
-<tr><td><strong>D5</strong></td><td><strong>Referral logic and cost model</strong></td><td><code>REFERRAL.md</code>, decision table</td><td>Expected cost per correct decision beats “always send to lab” and “never send to lab” on the week-12 holdout; every refusal states why</td><td>week 16</td></tr>
-<tr><td><strong>D6</strong></td><td><strong>Spectral arm</strong> (MIR and/or vis-NIR)</td><td><code>spectra/</code>, <code>MODEL-SPECTRA.md</code></td><td>Local model beats the public-library transfer baseline on our own loss-on-ignition; RMSE and bias reported</td><td>week 22</td></tr>
-<tr><td><strong>D7</strong></td><td><strong>Feature store from public sources</strong></td><td><code>features/</code>, point-query script</td><td>Any coordinate in the two lots returns a documented record from each public source, with the source vintage and the query logged</td><td>week 12</td></tr>
-<tr><td><strong>D8</strong></td><td><strong>Reproducibility harness</strong></td><td><code>Makefile</code>, container, <code>make check</code></td><td>Third party reproduces D4’s headline number from D3 and the container, one command</td><td>week 18</td></tr>
-<tr><td><strong>D9</strong></td><td><strong>Field validation, lot B</strong></td><td>field log, scorecard</td><td>Model from lot A degrades less than the stated tolerance on lot B; degradation quantified, not excused</td><td>week 28</td></tr>
-<tr><td><strong>D10</strong></td><td><strong>Seasonal repeat</strong> (4 visits)</td><td><code>seasonal/</code> scorecard</td><td>Same protocol, four dates, drift reported per property</td><td>week 40</td></tr>
-<tr><td><strong>D11</strong></td><td><strong>Handoff</strong></td><td><code>RUNBOOK.md</code>, 1-page scorecard</td><td>A stranger runs one full cycle from the runbook, unaided, in a day</td><td>week 44</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>The one rule.</strong> No deliverable is accepted on the strength of a photograph, a chart or a paragraph. Each
-one has a test that a suspicious neighbour can run, because the point of the test is that you will have
-forgotten what you meant next March and the notebook will not defend you.</p>
-<hr>
-<h2 id="3-what-the-system-is-in-one-page"><a class="header" href="#3-what-the-system-is-in-one-page">3. What “the system” is, in one page</a></h2>
-<p>Three tiers of question, three tiers of cost, and the cheap tier earns the right to answer by knowing when
-it cannot.</p>
-<p><strong>Tier 1 — triage, pennies per sample.</strong> A smartphone image in a fixed rig, colour card in frame, one
-model that returns a texture class and an organic-matter band with a confidence, plus a moisture covariate.
-Output is a decision, not a number: <em>“loam, moderate organic matter, fit for the intended crop without
-amendment”</em>, or <em>“uncertain — send for texture”</em>.</p>
-<p>Tier 1 exists to pick the lowest hanging fruit and nothing else: three properties a camera can plausibly
-see, and a refusal where it cannot. Intelligence gathering is not a sweep of everything knowable; it is
-three questions answered cheaply enough to be asked again next season.</p>
-<p><strong>Tier 2 — targeted lab referral, tens of dollars.</strong> Only the test the decision needs. The model’s job is
-to make the referral surgical: texture only, or loss-on-ignition only, or the full panel because the sample
-is out of distribution.</p>
-<p><strong>Tier 3 — spectral and physical ground truth, hundreds of dollars.</strong> Mid-infrared or vis-NIR on a
-calibration subset, plus the physical tests the two lots need anyway (aggregate stability, infiltration,
-bulk density, penetration resistance). This is what makes Tier 1 honest and is also the data the whole
-book is really about.</p>
-<p><strong>What it deliberately does not do.</strong> No numeric pH or NPK to two decimals from a photograph. No
-replacement for the lab down the road. No claim to generality beyond USDA zones 3–5 until it is tested
-somewhere else, by somebody else, with their own soil.
-Classes and intervals, with a refusal path.</p>
-<hr>
-<h2 id="4-data-you-must-obtain-yourself--the-part-nobody-can-hand-you"><a class="header" href="#4-data-you-must-obtain-yourself--the-part-nobody-can-hand-you">4. Data you must obtain yourself — the part nobody can hand you</a></h2>
-<p>This is the irreducible half. Public data tells you what is typical; only your own ground tells you what
-is true there. Everything below is measured on <strong>two lots in NW Iowa</strong>, coordinates recorded once and
-never published in full.</p>
-<h3 id="41-the-soil-sampling-design"><a class="header" href="#41-the-soil-sampling-design">4.1 The soil sampling design</a></h3>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Item</th><th>Quantity</th><th>Why this and not more</th><th>Unit cost (check today)</th></tr>
-</thead>
-<tbody>
-<tr><td>Sampling points per lot</td><td>20, on a fixed 4×5 grid with a jitter recorded in the log</td><td>20 gives spatial spread and is still doable in one morning per lot</td><td>labour</td></tr>
-<tr><td>Depth increments</td><td>0–15 cm and 15–30 cm</td><td>Topsoil is where the model works; the second increment tests whether it is reading depth or light</td><td>labour</td></tr>
-<tr><td>Composite per point</td><td>5 cores in a 1 m circle, bagged as one</td><td>Cores average away a stone; a single core is a lottery ticket</td><td>labour</td></tr>
-<tr><td>Visits per year</td><td>4 (spring thaw, post-plant, mid-summer, post-harvest)</td><td>Only repetition separates property from weather</td><td>labour</td></tr>
-<tr><td>Hand texture, in-field</td><td>every point, jar test + ribbon</td><td>Free, and it catches lab-sample mix-ups</td><td>~$0</td></tr>
-<tr><td><strong>Reference lab set</strong></td><td><strong>80–120 samples</strong></td><td>Enough to fine-tune a small model; the plan’s expensive line</td><td><strong>$35–$75 per sample</strong></td></tr>
-<tr><td>Lab package (reference set)</td><td>texture by hydrometer, organic matter by loss-on-ignition, pH, EC, Mehlich-3 P and K, CEC</td><td>The minimum that supports triage and later spectral calibration</td><td>included above</td></tr>
-<tr><td><strong>Spectral set</strong></td><td>40–60 of the reference samples, MIR or vis-NIR</td><td>Calibration transfer needs ground truth, not volume</td><td><strong>$25–$60 per sample</strong></td></tr>
-<tr><td>Bulk density</td><td>one per point, once</td><td>Turns concentrations into stocks, which is the only form land value takes</td><td>~$0, own rings</td></tr>
-<tr><td>Aggregate stability</td><td>slake test, every point, twice a year</td><td>Cheap, visual, and the best proxy for structure we can afford</td><td>~$0</td></tr>
-<tr><td>Infiltration</td><td>single-ring, 3 sites per lot per visit</td><td>The soil’s plumbing; tells you what the camera cannot</td><td>~$0</td></tr>
-<tr><td>Moisture</td><td>gravimetric on 20 samples per visit, plus a cheap probe</td><td>The confounder that breaks image models</td><td>~$0</td></tr>
-<tr><td>Penetration resistance</td><td>5 profiles per lot, twice</td><td>Compaction is the most common own goal</td><td>$0–$200 if buying a penetrometer</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>January spend if you do the lazy version:</strong> 100 samples × $50 = <strong>$5,000</strong>, which is the whole budget for
-a number you cannot use yet. <strong>The disciplined version:</strong> 40 samples in the first batch ($2,000), model
-trained, then 60 more only where the model is uncertain — which is how the referral logic pays for itself
-in its first season.</p>
-<p><strong>Buy ground truth like a man picking fruit, not like a man stocking a pantry.</strong> The first forty samples
-are the ones hanging lowest: they answer whether the camera can see texture at all. If it cannot, sixty more
-samples would have bought nothing. The constraint — forty samples, one season, one camera — is what forces
-the question to be asked in that order.### 4.2 Images</p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Item</th><th>Quantity</th><th>Notes</th></tr>
-</thead>
-<tbody>
-<tr><td>Reference sample set</td><td>3 images per sample, two phones, one rig</td><td>Third image is for the repeatability statistic; the second phone is for device invariance</td></tr>
-<tr><td>Moisture states</td><td>dry and as-sampled, on 20 samples</td><td>Trains the moisture covariate instead of hiding it</td></tr>
-<tr><td>Colour card</td><td>every frame</td><td>Non-negotiable; without it, cross-device error eats the model</td></tr>
-<tr><td>Labelled failure cases</td><td>≥ 50 deliberate bad frames</td><td>Wet, shadowed, clumped, card missing — the model must learn to refuse</td></tr>
-<tr><td>Field photos</td><td>20 per visit, unlabelled</td><td>Self-supervised pretraining corpus, free</td></tr>
-</tbody>
-</table>
-</div>
-<h3 id="43-records-that-make-it-science"><a class="header" href="#43-records-that-make-it-science">4.3 Records that make it science</a></h3>
-<p>One row per sample, immutable after the visit: site, grid point, depth, date, sampler, moisture state,
-image ids, lab submission id, lab result id, checksum, and a free-text note about anything odd. One row
-per image: camera, rig height, card position, exposure, and whether it passed the quality gate. A missing
-cell is a failed visit, not a rounding error.</p>
-<hr>
-<h2 id="5-what-already-exists-publicly--data"><a class="header" href="#5-what-already-exists-publicly--data">5. What already exists, publicly — data</a></h2>
-<p>Confidence column is honest: <strong>confirmed</strong> means a URL was checked at the time of writing; <strong>verify</strong>
-means the source is known to exist but the details must be re-checked before building on them.</p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Source</th><th>What it holds</th><th>Use here</th><th>Access</th><th>Confidence</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>USDA-NRCS Soil Survey (SSURGO / gSSURGO)</strong></td><td>mapped soil types, texture class, drainage, horizon data at parcel scale</td><td>prior for what should be under each grid point; sanity check on lab results</td><td>Web Soil Survey, Soil Data Access, <code>soilDB</code> R package</td><td>confirmed</td></tr>
-<tr><td><strong>KSSL (Kellogg Soil Survey Laboratory) library</strong></td><td>reference lab methods and a large mid-infrared spectral library on characterised soils</td><td>calibration transfer target for D6</td><td>NRCS lab data pages; bulk via request</td><td>confirmed</td></tr>
-<tr><td><strong>Open Soil Spectral Library (OSSL)</strong></td><td>thousands of vis-NIR and MIR spectra with wet-chemistry labels, plus published modelling code</td><td>the honest baseline your own spectral model must beat</td><td>soilspectroscopy.org</td><td>verify</td></tr>
-<tr><td><strong>ISRIC SoilGrids / OpenLandMap</strong></td><td>global 250 m and finer property maps (texture, organic carbon, pH, bulk density)</td><td>coarse prior and a test of whether your two lots look like the map says</td><td>maps.isric.org, WCS</td><td>confirmed</td></tr>
-<tr><td><strong>POLARIS</strong></td><td>30 m probabilistic soil properties for the continental US</td><td>better-grained prior than SoilGrids for Iowa</td><td>public release</td><td>verify</td></tr>
-<tr><td><strong>NEON</strong></td><td>open soil physical, chemical and microbial data from instrumented sites, with protocols</td><td>methods to copy; microbial reference</td><td>data.neoninc.org</td><td>confirmed</td></tr>
-<tr><td><strong>USDA-NASS Cropland Data Layer</strong></td><td>annual crop cover at 30 m</td><td>what was grown where, and thus what management history to expect</td><td>nass.usda.gov</td><td>confirmed</td></tr>
-<tr><td><strong>NOAA GHCN / Iowa Mesonet</strong></td><td>daily station weather, decades deep</td><td>frost dates, growing-degree days, drought years <strong>that happened</strong></td><td>ncei.noaa.gov, mesonet.agron.iastate.edu</td><td>confirmed</td></tr>
-<tr><td><strong>MGnify, NCBI SRA, JGI IMG/M</strong></td><td>public metagenomes and amplicon runs</td><td>microbiome reference and pipelines if the molecular arm is revived</td><td>ebi.ac.uk/metagenomics</td><td>confirmed</td></tr>
-<tr><td><strong>UNITE, SILVA</strong></td><td>curated ITS and 16S reference databases</td><td>taxonomic assignment</td><td>unite.ut.ee, arb-silva.de</td><td>confirmed</td></tr>
-<tr><td><strong>MycoCosm</strong></td><td>fungal genomes</td><td>white-rot and mycorrhizal reference</td><td>mycocosm.jgi.doe.gov</td><td>confirmed</td></tr>
-<tr><td><strong>Open soil image patch sets</strong> (texture patches, 224×224)</td><td>labelled texture patches for pretraining</td><td>pretraining only; your own ground provides truth</td><td>check licence before use</td><td>verify</td></tr>
-<tr><td><strong>County and state records</strong></td><td>parcel history, drainage tile maps, old aerial photos, well logs</td><td>the archaeology of a reclaimed lot; often the only record of what was dumped there</td><td>county recorder, NRCS field office</td><td>confirmed</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>How to use public data without fooling yourself.</strong> Public maps are priors, not measurements. Every
-public value that enters the feature store is stamped with source, vintage, resolution and the query that
-produced it, and none of them is allowed into the training set as a label. A model trained on SoilGrids
-learns SoilGrids.</p>
-<hr>
-<p><strong>Most of the intelligence you need is already lying on the ground.</strong> You are not going to out-collect the
-USDA, and you should not try; the county soil survey, the KSSL spectra and the public maps are fruit that
-somebody else already picked, and the cheap move is to use them as priors and spend your own money only on
-what is true of <em>your</em> two lots.## 6. What already exists, publicly — models</p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Model</th><th>What it is</th><th>Use here</th><th>Confidence</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>ConvNeXt / ViT / MobileViT / TinyViT backbones</strong></td><td>ImageNet weights, mature, small</td><td>fine-tune for texture and organic-matter bands; MobileViT for the phone</td><td>confirmed</td></tr>
-<tr><td><strong>SAM 2 and Cellpose / StarDist</strong></td><td>segmentation, general and microscopy</td><td>aggregates, roots, pore outlines; micro-CT if it comes</td><td>confirmed</td></tr>
-<tr><td><strong>Prithvi (NASA/IBM geospatial foundation model)</strong></td><td>pretrained on multi-temporal satellite imagery, 100M-class variants and larger 2.0 releases</td><td>embeddings for landscape context; fine-tuning examples published</td><td>confirmed</td></tr>
-<tr><td><strong>Clay foundation model</strong></td><td>open geospatial embeddings model</td><td>alternative embedding source; compare, do not marry</td><td>verify</td></tr>
-<tr><td><strong>DOFA / Scale-MAE / SatMAE</strong></td><td>remote-sensing pretraining families</td><td>only if the satellite arm earns its keep</td><td>verify</td></tr>
-<tr><td><strong>TerraMind (ESA/IBM, 2025)</strong></td><td>multimodal Earth-observation foundation model</td><td>watch, do not depend on</td><td>verify</td></tr>
-<tr><td><strong><code>soilDB</code>, <code>aqp</code>, <code>sharpshootR</code> (R)</strong></td><td>SSURGO/NASIS queries and soil analysis</td><td>D7’s plumbing; use what exists</td><td>confirmed</td></tr>
-<tr><td><strong><code>prospectr</code>, <code>signal</code>, <code>mdatools</code> (R), <code>pybaselines</code>, <code>specio</code> (Python)</strong></td><td>spectral preprocessing, calibration transfer</td><td>D6</td><td>confirmed</td></tr>
-<tr><td><strong><code>soiltexture</code> (R)</strong></td><td>texture triangle and class conversion</td><td>keeps class definitions consistent</td><td>confirmed</td></tr>
-<tr><td><strong>llama.cpp / vLLM (ROCm builds)</strong></td><td>local inference</td><td>agent work on the machine without cloud</td><td>confirmed</td></tr>
-<tr><td><strong>Open-weight LLMs (DeepSeek, Qwen, GLM families)</strong></td><td>local reasoning engine</td><td>the agent that drafts protocols and reads papers</td><td>confirmed</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>The rule for models.</strong> Every model used is recorded with version, weights hash, licence and the date
-pulled. A number produced by a model whose version cannot be named is a rumour.</p>
-<hr>
-<h2 id="7-rocm-the-machine-configured-and-provable"><a class="header" href="#7-rocm-the-machine-configured-and-provable">7. ROCm: the machine, configured and provable</a></h2>
-<p><strong>The card.</strong> A Radeon RX 7900 XTX, <code>gfx1100</code>, RDNA3, 24 GB, officially supported by ROCm. It has no
-matrix cores: expect roughly a third of a comparable NVIDIA card on FP16 matmul, which is irrelevant here
-because the models are small and the bottleneck is data collection. It is also not an NVIDIA RTX card —
-ROCm is AMD’s stack, and this section is written for the AMD path. If a CUDA card is ever added, the
-Python stays the same but the toolchain forks.</p>
-<p><strong>Distribution reality.</strong> ROCm officially targets Ubuntu and RHEL. Arch is not supported, which does not
-mean it does not work; it means you own the breakage. Two routes:</p>
-<ol>
-<li><strong>Arch packages (preferred on this machine).</strong> <code>rocm-hip-sdk</code>, <code>rocm-opencl-runtime</code>, <code>rocminfo</code>,
-<code>rocm-smi-lib</code>, <code>hipblas</code>, <code>miopen-hip</code>, plus a ROCm build of PyTorch from the AUR or the wheels
-below. Fast, integrates with the rest of the system, breaks on ROCm major bumps.</li>
-<li><strong>Container (preferred for reproducibility).</strong> AMD’s ROCm PyTorch images, datasets and code mounted
-from the host. The host only needs the kernel driver and <code>render</code>/<code>video</code> group membership. This is
-the route D8’s <code>make check</code> should use, because a container is the only way “it worked in March” is
-still true in November.</li>
-</ol>
-<p><strong>Sequence, in order, each step verified before the next.</strong></p>
-<pre><code class="language-bash"># 1. the driver sees it
-lspci -nn | grep -i vga          # expect AMD Navi 31 [Radeon RX 7900 XT/XTX]
-dmesg | grep -i amdgpu | tail   # amdgpu loaded, no ring timeouts
-
-# 2. membership (log out and back in afterwards)
-sudo usermod -aG render,video "$USER"
-
-# 3. the ROCm stack answers
-rocminfo | grep -m1 -A2 gfx      # must print gfx1100
-rocm-smi                         # junction temp, power, clocks
-clinfo | grep -i "device name"  # OpenCL path (Mesa vs ROCm conflict is the usual failure)
-
-# 4. the framework agrees
-python3 -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
-python3 -c "import torch; x=torch.randn(4096,4096,device='cuda',dtype=torch.float16); print((x@x).sum().item())"
-
-# 5. watch it under load
-watch -n1 'rocm-smi --showtemp --showpower --showuse'
-</code></pre>
-<p><strong>PyTorch at a pinned ROCm.</strong> Wheels: <code>pip install torch torchvision --index-url https://download.pytorch.org/whl/rocm6.2</code> (substitute the current ROCm the host ships). Do not mix a host
-ROCm from one major version with wheels built for another; that mismatch produces silent numerical
-nonsense or a loader error, and it is the single most common ROCm complaint.</p>
-<p><strong>Do not set <code>HSA_OVERRIDE_GFX_VERSION</code>.</strong> It is the workaround for unsupported cards; <code>gfx1100</code> is
-supported, and the override is how people end up with wrong results and no error.</p>
-<p><strong>Local inference.</strong> <code>llama.cpp</code> with the HIP backend (<code>-DGGML_HIPBLAS=ON -DAMDGPU_TARGETS=gfx1100</code>), then
-record tokens/s in <code>bench/</code>. This is the number that tells you whether agent work stays local.</p>
-<p><strong>The stack is chosen for cost per useful hour, not for a benchmark table.</strong> A container that works in
-November is worth more than a hand-tuned host that is 6% faster in March and broken after the next ROCm
-bump.<strong>Monitoring and power.</strong> <code>rocm-smi</code>, <code>amdgpu_top</code>, and the kernel’s hwmon. Enable a temperature-aware
-watchdog: if junction temperature exceeds 100 °C or the GPU disappears from <code>rocm-smi</code> during a run, the
-job stops rather than cooking. Record idle and load wattage once, because a machine that costs $40 a month
-in electricity is part of the budget.</p>
-<p><strong>Known failure modes, with the fix.</strong></p>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr>
-</thead>
-<tbody>
-<tr><td><code>rocminfo</code> fine, PyTorch <code>False</code></td><td>wheel/ROCm version mismatch</td><td>match wheels to host ROCm, or use the container</td></tr>
-<tr><td>First training step takes minutes</td><td>MIOpen compiling kernels</td><td>warm the cache; <code>MIOPEN_FIND_MODE=FAST</code> for development only</td></tr>
-<tr><td>Random wrong results</td><td><code>HSA_OVERRIDE_GFX_VERSION</code> set, or FP16 on an unstable clock</td><td>unset it; cap clocks; verify against CPU for one batch</td></tr>
-<tr><td>GPU drops under load</td><td>cabling, not capacity — 1,200 W is ample</td><td>two separate 8-pin cables, no adapters, reseat the card</td></tr>
-<tr><td>Mesa OpenCL shadows ROCm</td><td>both installed</td><td>pick one path; ROCm’s runtime first in <code>OCL_ICD_VENDORS</code></td></tr>
+<tr><td style="text-align: left"><strong>Primary Objective</strong></td><td style="text-align: left">Prediction &amp; Projection</td><td style="text-align: left">Yield Optimization</td><td style="text-align: left">Genesis &amp; Restoration</td></tr>
+<tr><td style="text-align: left"><strong>Core Data Modalities</strong></td><td style="text-align: left">Atmospheric observations, physical measurements</td><td style="text-align: left">Crop imagery, yield maps, weather data</td><td style="text-align: left">Multi-omics, spectroscopy, physical/chemical analyses, field sensors</td></tr>
+<tr><td style="text-align: left"><strong>Temporal Scales</strong></td><td style="text-align: left">Hours to centuries</td><td style="text-align: left">Growing seasons</td><td style="text-align: left">Seconds (enzymatic) to millennia (pedogenesis)</td></tr>
+<tr><td style="text-align: left"><strong>Spatial Scales</strong></td><td style="text-align: left">Kilometers to global</td><td style="text-align: left">Field to farm</td><td style="text-align: left">Nanometers (clay surfaces) to continents</td></tr>
+<tr><td style="text-align: left"><strong>Validation Challenge</strong></td><td style="text-align: left">Historical weather records</td><td style="text-align: left">Harvest data</td><td style="text-align: left">Long-term soil formation experiments</td></tr>
+<tr><td style="text-align: left"><strong>Key Success Metrics</strong></td><td style="text-align: left">Forecast accuracy</td><td style="text-align: left">Productivity increase</td><td style="text-align: left">Carbon sequestration, aggregate stability, biodiversity recovery</td></tr>
 </tbody>
 </table>
 </div>
 <hr>
-<h2 id="8-the-build-what-to-buy-and-why-that-and-not-the-other-thing"><a class="header" href="#8-the-build-what-to-buy-and-why-that-and-not-the-other-thing">8. The build: what to buy, and why that and not the other thing</a></h2>
-<p><strong>Already owned and settled:</strong> the <strong>RX 7900 XTX</strong> (335–355 W, 2× 8-pin, triple-slot in most partner
-cards) and an <strong>ASUS TUF Gaming 1200 W 80+ Gold</strong> power supply with the full cable set. Nothing below is
-contingent on buying a PSU.</p>
-<p><strong>The PSU is not the constraint, and that is worth saying plainly.</strong> 1,200 W against a 355 W GPU and a
-120–170 W CPU leaves roughly 600 W of headroom, which covers the transient spikes that make a 7900 XTX
-misbehave on smaller units. Two rules only: <strong>feed the card from two separate 8-pin cables, never one
-daisy-chained pair</strong>, and <strong>do not use adapters</strong> — the cables that came in the box are the cables to use.
-If a run ever drops the GPU under load, the cause to suspect is a shared rail or a loose connector, not
-capacity.</p>
-<p><em>Caveat on the record:</em> ASUS ships more than one 1,200 W TUF unit, and the 12V-2x6 inventory differs
-between them. Nothing in this plan needs that connector — the 7900 XTX takes 8-pin — so the only thing to
-confirm on the box is that two 8-pin PCIe cables are present, which is the standard case at this wattage.</p>
-<h3 id="81-the-core-and-why"><a class="header" href="#81-the-core-and-why">8.1 The core, and why</a></h3>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Part</th><th>Pick</th><th>Bang-for-buck reasoning</th><th>Alternatives</th><th>Street price, 2026-12-05 (verify)</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>CPU</strong></td><td>Ryzen 9 9900X (12C/24T, 120 W) or 7950X (16C/32T) if the price is right</td><td>Training feeds a GPU from CPU-side decoding and augmentation; 12 fast cores is the knee of the curve. X3D parts cost more for cache that a training loop does not use</td><td>9950X for the last 15%; 9700X if budget-bound</td><td>$400–$520 (9900X); $450–$600 (7950X)</td></tr>
-<tr><td><strong>Motherboard</strong></td><td>B650E or X670E, ATX, one PCIe 5.0/4.0 x16 slot wired from the CPU, 2+ M.2 slots, <strong>Above 4G Decoding and Resizable BAR exposed in BIOS</strong></td><td>The GPU needs x16 from the CPU, not a chipset lane. Two NVMe slots keeps data and OS apart. Exposed 4G/RBAR matters for ROCm stability</td><td>ASUS ProArt X670E-Creator (IO), ASRock B650E Taichi, MSI MAG X670E Tomahawk</td><td>$220–$340 (B650E); $450–$520 (ProArt X670E)</td></tr>
-<tr><td><strong>RAM</strong></td><td>2 × 32 GB DDR5-6000 CL30 (64 GB)</td><td>Two sticks, not four: AM5 is far more stable at 6000 with two DIMMs. 64 GB holds a spectral pipeline and the OS comfortably</td><td>2 × 48 GB (96 GB) is the sweet spot for headroom — see §8.1a</td><td>$220–$380 for 2×32 GB — rising; 2×48 GB $380–$600</td></tr>
-<tr><td><strong>Storage</strong></td><td>1 TB NVMe Gen4 (OS) + 2–4 TB NVMe Gen4 (data/scratch)</td><td>Random-read of image patches saturates before the GPU does. Datasets are small; scratch and checkpoints are not</td><td>single 4 TB if slots are scarce</td><td>$80–$130 (1 TB Gen4); $260–$420 (4 TB Gen4)</td></tr>
-<tr><td><strong>Cooling (CPU)</strong></td><td>360 mm AIO (Arctic Liquid Freezer III class) <strong>or</strong> a large dual-tower air cooler</td><td>A 7900 XTX dumps 355 W into the case; a CPU air cooler that recirculates that is a space heater. Air is fine only with strong case airflow</td><td>Peerless Assassin-class air if the case is a mesh tower</td><td>$110–$150 (360 AIO); $45–$70 (dual-tower air)</td></tr>
-<tr><td><strong>Case</strong></td><td>Mesh front, 3 × 140 mm intake, room for a 360 rad, ≥ 400 mm GPU clearance</td><td>The GPU is the thermal problem, not the CPU. Mesh and three intakes solve it for $100</td><td>Fractal Meshify/Torrent class, Lian Li Lancool class</td><td>$100–$170 (mesh mid-tower)</td></tr>
-<tr><td><strong>PSU</strong></td><td><strong>owned: ASUS TUF Gaming 1200 W Gold, full cabling</strong></td><td>655+ W of headroom against a 355 W card; two separate 8-pin cables cover the transients that smaller units choke on</td><td>buy nothing</td><td>$0 — owned</td></tr>
-<tr><td><strong>Extras</strong></td><td>2.5 GbE (usually on board), a cheap UPS if the grid is rural</td><td>One bad outage during a 6-hour training run costs more than the UPS</td><td>—</td><td>$0–$120 (UPS, if wanted)</td></tr>
-</tbody>
-</table>
-</div>
-<blockquote>
-<p><strong>REVIEW THE BUILD BEFORE YOU ORDER ANYTHING.</strong> The numbers in the fifth column are approximate and
-roughly current, not quotes — and the parts below are a starting configuration, not a shopping list. Walk
-the checklist in §8.3 before a single box arrives, because returns cost more time than reviews, and one
-wrong part turns a weekend build into a month of waiting.</p>
-</blockquote>
-<p><strong>The ranges are approximate on purpose.</strong> Retailers answer this machine with <code>403</code> and the search engines
-serve challenge pages, so nothing here is a live quote; memory and flash prices have been climbing, and a
-64 GB kit that was $200 two years ago is not $200 now. Treat every figure as ±20% and price the build the
-same week you buy it. If the total lands above the top of the range, buy less storage rather than slower
-silicon.</p>
-<h3 id="81b-before-you-order-the-six-checks"><a class="header" href="#81b-before-you-order-the-six-checks">8.1b Before you order: the six checks</a></h3>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Check</th><th>Why it bites if you skip it</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>Board BIOS supports the CPU out of the box</strong></td><td>A board flashed for an older AGESA will not post a newer chip, and many boards cannot flash without a CPU</td></tr>
-<tr><td><strong>RAM kit is on the board’s QVL at the speed you intend</strong></td><td>6000 CL30 on a 2-DIMM kit is usually fine; “usually” is not a guarantee, and the failure is instability under load, not a won’t-boot</td></tr>
-<tr><td><strong>GPU length and slot thickness fit the case</strong></td><td>7900 XTX partner cards run 320–345 mm and three slots; a mid-tower that “supports 360 mm” often means with the front fans removed</td></tr>
-<tr><td><strong>Cooler clears the RAM and the GPU backplate</strong></td><td>A 360 rad in the top is the safe answer; a 170 mm air cooler over tall DIMMs is not</td></tr>
-<tr><td><strong>PSU cables reach, separately</strong></td><td>Two separate 8-pin PCIe cables, no daisy-chain, no adapters; measure the run in the case you actually buy</td></tr>
-<tr><td><strong>M.2 slots are not shared with the x16 slot</strong></td><td>On some boards populating the second M.2 drops the GPU to x8, which halves memory bandwidth to the card</td></tr>
-</tbody>
-</table>
-</div>
-<p><strong>Only then order</strong>, in one go if you can: the build is a system, and a machine assembled over three months is
-a machine whose D0 date keeps moving.</p>
-<p><strong>Rough money, excluding GPU and PSU (both owned):</strong> CPU $350–$550, board $200–$350, RAM $180–$260, storage $180–$320,
-cooler $60–$130, case $90–$150. <strong>Total $1,060–$1,760.</strong> Prices move; the <em>criteria</em> are the deliverable,
-the numbers are today’s.</p>
-<h3 id="81a-memory-capacity-sticks-and-the-honest-ceiling"><a class="header" href="#81a-memory-capacity-sticks-and-the-honest-ceiling">8.1a Memory: capacity, sticks, and the honest ceiling</a></h3>
-<p><strong>Is 64 GB enough? Yes, for everything in §2.</strong> The models are small (5–25 M parameters, 224–384 px
-patches), the datasets are tens of thousands of images, not millions, and the GPU holds the working set.
-Sixty-four gigabytes holds the operating system, a spectral matrix, a cached image set and six DataLoader
-workers without swapping.</p>
-<p><strong>What actually eats RAM, in order:</strong> cached decoded images across workers; mid-infrared spectra once you
-start doing calibration transfer on thousands of rows; micro-CT volumes if that arm is ever revived (a
-512³ volume is a quarter gigabyte each, and augmentation multiplies it); and a local language model, where a
-30 B model at 4-bit wants about 20 GB before anything else runs. None of those four is in the first year.</p>
-<p><strong>Why two sticks and not four.</strong> AM5 is dual channel. Four DIMMs means two per channel, which loads the
-memory controller, forces lower speeds and makes memory training fragile — the classic “fine for a week,
-then a random crash under load.” Two sticks at 6000 CL30 is the configuration the platform was designed
-for. This is one of the few places where less is faster.</p>
-<p><strong>Why not two 96 GB sticks.</strong> Because there is no such consumer part. 96 GB on AM5 is reached as
-<strong>2 × 48 GB</strong>; 96 GB modules are registered or multiplexed server DIMMs and do not go in a desktop board.
-Anyone quoting a 2 × 96 GB desktop build is quoting a different platform.</p>
-<p><strong>Why not two 64 GB sticks (128 GB).</strong> Three reasons, in order of importance:</p>
-<ol>
-<li><strong>Support is conditional.</strong> 64 GB unbuffered DIMMs need a recent AGESA and a board whose QVL lists
-them. It works on many current AM5 boards and fails on others, and the failure is not a clean no-boot —
-it is instability under load, which is the worst kind.</li>
-<li><strong>Cost per gigabyte is worse.</strong> The high-density sticks carry a premium for capacity this work does not
-use in year one.</li>
-<li><strong>Speed falls.</strong> Large-capacity dual-rank kits commonly settle at 5200–5600 rather than 6000, and memory
-bandwidth is what feeds the CPU-side augmentation loop.</li>
-</ol>
-<p><strong>If you want headroom, buy 2 × 48 GB.</strong> Same two-stick discipline, better price per gigabyte, inside the
-platform’s supported envelope, and 96 GB covers the spectral pipeline and a local model at the same time.
-The money not spent on 128 GB buys the second NVMe, which is the bottleneck you will actually hit.</p>
-<p><strong>ECC: not for this machine, and here is the honest reasoning.</strong> Error-correcting memory matters when a
-flipped bit silently corrupts a result someone else will rely on. This is a farm lab: the numbers get
-checked against a jar of soil and a lab invoice, they are repeated next season, and a wrong answer shows up
-as a bad crop decision long before it shows up as a retraction. The cost of ECC here is a workstation
-platform, registered DIMMs and a case of its own. That money buys more ground truth, and better ground truth
-buys more accuracy than ECC ever will. Recorded as a decision, not an oversight — and if this ever starts
-producing numbers that other people depend on, the decision reverses.</p>
-<h3 id="82-bios-settings-that-matter-in-order"><a class="header" href="#82-bios-settings-that-matter-in-order">8.2 BIOS settings that matter, in order</a></h3>
-<ol>
-<li><strong>Above 4G Decoding: Enabled. Resizable BAR: Enabled.</strong> ROCm allocates large buffers; without these the
-driver falls back or fails.</li>
-<li><strong>EXPO off until the machine is proven.</strong> Run at JEDEC for the first week, then enable EXPO and re-test.
-Half of all “random crash under load” stories are memory training.</li>
-<li><strong>IOMMU: Auto/Enabled</strong>, and leave SVM alone unless running VMs.</li>
-<li><strong>Fan curve: aggressive above 70 °C</strong>, because the GPU’s heat is the case’s problem.</li>
-<li><strong>No overclocking of anything, ever, on a machine that produces numbers.</strong> A 3% faster run is not worth
-a corrupted result.</li>
-</ol>
-<h3 id="83-first-boot-verification-in-the-order-that-catches-failures"><a class="header" href="#83-first-boot-verification-in-the-order-that-catches-failures">8.3 First-boot verification, in the order that catches failures</a></h3>
-<pre><code class="language-bash"># thermal
-sensors | grep -E "Tctl|edge|junction"
-# memory, 1 hour before trusting anything
-command -v memtester &amp;&amp; sudo memtester 48G 1
-# storage
-sudo smartctl -a /dev/nvme0 | head -20
-# GPU stability, 10 minutes
-python3 - &lt;&lt;'PY'
-import torch, time
-a = torch.randn(8192, 8192, device="cuda", dtype=torch.float16)
-t = time.time()
-for _ in range(200): b = a @ a
-torch.cuda.synchronize()
-print(f"{200/(time.time()-t):.1f} matmuls/s")
-PY
-# and record it
-mkdir -p bench &amp;&amp; date &gt; bench/D0-first-boot.txt
-</code></pre>
-<p><strong>Write the numbers down.</strong> D0 is not “the machine boots.” D0 is a file with a date, a kernel version, a
-PyTorch version, a matmul rate, a tokens/s figure and a junction temperature in it.</p>
-<p><strong>And record the ceiling while you are at it.</strong> The bench file should say where this machine stops: the
-largest image batch that fits in 24 GB, the biggest model that trains overnight, the dataset that no longer
-fits. That paragraph is the most valuable page in the build section, because it is the only honest answer to
-“what would the next machine have to be?</p>
+<h2 id="part-ii-domain-specific-opportunities-in-soil-system-modeling"><a class="header" href="#part-ii-domain-specific-opportunities-in-soil-system-modeling"><strong>Part II: Domain-Specific Opportunities in Soil System Modeling</strong></a></h2>
+<p>This section provides detailed analysis of the five critical domains where SQFMs can transform our understanding and management of soil systems, examining the unique challenges, data landscapes, and model architectures required for each domain.</p>
+<h3 id="chapter-1-the-living-matrix---models-for-soil-microbiome--molecular-dynamics"><a class="header" href="#chapter-1-the-living-matrix---models-for-soil-microbiome--molecular-dynamics"><strong>Chapter 1: The Living Matrix - Models for Soil Microbiome &amp; Molecular Dynamics</strong></a></h3>
+<h4 id="11-the-challenge-decoding-earths-most-complex-ecosystem"><a class="header" href="#11-the-challenge-decoding-earths-most-complex-ecosystem"><strong>1.1 The Challenge: Decoding Earth’s Most Complex Ecosystem</strong></a></h4>
+<p>The soil microbiome represents the most diverse and dense ecosystem on Earth, with a single gram containing up to 10 billion bacterial cells and 200,000 fungal propagules representing tens of thousands of species. This extraordinary diversity drives all major biogeochemical cycles, yet we understand less about soil microbial communities than we do about the human gut microbiome. The primary challenge is not just cataloging this diversity but understanding how community composition translates into ecosystem function—how the “who” determines the “what” of soil processes.</p>
+<p>The complexity is compounded by the three-dimensional heterogeneity of soil. Microorganisms exist in discrete microhabitats separated by distances that, at their scale, might as well be continents. Oxygen availability, pH, moisture, and nutrient concentrations can vary dramatically across distances of micrometers, creating millions of distinct ecological niches within a handful of soil. Understanding how processes occurring in these microscopic domains aggregate to determine field-scale phenomena like carbon sequestration or nitrogen cycling remains one of the grand challenges in ecology.</p>
+<h4 id="12-the-data-revolution-in-soil-biology"><a class="header" href="#12-the-data-revolution-in-soil-biology"><strong>1.2 The Data Revolution in Soil Biology</strong></a></h4>
+<p>The past decade has witnessed an explosion in soil biological data generation. Metagenomic sequencing now routinely produces terabytes of sequence data from single soil samples, while metatranscriptomics reveals which genes are actively expressed under different conditions. Advanced techniques like stable isotope probing combined with nanoscale secondary ion mass spectrometry (NanoSIMS) can track the flow of carbon and nitrogen through individual cells. Environmental metabolomics identifies thousands of small molecules that mediate microbial interactions and soil processes.</p>
+<p>Major initiatives have begun aggregating this data. The Earth Microbiome Project has cataloged microbial communities from thousands of soil samples globally. The Joint Genome Institute’s Integrated Microbial Genomes &amp; Microbiomes system provides standardized analysis of soil metagenomes. The National Ecological Observatory Network (NEON) combines microbial sampling with comprehensive environmental monitoring across the United States. These resources provide the foundation for training models that can predict microbial community assembly and function.</p>
+<h4 id="13-foundation-model-opportunities-in-soil-biology"><a class="header" href="#13-foundation-model-opportunities-in-soil-biology"><strong>1.3 Foundation Model Opportunities in Soil Biology</strong></a></h4>
+<p>The application of foundation models to soil microbiome data opens three transformative opportunities. First is <strong>functional prediction from taxonomy</strong>. By learning the relationship between community composition and process rates across thousands of soils, models can predict ecosystem functions from amplicon sequencing data, dramatically reducing the cost of soil assessment. Second is <strong>metabolic network reconstruction</strong>, where models infer the complete metabolic potential of soil communities and predict how carbon and nutrients flow through microbial food webs. Third is <strong>engineering community assembly</strong>, where models guide the design of microbial consortia that can transform degraded substrates into functional soil, essentially accelerating pedogenesis from millennia to years.</p>
+<h3 id="chapter-2-the-physical-architecture---models-for-soil-structure--hydraulics"><a class="header" href="#chapter-2-the-physical-architecture---models-for-soil-structure--hydraulics"><strong>Chapter 2: The Physical Architecture - Models for Soil Structure &amp; Hydraulics</strong></a></h3>
+<h4 id="21-the-challenge-predicting-self-organizing-spatial-patterns"><a class="header" href="#21-the-challenge-predicting-self-organizing-spatial-patterns"><strong>2.1 The Challenge: Predicting Self-Organizing Spatial Patterns</strong></a></h4>
+<p>Soil structure—the three-dimensional arrangement of particles, aggregates, and pore spaces—determines nearly every functional property of soil, from water infiltration to root penetration to carbon protection. Yet structure is not static but continuously evolving through cycles of wetting and drying, freezing and thawing, root growth and decay. The formation of stable aggregates requires the precise coordination of physical forces, chemical bonding, and biological glues, creating a classic complex systems problem where microscale interactions generate macroscale patterns.</p>
+<p>The challenge is magnified by the coupling between structure and function. Water flow paths determine where microbes thrive and where they suffer oxygen limitation. These microbial hotspots in turn produce extracellular polymers that bind particles into aggregates, modifying flow paths. Root growth follows pores of least resistance while simultaneously creating new pores. This recursive relationship between form and process means that predicting structural evolution requires models that capture bidirectional causality across scales.</p>
+<h4 id="22-advances-in-structural-characterization"><a class="header" href="#22-advances-in-structural-characterization"><strong>2.2 Advances in Structural Characterization</strong></a></h4>
+<p>Revolutionary imaging technologies now allow non-destructive visualization of soil structure at unprecedented resolution. X-ray computed tomography (CT) can map pore networks in intact cores with micrometer resolution. Scanning electron microscopy with energy-dispersive spectroscopy reveals the intimate association between organic matter and mineral surfaces. Nuclear magnetic resonance provides information about pore size distributions and water dynamics. Time-lapse imaging captures structural dynamics during wetting-drying cycles.</p>
+<p>These imaging capabilities generate massive three-dimensional datasets that exceed human ability to analyze. A single high-resolution CT scan can produce gigabytes of data, containing information about pore connectivity, aggregate hierarchy, and particle arrangements. When combined with traditional measurements of hydraulic properties, aggregate stability, and mechanical behavior, these datasets provide rich training material for models that can learn the principles governing structural self-organization.</p>
+<h4 id="23-foundation-model-applications-in-soil-physics"><a class="header" href="#23-foundation-model-applications-in-soil-physics"><strong>2.3 Foundation Model Applications in Soil Physics</strong></a></h4>
+<p>Foundation models trained on this structural data enable three critical capabilities. First is <strong>pore network prediction</strong>, where models learn to generate realistic three-dimensional pore structures from easily measured properties like texture and organic matter content. These virtual structures can then be used to simulate water flow, gas diffusion, and solute transport without expensive imaging. Second is <strong>structural stability forecasting</strong>, where models predict how management practices affect aggregate formation and destruction over time. Third is <strong>optimizing structural engineering</strong>, where models identify amendments and practices that promote rapid development of stable structure in degraded soils, essentially learning to rebuild soil’s physical architecture from first principles.</p>
+<h3 id="chapter-3-the-chemical-factory---models-for-biogeochemical-cycles--mineral-weathering"><a class="header" href="#chapter-3-the-chemical-factory---models-for-biogeochemical-cycles--mineral-weathering"><strong>Chapter 3: The Chemical Factory - Models for Biogeochemical Cycles &amp; Mineral Weathering</strong></a></h3>
+<h4 id="31-the-challenge-unraveling-coupled-chemical-networks"><a class="header" href="#31-the-challenge-unraveling-coupled-chemical-networks"><strong>3.1 The Challenge: Unraveling Coupled Chemical Networks</strong></a></h4>
+<p>Soil chemistry involves thousands of simultaneous reactions occurring across phases (solid, liquid, gas) and scales (molecular to pedon). The cycling of a single element like nitrogen involves dozens of transformation pathways mediated by both biological and abiotic processes, with rates varying by orders of magnitude depending on environmental conditions. These cycles are intimately coupled—the availability of one nutrient affects the cycling of others through complex feedback mechanisms that have evolved over geological time.</p>
+<p>The formation and stabilization of soil organic matter exemplifies this complexity. Organic molecules interact with mineral surfaces through various mechanisms—ligand exchange, cation bridging, van der Waals forces—each with different binding strengths and susceptibilities to disruption. The resulting organo-mineral associations can protect carbon for centuries or millennia, but predicting which molecules will be stabilized requires understanding the interplay between molecular structure, mineral composition, and environmental conditions. This mechanistic understanding is essential for managing soils as long-term carbon sinks.</p>
+<h4 id="32-the-geochemical-data-landscape"><a class="header" href="#32-the-geochemical-data-landscape"><strong>3.2 The Geochemical Data Landscape</strong></a></h4>
+<p>Soil chemistry generates diverse data types that capture different aspects of biogeochemical cycling. Wet chemistry techniques provide total elemental contents and extractable fractions. Spectroscopic methods like X-ray absorption spectroscopy reveal oxidation states and molecular coordination. Isotopic analyses trace the sources and transformations of elements. Synchrotron-based techniques provide nanoscale maps of element distributions and associations.</p>
+<p>Major databases have begun compiling this information. The International Soil Reference and Information Centre (ISRIC) maintains global soil property maps. The National Cooperative Soil Survey provides detailed chemical characterization of US soils. Long-term ecological research sites offer decades of biogeochemical monitoring. Critical Zone Observatories provide integrated datasets linking weathering, hydrology, and biology. These resources, while still fragmented, provide the foundation for training models that can predict chemical transformations and element cycling.</p>
+<h4 id="33-chemical-foundation-model-applications"><a class="header" href="#33-chemical-foundation-model-applications"><strong>3.3 Chemical Foundation Model Applications</strong></a></h4>
+<p>Foundation models for soil chemistry enable three transformative capabilities. First is <strong>reaction network inference</strong>, where models learn the complete set of chemical transformations occurring in soil and their kinetics from time-series concentration data. Second is <strong>mineral weathering prediction</strong>, where models forecast how primary minerals transform into secondary clays and oxides that provide cation exchange capacity and carbon stabilization. Third is <strong>designing chemical interventions</strong>, where models identify amendment strategies that can rapidly build soil’s chemical fertility and carbon storage capacity in degraded systems.</p>
+<h3 id="chapter-4-landscape-integration---models-for-ecosystem-processes--terraforming"><a class="header" href="#chapter-4-landscape-integration---models-for-ecosystem-processes--terraforming"><strong>Chapter 4: Landscape Integration - Models for Ecosystem Processes &amp; Terraforming</strong></a></h3>
+<h4 id="41-the-challenge-scaling-from-pedons-to-planets"><a class="header" href="#41-the-challenge-scaling-from-pedons-to-planets"><strong>4.1 The Challenge: Scaling from Pedons to Planets</strong></a></h4>
+<p>The ultimate goal of soil restoration operates at landscape to continental scales—transforming degraded drylands into productive ecosystems, stabilizing erosion-prone hillslopes, and rebuilding soil carbon stocks across millions of hectares. This requires understanding how soil-forming processes interact with climate, vegetation, topography, and parent material to create the stunning diversity of Earth’s soils. The challenge is not just predicting soil properties at unsampled locations but understanding how soils will evolve under changing conditions and management interventions.</p>
+<p>Soil formation and degradation involve threshold behaviors and tipping points. A slight change in rainfall can trigger gully formation that drains entire landscapes. The establishment of biological soil crusts can switch deserts from erosional to aggradational systems. Understanding where these thresholds lie and how to push systems toward soil-building states requires models that capture the non-linear dynamics of coupled human-natural systems across multiple scales.</p>
+<h4 id="42-the-remote-sensing-revolution"><a class="header" href="#42-the-remote-sensing-revolution"><strong>4.2 The Remote Sensing Revolution</strong></a></h4>
+<p>Satellite technology now provides unprecedented monitoring of soil conditions globally. Hyperspectral sensors detect mineralogy and organic matter content. Synthetic aperture radar penetrates vegetation to measure soil moisture. Thermal sensors reveal evapotranspiration patterns linked to soil water availability. High-resolution optical imagery tracks erosion features and vegetation patterns. The Sentinel constellation provides free, frequent coverage of the entire land surface.</p>
+<p>This remote sensing data is increasingly integrated with ground observations through sensor networks and citizen science initiatives. The Global Soil Map project aims to provide digital soil maps at 100-meter resolution globally. The FAO Global Soil Partnership coordinates soil monitoring across nations. These initiatives generate petabytes of data linking soil properties, landscape position, and environmental drivers—the essential training data for models that operate at terraforming scales.</p>
+<h4 id="43-landscape-model-applications"><a class="header" href="#43-landscape-model-applications"><strong>4.3 Landscape Model Applications</strong></a></h4>
+<p>Foundation models trained on integrated landscape data enable three critical capabilities for soil restoration. First is <strong>degradation early warning</strong>, where models identify landscapes approaching tipping points before visible degradation occurs. Second is <strong>restoration prioritization</strong>, where models identify locations where interventions will have maximum impact on regional soil health and carbon sequestration. Third is <strong>terraforming simulation</strong>, where models predict the cascading effects of large-scale interventions like reforestation, wetland restoration, or regenerative agriculture adoption across entire watersheds or regions.</p>
+<h3 id="chapter-5-laboratory-intelligence---models-for-measurement-integration--quality-assessment"><a class="header" href="#chapter-5-laboratory-intelligence---models-for-measurement-integration--quality-assessment"><strong>Chapter 5: Laboratory Intelligence - Models for Measurement Integration &amp; Quality Assessment</strong></a></h3>
+<h4 id="51-the-challenge-bridging-laboratory-precision-and-field-reality"><a class="header" href="#51-the-challenge-bridging-laboratory-precision-and-field-reality"><strong>5.1 The Challenge: Bridging Laboratory Precision and Field Reality</strong></a></h4>
+<p>Soil laboratories generate the ground-truth data essential for all soil science, yet the relationship between laboratory measurements and field-scale processes remains problematic. Standard analyses like pH, organic matter, and available nutrients are conducted on dried, sieved samples that bear little resemblance to the structured, living soil in the field. Biological assays attempt to capture microbial activity but struggle to maintain realistic conditions. The challenge is not just measurement accuracy but ecological relevance—ensuring that what we measure in the laboratory reflects what matters in the field.</p>
+<p>The diversity of analytical methods creates additional complexity. Different laboratories use different extraction procedures, instruments, and quality control protocols, making data integration challenging. A single soil property like “available phosphorus” might be measured by dozens of different methods, each giving different values. Creating models that can integrate this heterogeneous data while maintaining predictive accuracy requires sophisticated approaches to measurement harmonization and uncertainty quantification.</p>
+<h4 id="52-the-analytical-revolution"><a class="header" href="#52-the-analytical-revolution"><strong>5.2 The Analytical Revolution</strong></a></h4>
+<p>Modern soil laboratories employ increasingly sophisticated instrumentation that generates rich, multi-dimensional data. Spectroscopic techniques like diffuse reflectance infrared Fourier transform spectroscopy (DRIFTS) provide molecular fingerprints of organic matter composition. High-throughput elemental analyzers process thousands of samples daily. Automated incubation systems track CO₂ evolution and enzyme activities over time. Flow cytometry counts and characterizes individual microbial cells.</p>
+<p>This analytical capability is being deployed in major soil health initiatives. The Soil Health Institute is standardizing measurements across North American agricultural soils. The Global Soil Laboratory Network is harmonizing methods internationally. Commercial soil testing laboratories are adopting spectroscopic methods that generate continuous spectra rather than discrete values. These developments create opportunities for models that can extract maximum information from routine analyses while maintaining compatibility with historical datasets.</p>
+<h4 id="53-laboratory-model-applications"><a class="header" href="#53-laboratory-model-applications"><strong>5.3 Laboratory Model Applications</strong></a></h4>
+<p>Foundation models for laboratory integration enable three essential capabilities. First is <strong>spectroscopic interpretation</strong>, where models learn to predict dozens of soil properties from single spectral measurements, dramatically reducing analytical costs. Second is <strong>measurement harmonization</strong>, where models learn to translate between different analytical methods, enabling integration of data from diverse sources. Third is <strong>adaptive sampling</strong>, where models identify the minimum set of measurements needed to characterize soil quality for specific objectives, optimizing resource allocation in monitoring programs.</p>
 <hr>
-<h2 id="9-budget-with-the-gpu-already-in-hand"><a class="header" href="#9-budget-with-the-gpu-already-in-hand">9. Budget, with the GPU already in hand</a></h2>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Line</th><th>Lean</th><th>Notes</th></tr>
-</thead>
-<tbody>
-<tr><td>Core build (CPU, board, RAM, storage, cooler, case)</td><td>$1,060–$1,760</td><td>§8.1</td></tr>
-<tr><td>Imaging rig (hood, LED panel, colour cards, mounts)</td><td>$200–$400</td><td>two rigs; the highest-ROI money in the project</td></tr>
-<tr><td>Reference lab, first batch (40 samples × $50)</td><td>$2,000</td><td>trains the first model; later batches only where uncertain</td></tr>
-<tr><td>Spectral subset (30 samples × $40)</td><td>$1,200</td><td>the honest route to D6</td></tr>
-<tr><td>Probes (moisture, EC, pH) + penetrometer</td><td>$200–$400</td><td>moisture is the covariate that saves the model</td></tr>
-<tr><td>Lab consumables, bags, rings, stakes, ladder</td><td>$100–$200</td><td></td></tr>
-<tr><td><strong>Total, year one</strong></td><td><strong>$4,760–$5,960</strong></td><td>excluding GPU and PSU, both already owned</td></tr>
-</tbody>
-</table>
-</div>
-<p>**What to spend last, not first.**<strong>The budget is the instrument, not an apology.</strong> A number of this size forces the order of work: ground
-truth before capacity, rig before GPU, one lot before two. Bang per buck is not a slogan about being cheap;
-it is a method for finding out which dollar was actually doing the work. A bigger GPU. The 7900 XTX is already more than the data justifies.
-Money goes into the rig and the ground truth, which is where a cheap camera gets its accuracy.</p>
+<h2 id="part-iii-a-curated-portfolio-of-100-soil-quality-foundation-model-concepts"><a class="header" href="#part-iii-a-curated-portfolio-of-100-soil-quality-foundation-model-concepts"><strong>Part III: A Curated Portfolio of 100 Soil Quality Foundation Model Concepts</strong></a></h2>
+<p>This section presents the core deliverable of the report: a curated portfolio of 100 high-impact soil quality foundation model concepts. Each concept addresses specific bottlenecks in soil understanding, restoration, and management, with detailed specifications for implementation.</p>
+<h4 id="table-2-curated-portfolio-of-100-soil-quality-foundation-model-concepts"><a class="header" href="#table-2-curated-portfolio-of-100-soil-quality-foundation-model-concepts"><strong>Table 2: Curated Portfolio of 100 Soil Quality Foundation Model Concepts</strong></a></h4>
+<h2 id="soil-microbiome--molecular-dynamics-1-25"><a class="header" href="#soil-microbiome--molecular-dynamics-1-25"><strong>Soil Microbiome &amp; Molecular Dynamics (1-25)</strong></a></h2>
+<h3 id="1-soilmetagen"><a class="header" href="#1-soilmetagen"><strong>1. SoilMetaGen</strong></a></h3>
+<p>This model predicts complete functional potential of soil microbial communities from partial metagenomic sequencing data combined with environmental parameters, enabling cost-effective assessment of soil biological capacity. It learns to infer the presence of uncaptured genes and pathways based on ecological co-occurrence patterns and environmental constraints.</p>
+<p>Building SoilMetaGen requires extensive paired datasets of deep metagenomic sequencing and shallow shotgun sequencing from the same soils across diverse ecosystems and management conditions. The Joint Genome Institute and Earth Microbiome Project already maintain large metagenomic databases, though most lack the paired deep/shallow sequencing needed for training. New data collection should focus on creating standardized protocols for gradient sequencing depths across major soil types and land uses.</p>
+<h3 id="2-rhizospherenet"><a class="header" href="#2-rhizospherenet"><strong>2. RhizosphereNet</strong></a></h3>
+<p>This model captures the dynamic interplay between plant roots, soil microbes, and soil organic matter in the rhizosphere, predicting how different plant-microbe combinations affect carbon stabilization and nutrient cycling. It integrates root exudate chemistry, microbial community composition, and soil physical properties to forecast rhizosphere processes.</p>
+<p>Training data must include time-resolved sampling of rhizosphere soil with paired measurements of root exudates (collected via root washing or microdialysis), microbial community profiling, and enzyme activities. The Noble Foundation and several USDA Agricultural Research Service locations have rhizosphere sampling programs, though most lack comprehensive exudate characterization. Future collection efforts should employ stable isotope labeling to track carbon flow from roots through microbial communities into soil organic matter pools.</p>
+<h3 id="3-mycorrhizalmapper"><a class="header" href="#3-mycorrhizalmapper"><strong>3. MycorrhizalMapper</strong></a></h3>
+<p>This model predicts the establishment, extent, and functional capacity of mycorrhizal fungal networks based on plant community composition, soil properties, and management history. It forecasts nutrient transfer rates between plants and identifies conditions that promote extensive hyphal networks for soil aggregation.</p>
+<p>The model requires datasets combining molecular identification of mycorrhizal fungi (via ITS sequencing), hyphal length measurements, and nutrient transfer rates measured using isotope tracers. The International Collection of Arbuscular Mycorrhizal Fungi and various forest ecology networks have taxonomic data, but few studies measure functional attributes like nutrient transfer. New data collection should use quantum dot labeling and microfluidic soil chips to observe hyphal networks and nutrient flows in real-time.</p>
+<h3 id="4-enzymekinetics-soil"><a class="header" href="#4-enzymekinetics-soil"><strong>4. EnzymeKinetics-Soil</strong></a></h3>
+<p>This model predicts extracellular enzyme production and activity rates under varying temperature, moisture, pH, and substrate availability, enabling forecast of decomposition rates and nutrient mineralization. It learns the complex regulatory networks controlling enzyme expression and the effects of environmental factors on enzyme stability and kinetics.</p>
+<p>Training requires high-frequency measurements of multiple enzyme activities paired with detailed environmental monitoring and substrate availability assessments. The Enzymes in the Environment Research Coordination Network has compiled enzyme activity data from hundreds of studies, though standardization remains challenging. Future data collection should employ continuous fluorometric monitoring in field conditions using embedded microsensors to capture temporal dynamics.</p>
+<h3 id="5-nitrogencycler"><a class="header" href="#5-nitrogencycler"><strong>5. NitrogenCycler</strong></a></h3>
+<p>This model provides complete prediction of nitrogen transformations including mineralization, nitrification, denitrification, and N₂O emissions based on soil properties, microbial communities, and environmental conditions. It integrates gene abundance data (amoA, nirK, nosZ) with process rate measurements to predict nitrogen fate.</p>
+<p>Building this model requires datasets combining gross nitrogen transformation rates (measured via ¹⁵N pool dilution), N₂O flux measurements, and quantitative PCR of nitrogen cycling genes. The Global N₂O Database and various LTER sites have extensive process measurements, though few include comprehensive molecular data. New collection strategies should employ automated chamber systems with isotope analyzers to capture high-resolution N₂O dynamics alongside microbial sampling.</p>
+<h3 id="6-phosphocycle-ai"><a class="header" href="#6-phosphocycle-ai"><strong>6. PhosphoCycle-AI</strong></a></h3>
+<p>This model predicts phosphorus availability and mobilization through both geochemical and biological pathways, forecasting plant-available P from total P pools. It integrates mineral dissolution kinetics, organic P mineralization, and microbial P solubilization mechanisms.</p>
+<p>Training data must include sequential P extraction data, phosphatase enzyme activities, P-solubilizing microorganism abundance, and plant P uptake measurements. The International Phosphorus Institute maintains some datasets, but comprehensive biological-chemical integration is rare. Future collection should use ³¹P NMR spectroscopy to characterize organic P forms alongside metagenomic sequencing for P-cycling genes.</p>
+<h3 id="7-quorumsense-soil"><a class="header" href="#7-quorumsense-soil"><strong>7. QuorumSense-Soil</strong></a></h3>
+<p>This model predicts bacterial communication networks and resulting community behaviors like biofilm formation, antibiotic production, and coordinated enzyme secretion. It learns to identify quorum sensing signals from metabolomic data and predict community-level responses.</p>
+<p>The model requires paired metagenomics, metatranscriptomics, and metabolomics data with specific focus on acyl-homoserine lactones and other signaling molecules. Few existing datasets comprehensively measure signaling molecules in soil; most research focuses on pure cultures. New data collection should employ solid-phase microextraction coupled with mass spectrometry to detect signaling molecules in soil microsites.</p>
+<h3 id="8-viralshunt"><a class="header" href="#8-viralshunt"><strong>8. ViralShunt</strong></a></h3>
+<p>This model predicts viral abundance, host range, and impacts on microbial turnover and nutrient cycling in soil, quantifying the “viral shunt” that redirects carbon and nutrients. It learns virus-host relationships from metagenomic data and predicts lysis rates under different conditions.</p>
+<p>Training requires virome sequencing paired with bacterial/archaeal community profiling and measurements of cell lysis rates. The IMG/VR database contains soil viral sequences but lacks corresponding host and process data. Future collection should use fluorescent staining and flow cytometry to quantify viral production rates alongside sequencing efforts.</p>
+<h3 id="9-protistpredictor"><a class="header" href="#9-protistpredictor"><strong>9. ProtistPredictor</strong></a></h3>
+<p>This model forecasts soil protist community composition and their impacts on bacterial populations through predation, affecting nutrient mineralization and carbon cycling. It predicts selective grazing patterns and resulting changes in bacterial community function.</p>
+<p>Building this requires 18S rRNA sequencing for protists paired with bacterial community analysis and grazing rate measurements using fluorescently labeled bacteria. The Protist Diversity Database has taxonomic information but lacks functional data. New protocols should employ single-cell sequencing to identify protist gut contents and quantify grazing preferences.</p>
+<h3 id="10-exopolymermatrix"><a class="header" href="#10-exopolymermatrix"><strong>10. ExopolymerMatrix</strong></a></h3>
+<p>This model predicts microbial production of extracellular polymeric substances (EPS) that bind soil particles into aggregates, forecasting aggregate stability from microbial community data. It learns relationships between environmental stress, community composition, and EPS production.</p>
+<p>Training data needs measurements of EPS composition (polysaccharides, proteins, DNA), aggregate stability tests, and microbial community profiling. Limited datasets exist linking EPS chemistry to aggregate formation. Future collection should use lectin-binding assays and confocal microscopy to map EPS distribution in aggregates.</p>
+<h3 id="11-metabolicflux-soil"><a class="header" href="#11-metabolicflux-soil"><strong>11. MetabolicFlux-Soil</strong></a></h3>
+<p>This model reconstructs complete metabolic networks in soil communities, predicting carbon and nutrient flow through microbial food webs. It integrates genome-scale metabolic models of individual organisms into community-level flux predictions.</p>
+<p>The model requires metagenome-assembled genomes, metatranscriptomic data, and metabolite measurements under different conditions. The KBase platform provides tools for metabolic modeling but lacks soil-specific training data. New efforts should employ ¹³C-labeled substrates with metabolomics to trace carbon flow through specific pathways.</p>
+<h3 id="12-carbonuseefficiency"><a class="header" href="#12-carbonuseefficiency"><strong>12. CarbonUseEfficiency</strong></a></h3>
+<p>This model predicts microbial carbon use efficiency (CUE) - the fraction of consumed carbon converted to biomass versus respired as CO₂ - under varying environmental conditions and substrate qualities. It learns how temperature, moisture, and nutrient availability affect the balance between growth and maintenance metabolism.</p>
+<p>Training requires simultaneous measurements of microbial growth (via ¹⁸O-water labeling), respiration, and environmental conditions across gradients. The Microbial Carbon Use Efficiency Database has some data but coverage is limited. Future collection should employ continuous respiration monitoring with periodic biomass sampling using chloroform fumigation or substrate-independent methods.</p>
+<h3 id="13-dormancydynamics"><a class="header" href="#13-dormancydynamics"><strong>13. DormancyDynamics</strong></a></h3>
+<p>This model predicts transitions between active and dormant states in soil microbial communities, forecasting the responsive fraction under changing conditions. It learns triggers for dormancy induction and resuscitation from environmental time series.</p>
+<p>Building this requires RNA/DNA ratios to assess activity, BONCAT labeling to identify active cells, and high-frequency environmental monitoring. Few studies track dormancy dynamics over time; most are snapshots. New approaches should combine flow cytometry with viability staining and metatranscriptomics during wetting-drying cycles.</p>
+<h3 id="14-horizontalgeneflow"><a class="header" href="#14-horizontalgeneflow"><strong>14. HorizontalGeneFlow</strong></a></h3>
+<p>This model predicts rates and patterns of horizontal gene transfer in soil communities, forecasting the spread of functional traits like antibiotic resistance or degradation capabilities. It identifies transfer hotspots and environmental conditions promoting gene exchange.</p>
+<p>Training data needs metagenomic assemblies to identify mobile genetic elements, conjugation gene expression data, and experimental transfer rates. The Mobile Genetic Elements Database catalogs sequences but lacks environmental context. Future work should use fluorescent reporter systems to track real-time transfer events in soil microcosms.</p>
+<h3 id="15-chemotaxisnavigator"><a class="header" href="#15-chemotaxisnavigator"><strong>15. ChemotaxisNavigator</strong></a></h3>
+<p>This model predicts bacterial movement toward nutrient sources and root exudates in soil pore networks, affecting colonization patterns and biogeochemical hotspots. It integrates chemotactic gene expression with pore-scale physics.</p>
+<p>The model requires microfluidic device experiments tracking bacterial movement, chemoreceptor gene expression data, and chemical gradient measurements. Limited data exists on chemotaxis in realistic soil structures. New experiments should use transparent soil analogs with fluorescent bacteria to observe movement in response to introduced gradients.</p>
+<h3 id="16-biocideresistance"><a class="header" href="#16-biocideresistance"><strong>16. BiocideResistance</strong></a></h3>
+<p>This model forecasts the evolution and spread of pesticide resistance in soil microbiomes, predicting community resilience to chemical stressors. It learns resistance mechanisms from genomic data and predicts cross-resistance patterns.</p>
+<p>Training needs before/after pesticide application sampling, resistance gene quantification, and pesticide degradation rate measurements. The Pesticide Properties Database has chemical information but lacks microbiome responses. Future collection should track community changes over multiple pesticide applications with functional metagenomics.</p>
+<h3 id="17-syntrophicnetworks"><a class="header" href="#17-syntrophicnetworks"><strong>17. SyntrophicNetworks</strong></a></h3>
+<p>This model predicts the establishment and stability of syntrophic relationships where multiple organisms cooperate to degrade complex compounds. It identifies potential partners and predicts degradation rates for recalcitrant substrates.</p>
+<p>Building this requires co-culture experiments, metabolic modeling, and in situ visualization of spatial associations. The Syntrophy Database has some characterized partnerships but soil-specific data is scarce. New methods should use NanoSIMS to track metabolite exchange between adjacent cells in soil aggregates.</p>
+<h3 id="18-redoxgradient-ai"><a class="header" href="#18-redoxgradient-ai"><strong>18. RedoxGradient-AI</strong></a></h3>
+<p>This model predicts oxygen distribution and alternative electron acceptor availability in soil aggregates and profiles, forecasting anaerobic microsites and their biogeochemical impacts. It integrates diffusion physics with microbial consumption rates.</p>
+<p>Training data needs microelectrode measurements of O₂, microsensor data for other electron acceptors, and corresponding microbial community analysis. Some data exists from wetland studies but upland soil coverage is poor. Future efforts should employ planar optodes for 2D oxygen imaging with parallel sequencing of adjacent samples.</p>
+<h3 id="19-mineralmicrobe"><a class="header" href="#19-mineralmicrobe"><strong>19. MineralMicrobe</strong></a></h3>
+<p>This model predicts microbe-mineral interactions affecting weathering rates, nutrient release, and organic matter stabilization. It learns mineral preferences of different organisms and resulting transformation rates.</p>
+<p>The model requires paired mineralogical analysis (XRD, SEM), microbial community profiling on mineral surfaces, and weathering rate measurements. The Deep Carbon Observatory has some deep subsurface data but soil-specific datasets are limited. New collection should use mineral-amended microcosms with time-series sampling and synchrotron-based mineral characterization.</p>
+<h3 id="20-primedecomposer"><a class="header" href="#20-primedecomposer"><strong>20. PrimeDecomposer</strong></a></h3>
+<p>This model predicts priming effects where fresh organic inputs accelerate or retard decomposition of existing soil organic matter. It learns to identify conditions and inputs that trigger positive or negative priming.</p>
+<p>Training needs ¹³C-labeled substrate additions with partitioned respiration measurements, enzyme activities, and microbial community shifts. Various isotope studies exist but lack standardization. Future experiments should use position-specific labeling to track metabolic pathways and continuous CO₂ isotope monitoring.</p>
+<h3 id="21-biocharcolonizer"><a class="header" href="#21-biocharcolonizer"><strong>21. BiocharColonizer</strong></a></h3>
+<p>This model predicts microbial colonization patterns and community assembly on biochar particles, forecasting functional changes over time. It learns surface property preferences and succession dynamics.</p>
+<p>Building this requires time-series sampling of biochar-amended soils, SEM imaging of colonization, and pore-scale community analysis. The International Biochar Initiative has amendment studies but detailed colonization data is rare. New methods should use FISH-SIMS to identify specific colonizers and their metabolic activity on biochar surfaces.</p>
+<h3 id="22-antibioticresistome"><a class="header" href="#22-antibioticresistome"><strong>22. AntibioticResistome</strong></a></h3>
+<p>This model tracks antibiotic resistance gene abundance and diversity in agricultural soils, predicting risks of resistance transfer to pathogens. It learns associations between management practices and resistance gene proliferation.</p>
+<p>Training data needs comprehensive resistance gene screening, mobile element identification, and antibiotic residue measurements. The CARD database catalogs resistance genes but soil-specific prevalence data is fragmented. Future collection should employ long-read sequencing to link resistance genes with mobile elements and host organisms.</p>
+<h3 id="23-fungalhighway"><a class="header" href="#23-fungalhighway"><strong>23. FungalHighway</strong></a></h3>
+<p>This model predicts bacterial dispersal along fungal hyphae networks, forecasting enhanced degradation of spatially separated pollutants. It learns which bacterial-fungal pairs form effective partnerships for contaminant degradation.</p>
+<p>The model requires microscopic tracking of bacterial movement on hyphae, co-inoculation degradation experiments, and network topology analysis. Few studies quantify dispersal rates; most are qualitative observations. New approaches should use microfluidic devices with hyphal networks and fluorescent bacteria to quantify transport rates.</p>
+<h3 id="24-methanecycle-soil"><a class="header" href="#24-methanecycle-soil"><strong>24. MethaneCycle-Soil</strong></a></h3>
+<p>This model predicts methane production and consumption in upland and wetland soils, forecasting net CH₄ fluxes under changing conditions. It integrates methanogen and methanotroph abundance with environmental controls.</p>
+<p>Training needs CH₄ flux measurements, pmoA/mcrA gene quantification, and porewater chemistry profiles. The Global Methane Budget project compiles flux data but lacks corresponding microbial information. Future collection should use automated chambers with laser spectroscopy and parallel DNA/RNA sampling.</p>
+<h3 id="25-crypticcarbon"><a class="header" href="#25-crypticcarbon"><strong>25. CrypticCarbon</strong></a></h3>
+<p>This model predicts the accessibility and vulnerability of physically protected organic matter to decomposition under changing conditions. It learns relationships between aggregate structure, organic matter chemistry, and decomposition rates.</p>
+<p>Building this requires aggregate fractionation with compound-specific isotope analysis, enzyme accessibility assays, and micro-CT imaging. Limited data links physical protection to chemical composition. New methods should use sequential density fractionation with NMR characterization and controlled aggregate disruption experiments.</p>
+<h2 id="soil-physics--structure-26-45"><a class="header" href="#soil-physics--structure-26-45"><strong>Soil Physics &amp; Structure (26-45)</strong></a></h2>
+<h3 id="26-aggregatearchitect"><a class="header" href="#26-aggregatearchitect"><strong>26. AggregateArchitect</strong></a></h3>
+<p>This model predicts the hierarchical formation of soil aggregates from primary particles to large macroaggregates, forecasting aggregate size distributions and stability under different management. It learns the roles of organic binding agents, clay mineralogy, and wetting-drying cycles in aggregate formation.</p>
+<p>Training this model requires extensive aggregate fractionation data using methods like wet sieving and slaking tests, paired with organic matter characterization and clay mineral identification. The National Soil Survey Center has aggregate stability data for US soils, though most lacks detailed binding agent analysis. Future data collection should employ X-ray micro-CT scanning before and after aggregate stability tests to track structural changes, combined with FTIR imaging to map organic binding agents.</p>
+<h3 id="27-porespace3d"><a class="header" href="#27-porespace3d"><strong>27. PoreSpace3D</strong></a></h3>
+<p>This model generates realistic three-dimensional pore networks from basic soil properties, predicting pore size distributions, connectivity, and tortuosity. It learns relationships between particle arrangements and resulting pore geometries that control fluid flow and gas diffusion.</p>
+<p>Building PoreSpace3D requires extensive X-ray CT scanning of undisturbed soil cores at multiple resolutions, paired with measured hydraulic properties and particle size distributions. Several soil physics laboratories have CT facilities, including UC Davis and Rothamsted Research, though scanning remains expensive and time-consuming. New data strategies should focus on developing rapid CT protocols and automated image analysis pipelines to process thousands of samples across soil types and management systems.</p>
+<h3 id="28-waterretention-ai"><a class="header" href="#28-waterretention-ai"><strong>28. WaterRetention-AI</strong></a></h3>
+<p>This model predicts soil water characteristic curves - the relationship between water content and matric potential - from easily measured properties like texture and organic matter. It learns how aggregate structure and pore geometry affect water retention across the full moisture range.</p>
+<p>Training data needs high-resolution water retention curves measured using pressure plates, dewpoint potentiometers, and centrifuge methods, linked to comprehensive soil characterization. The UNSODA database contains retention curves but many lack complete property data. Future collection should use automated systems like HYPROP to generate continuous retention curves while simultaneously measuring hydraulic conductivity.</p>
+<h3 id="29-infiltrationpredictor"><a class="header" href="#29-infiltrationpredictor"><strong>29. InfiltrationPredictor</strong></a></h3>
+<p>This model forecasts water infiltration rates and patterns under varying initial conditions, rainfall intensities, and surface configurations. It learns to predict preferential flow initiation and the transition from matrix to macropore flow.</p>
+<p>The model requires infiltration measurements using tension infiltrometers, rainfall simulators, and dye tracing experiments paired with detailed surface and profile characterization. USDA-NRCS has infiltration data from soil surveys but lacks process detail. New protocols should combine time-lapse electrical resistivity tomography with infiltration tests to track three-dimensional flow patterns.</p>
+<h3 id="30-compactionrisk"><a class="header" href="#30-compactionrisk"><strong>30. CompactionRisk</strong></a></h3>
+<p>This model predicts soil susceptibility to compaction from machinery and livestock traffic, forecasting changes in bulk density and pore structure. It learns critical moisture contents for compaction and recovery potential through freeze-thaw and shrink-swell cycles.</p>
+<p>Building this requires Proctor compaction tests, precompression stress measurements, and field traffic experiments with penetrometer mapping. Agricultural engineering departments have machinery impact data but often lack soil recovery monitoring. Future studies should use embedded sensors to track bulk density changes over multiple seasons following compaction events.</p>
+<h3 id="31-crustformation"><a class="header" href="#31-crustformation"><strong>31. CrustFormation</strong></a></h3>
+<p>This model predicts surface seal and crust development from raindrop impact and slaking, forecasting reduced infiltration and increased erosion risk. It learns relationships between aggregate stability, rainfall energy, and crust characteristics.</p>
+<p>Training needs rainfall simulation experiments with crust strength measurements, microscopic imaging of crust structure, and infiltration monitoring. Limited systematic data exists linking crust properties to formation conditions. New collection should use high-speed photography to capture aggregate breakdown dynamics during rainfall with subsequent micro-CT of crust architecture.</p>
+<h3 id="32-macroporeflow"><a class="header" href="#32-macroporeflow"><strong>32. MacroporeFlow</strong></a></h3>
+<p>This model predicts preferential flow through macropores from root channels, earthworm burrows, and cracks, critical for contaminant transport. It learns to identify conditions triggering bypass flow and resulting chemical breakthrough patterns.</p>
+<p>The model requires dye tracing experiments, tension infiltration at multiple pressures, and breakthrough curve measurements for conservative tracers. Some lysimeter facilities have detailed datasets but field-scale data is sparse. Future efforts should employ fiber-optic distributed temperature sensing to detect preferential flow in real-time during infiltration events.</p>
+<h3 id="33-thermalregime"><a class="header" href="#33-thermalregime"><strong>33. ThermalRegime</strong></a></h3>
+<p>This model predicts soil temperature profiles and heat flux under varying atmospheric conditions and vegetation cover. It learns thermal property changes with moisture and the effects of management on soil temperature dynamics.</p>
+<p>Training data needs continuous multi-depth temperature monitoring, thermal property measurements, and surface energy balance data. The Soil Climate Analysis Network provides temperature data but thermal properties are rarely measured. New instrumentation should integrate heat pulse sensors for in situ thermal property determination with standard temperature monitoring.</p>
+<h3 id="34-freezethawcycles"><a class="header" href="#34-freezethawcycles"><strong>34. FreezeThawCycles</strong></a></h3>
+<p>This model forecasts the impacts of freezing and thawing on soil structure, predicting changes in aggregate stability, hydraulic properties, and carbon mineralization. It learns critical conditions for ice lens formation and structural reformation.</p>
+<p>Building this requires controlled freeze-thaw experiments with monitoring of unfrozen water content, aggregate size distributions, and CO₂ flux. Permafrost research networks have some data but temperate soil coverage is limited. Future collection should use impedance spectroscopy to track ice formation with parallel structural and biological measurements.</p>
+<h3 id="35-shrinkswelldynamics"><a class="header" href="#35-shrinkswelldynamics"><strong>35. ShrinkSwellDynamics</strong></a></h3>
+<p>This model predicts volume changes in clay-rich soils during wetting-drying cycles, forecasting crack network development and self-mulching behavior. It learns relationships between clay mineralogy, exchangeable cations, and shrink-swell potential.</p>
+<p>Training needs continuous monitoring of soil volume changes using displacement transducers, crack network imaging, and corresponding moisture measurements. The Vertisol research community has scattered datasets but lacks standardization. New methods should employ photogrammetry for 3D surface tracking combined with subsurface moisture sensing.</p>
+<h3 id="36-erosionvulnerability"><a class="header" href="#36-erosionvulnerability"><strong>36. ErosionVulnerability</strong></a></h3>
+<p>This model predicts soil loss potential from water and wind erosion at multiple scales, from splash detachment to gully formation. It learns critical thresholds for erosion initiation and sediment transport capacity.</p>
+<p>The model requires rainfall simulation data, wind tunnel experiments, and field erosion monitoring using pins, laser scanning, and sediment collection. The National Soil Erosion Research Laboratory has extensive plot data but landscape-scale measurements are limited. Future strategies should deploy UAV-based photogrammetry for high-resolution erosion monitoring across watersheds.</p>
+<h3 id="37-tillageimpact"><a class="header" href="#37-tillageimpact"><strong>37. TillageImpact</strong></a></h3>
+<p>This model forecasts long-term effects of different tillage systems on soil structure, predicting changes in pore networks, aggregate stability, and stratification. It learns recovery trajectories following tillage and optimal timing for operations.</p>
+<p>Building this requires long-term tillage experiments with annual structural assessments, penetration resistance mapping, and pore characterization. Various agricultural research stations maintain tillage trials but detailed structural monitoring is rare. New protocols should use in-field CT scanning to track structural evolution without disturbing experiments.</p>
+<h3 id="38-rootpenetration"><a class="header" href="#38-rootpenetration"><strong>38. RootPenetration</strong></a></h3>
+<p>This model predicts root ability to penetrate compacted layers, forecasting rooting depth and architecture under mechanical constraints. It learns critical penetration resistance thresholds for different species and the role of biopores.</p>
+<p>Training data needs controlled rhizotron experiments with penetration resistance mapping, root force measurements, and 3D root architecture analysis. Limited data exists linking mechanical properties to root growth. Future collection should use transparent soil with embedded pressure sensors to observe root-soil mechanical interactions.</p>
+<h3 id="39-gasflux-soil"><a class="header" href="#39-gasflux-soil"><strong>39. GasFlux-Soil</strong></a></h3>
+<p>This model predicts CO₂, N₂O, and CH₄ emissions from soil profiles, integrating production, consumption, and transport processes. It learns how soil structure controls gas diffusion and the formation of anaerobic microsites.</p>
+<p>The model requires continuous multi-gas flux measurements using automated chambers, soil gas profile sampling, and corresponding environmental data. FLUXNET sites have CO₂ data but trace gas coverage is limited. New deployments should use quantum cascade laser spectroscopy for simultaneous multi-gas monitoring with depth-resolved sampling.</p>
+<h3 id="40-hydrophobicitymapper"><a class="header" href="#40-hydrophobicitymapper"><strong>40. HydrophobicityMapper</strong></a></h3>
+<p>This model predicts the development and persistence of soil water repellency, forecasting impacts on infiltration and preferential flow. It learns relationships between organic matter chemistry, moisture history, and hydrophobicity.</p>
+<p>Training needs water drop penetration time tests, contact angle measurements, and organic matter characterization using pyrolysis-GC/MS. Fire-affected soil studies have some data but background hydrophobicity is poorly documented. Future efforts should employ sessile drop goniometry with chemical imaging to link hydrophobicity to specific compounds.</p>
+<h3 id="41-saltaccumulation"><a class="header" href="#41-saltaccumulation"><strong>41. SaltAccumulation</strong></a></h3>
+<p>This model forecasts salt accumulation patterns and salinization risk under irrigation and natural conditions. It learns salt movement through profiles and critical thresholds for plant stress and structural degradation.</p>
+<p>Building this requires electromagnetic induction surveys, soil solution sampling, and detailed salt chemistry including sodium adsorption ratios. The Global Soil Salinity Database has extent data but lacks process measurements. New strategies should use time-domain reflectometry arrays for continuous salinity monitoring with periodic pore water extraction.</p>
+<h3 id="42-bioturbationmodel"><a class="header" href="#42-bioturbationmodel"><strong>42. BioturbationModel</strong></a></h3>
+<p>This model simulates soil mixing by earthworms, arthropods, and other fauna, predicting impacts on structure, organic matter distribution, and nutrient cycling. It learns species-specific bioturbation rates and preferences for different soil conditions.</p>
+<p>Training data needs earthworm abundance surveys, casting production measurements, and tracer experiments using rare earth elements or microspheres. Some ecological studies exist but quantitative bioturbation rates are scarce. Future collection should use CT scanning of soil columns with introduced fauna to track mixing in 3D over time.</p>
+<h3 id="43-cracknetwork"><a class="header" href="#43-cracknetwork"><strong>43. CrackNetwork</strong></a></h3>
+<p>This model predicts crack initiation, propagation, and healing in shrink-swell soils, forecasting preferential flow paths and gas exchange. It learns crack geometry relationships with moisture, clay content, and stress history.</p>
+<p>The model requires time-lapse imaging of surface cracks, dye infiltration to map crack depth, and mechanical property measurements. Limited systematic data links crack patterns to soil properties. New methods should combine drone imaging for surface patterns with ground-penetrating radar for subsurface crack detection.</p>
+<h3 id="44-particlepacking"><a class="header" href="#44-particlepacking"><strong>44. ParticlePacking</strong></a></h3>
+<p>This model predicts optimal particle size distributions for achieving desired structural properties like maximum density or high permeability. It learns packing arrangements from CT data and predicts resulting physical properties.</p>
+<p>Building this requires systematic mixing experiments with different particle combinations, CT scanning of resulting structures, and hydraulic/mechanical testing. Geotechnical engineering has theoretical models but lacks soil-specific validation. Future work should use discrete element modeling validated against physical experiments.</p>
+<h3 id="45-winderosion-ai"><a class="header" href="#45-winderosion-ai"><strong>45. WindErosion-AI</strong></a></h3>
+<p>This model forecasts wind erosion risk and dust generation, predicting threshold wind speeds and transport rates. It learns effects of surface crusts, vegetation, and soil moisture on erosion resistance.</p>
+<p>Training needs wind tunnel experiments, field monitoring with sediment samplers, and surface characterization including aggregate size and crusting. The Wind Erosion Research Unit has data but coverage of diverse soil types is limited. New collection should deploy networks of dust monitors with meteorological stations across erosion-prone regions.</p>
+<h2 id="soil-chemistry--mineralogy-46-65"><a class="header" href="#soil-chemistry--mineralogy-46-65"><strong>Soil Chemistry &amp; Mineralogy (46-65)</strong></a></h2>
+<h3 id="46-cationbalance"><a class="header" href="#46-cationbalance"><strong>46. CationBalance</strong></a></h3>
+<p>This model predicts base saturation, cation exchange dynamics, and nutrient availability from soil mineralogy and organic matter. It learns ion selectivity coefficients and competition effects under varying ionic strength and pH.</p>
+<p>Training this model requires complete exchangeable cation measurements, cation exchange capacity by multiple methods, and detailed clay mineralogy from XRD. The National Cooperative Soil Survey has extensive data but methods vary between laboratories. Future collection should standardize on silver-thiourea extraction with ICP-MS analysis and include mineralogical characterization.</p>
+<h3 id="47-phbuffer-ai"><a class="header" href="#47-phbuffer-ai"><strong>47. pHBuffer-AI</strong></a></h3>
+<p>This model forecasts soil pH buffering capacity and lime requirements for pH adjustment, learning from mineralogy, organic matter, and exchangeable aluminum. It predicts pH changes from amendments and natural processes like nitrification.</p>
+<p>Building this requires titration curves, lime incubation studies, and monitoring of pH changes under field conditions. Soil testing laboratories have pH data but buffering capacity is rarely measured comprehensively. New protocols should use automated titrators with continuous pH monitoring during base additions, coupled with aluminum speciation measurements.</p>
+<h3 id="48-organomineral"><a class="header" href="#48-organomineral"><strong>48. OrganoMineral</strong></a></h3>
+<p>This model predicts the formation and stability of organo-mineral associations that protect carbon for decades to millennia. It learns binding mechanisms from molecular structure, mineral surface properties, and environmental conditions.</p>
+<p>Training data needs sequential density fractionation, specific surface area measurements, and spectroscopic characterization of organic-mineral interfaces using techniques like STXM-NEXAFS. Limited molecular-level data exists on binding mechanisms. Future efforts should employ nano-SIMS to map organic matter on mineral surfaces with compound-specific isotope labeling.</p>
+<h3 id="49-weatheringrates"><a class="header" href="#49-weatheringrates"><strong>49. WeatheringRates</strong></a></h3>
+<p>This model predicts primary mineral dissolution kinetics under field conditions, forecasting nutrient release and secondary mineral formation. It learns to scale from laboratory rates to field conditions accounting for biological enhancement.</p>
+<p>The model requires mineral dissolution experiments, soil solution chemistry monitoring, and mineralogical changes over time. The Critical Zone Observatory network has some weathering data but long-term studies are rare. New strategies should use mineral bags buried in soil with periodic retrieval for surface analysis and solution sampling.</p>
+<h3 id="50-claygenesis"><a class="header" href="#50-claygenesis"><strong>50. ClayGenesis</strong></a></h3>
+<p>This model forecasts secondary clay mineral formation pathways and rates, predicting the evolution of cation exchange capacity and water retention. It learns transformation sequences from primary minerals to different clay types.</p>
+<p>Building this needs detailed clay mineralogy using XRD with oriented samples, TEM imaging, and solution chemistry of weathering environments. Soil genesis studies provide snapshots but transformation rates are poorly constrained. Future collection should use synthesis experiments under controlled conditions with isotopic tracers to track Si and Al incorporation.</p>
+<h3 id="51-ironredox"><a class="header" href="#51-ironredox"><strong>51. IronRedox</strong></a></h3>
+<p>This model predicts iron oxidation-reduction dynamics and impacts on phosphorus availability, aggregate stability, and carbon protection. It learns Fe phase transformations under fluctuating redox conditions.</p>
+<p>Training requires Fe extraction by multiple methods, Mössbauer spectroscopy for Fe phases, and monitoring of Fe²⁺/Fe³⁺ during redox cycles. Wetland studies have redox data but upland soil dynamics are understudied. New methods should use microelectrodes for real-time redox monitoring with X-ray absorption spectroscopy for Fe speciation.</p>
+<h3 id="52-aluminumtoxicity"><a class="header" href="#52-aluminumtoxicity"><strong>52. AluminumToxicity</strong></a></h3>
+<p>This model forecasts aluminum speciation and plant toxicity risk in acid soils, predicting Al³⁺ activity from pH, organic matter, and base saturation. It learns critical thresholds for different plant species and amelioration strategies.</p>
+<p>The model needs Al fractionation data, solution Al³⁺ measurements, and plant response trials at different Al levels. Acid soil research has scattered data but lacks integration. Future efforts should use ion-selective electrodes for Al³⁺ with rhizotron studies of root response to Al gradients.</p>
+<h3 id="53-heavymetalspeciation"><a class="header" href="#53-heavymetalspeciation"><strong>53. HeavyMetalSpeciation</strong></a></h3>
+<p>This model predicts trace element partitioning between solution, exchangeable, and bound phases, forecasting bioavailability and mobility. It learns how pH, organic matter, and competing ions affect metal speciation.</p>
+<p>Building this requires sequential extraction procedures, diffusive gradients in thin films (DGT) measurements, and plant uptake studies. Contaminated site assessments have data but background soil coverage is poor. New protocols should combine DGT with micro-XRF mapping to link speciation to spatial distribution.</p>
+<h3 id="54-sulfurtransformations"><a class="header" href="#54-sulfurtransformations"><strong>54. SulfurTransformations</strong></a></h3>
+<p>This model forecasts sulfur cycling including mineralization, oxidation, and reduction, predicting sulfate availability and acid generation potential. It learns S transformation rates from microbial communities and environmental conditions.</p>
+<p>Training data needs total S, sulfate, and organic S measurements, sulfur isotope analysis, and monitoring during wetting-drying cycles. Limited integrated S cycling data exists for non-wetland soils. Future collection should use S isotopes to trace transformations with parallel sequencing of S-cycling genes.</p>
+<h3 id="55-carbonateequilibrium"><a class="header" href="#55-carbonateequilibrium"><strong>55. CarbonateEquilibrium</strong></a></h3>
+<p>This model predicts carbonate dissolution-precipitation dynamics, CO₂ fluxes, and pH buffering in calcareous soils. It learns kinetic constraints on equilibrium under field conditions.</p>
+<p>The model requires carbonate content, CO₂ partial pressure measurements, and solution chemistry including alkalinity. Arid land studies have some data but reaction kinetics are poorly constrained. New methods should use in situ pH and CO₂ microsensors with isotopic tracing of carbonate dissolution.</p>
+<h3 id="56-silicacycling"><a class="header" href="#56-silicacycling"><strong>56. SilicaCycling</strong></a></h3>
+<p>This model forecasts silicon availability and phytolith formation, important for plant health and long-term carbon sequestration. It learns Si dissolution from minerals and precipitation in plant tissues.</p>
+<p>Building this needs Si extraction procedures, phytolith analysis, and plant Si content measurements. Limited data exists on Si cycling in agricultural soils. Future efforts should track Si isotopes from minerals through plants with electron microscopy of phytolith formation.</p>
+<h3 id="57-humicevolution"><a class="header" href="#57-humicevolution"><strong>57. HumicEvolution</strong></a></h3>
+<p>This model predicts the formation and transformation of humic substances, learning molecular structures that confer recalcitrance. It forecasts changes in humic composition under different management.</p>
+<p>Training requires advanced characterization using techniques like FT-ICR-MS, NMR spectroscopy, and size exclusion chromatography. The International Humic Substances Society has standard materials but field sample data is limited. New strategies should use ultrahigh resolution mass spectrometry with ¹³C labeling to track humic formation pathways.</p>
+<h3 id="58-chardecomposition"><a class="header" href="#58-chardecomposition"><strong>58. CharDecomposition</strong></a></h3>
+<p>This model predicts biochar aging, functionalization, and integration into soil organic matter over decades. It learns surface chemistry changes and interactions with minerals and microbes.</p>
+<p>The model needs aged biochar samples from long-term field trials, surface characterization using XPS and FTIR, and incubation studies. The International Biochar Initiative has some aged samples but systematic studies are rare. Future collection should establish chronosequences with periodic sampling for comprehensive characterization.</p>
+<h3 id="59-nutrientsorption"><a class="header" href="#59-nutrientsorption"><strong>59. NutrientSorption</strong></a></h3>
+<p>This model forecasts competitive sorption of nutrients and contaminants on soil surfaces, predicting availability and leaching risk. It learns multi-component isotherms and kinetics from batch and column experiments.</p>
+<p>Building this requires extensive isotherm data for multiple elements, surface complexation modeling parameters, and spectroscopic verification of binding mechanisms. Scattered data exists but multi-component systems are understudied. New experiments should use flow-through reactors with real-time monitoring and surface spectroscopy.</p>
+<h3 id="60-colloidmobility"><a class="header" href="#60-colloidmobility"><strong>60. ColloidMobility</strong></a></h3>
+<p>This model predicts the generation, stability, and transport of soil colloids that carry nutrients and contaminants. It learns effects of solution chemistry and flow rates on colloid mobilization.</p>
+<p>Training data needs particle size analysis of soil solutions, zeta potential measurements, and column transport experiments. Limited field-scale colloid transport data exists. Future efforts should use single particle ICP-MS to track colloid composition during transport experiments.</p>
+<h3 id="61-redoxpoising"><a class="header" href="#61-redoxpoising"><strong>61. RedoxPoising</strong></a></h3>
+<p>This model forecasts redox buffering capacity and the sequence of electron acceptor utilization during reduction. It learns redox ladder progression from mineralogy and organic matter quality.</p>
+<p>The model requires redox potential monitoring, electron accepting capacity measurements, and identification of redox-active phases. Wetland studies have extensive data but upland soil redox dynamics are poorly characterized. New methods should use mediated electrochemistry to quantify electron accepting/donating capacity.</p>
+<h3 id="62-micronutrientcycling"><a class="header" href="#62-micronutrientcycling"><strong>62. MicronutrientCycling</strong></a></h3>
+<p>This model predicts trace element (Zn, Cu, Mn, B, Mo) availability from total contents, accounting for pH, organic matter, and competitive interactions. It learns plant-available pools from different extraction methods.</p>
+<p>Building this needs multi-element extractions, plant tissue analysis, and pot trials with micronutrient additions. Soil testing services have data but extraction methods vary widely. Future collection should standardize on DGT measurements with validation against plant uptake.</p>
+<h3 id="63-allelopathypredictor"><a class="header" href="#63-allelopathypredictor"><strong>63. AllelopathyPredictor</strong></a></h3>
+<p>This model forecasts the production, accumulation, and degradation of plant-produced toxins that inhibit other plants. It learns persistence of different allelochemicals and their effects on seed germination and growth.</p>
+<p>Training requires identification of allelochemicals using LC-MS, soil bioassays, and field observations of plant interactions. Limited systematic data exists on allelochemical fate in soil. New studies should track specific compounds using isotope labeling with parallel bioassays.</p>
+<h3 id="64-pesticidefate"><a class="header" href="#64-pesticidefate"><strong>64. PesticideFate</strong></a></h3>
+<p>This model predicts pesticide degradation pathways, half-lives, and metabolite formation under varying conditions. It learns effects of soil properties and microbial communities on persistence.</p>
+<p>The model needs pesticide dissipation studies, metabolite identification, and measurements of bound residues. The Pesticide Properties Database has laboratory data but field validation is limited. Future efforts should use ¹⁴C-labeled pesticides with position-specific labeling to track complete fate.</p>
+<h3 id="65-radiocarbonage"><a class="header" href="#65-radiocarbonage"><strong>65. RadiocarbonAge</strong></a></h3>
+<p>This model forecasts carbon turnover times in different soil pools using radiocarbon signatures. It learns to partition bulk soil carbon into pools with distinct residence times.</p>
+<p>Building this requires radiocarbon dating of bulk soil and fractions, combined with modeling of bomb-carbon incorporation. Limited facilities can measure radiocarbon and costs are high. New strategies should focus on compound-specific radiocarbon analysis to resolve individual molecule ages.</p>
+<h2 id="ecosystem--landscape-processes-66-85"><a class="header" href="#ecosystem--landscape-processes-66-85"><strong>Ecosystem &amp; Landscape Processes (66-85)</strong></a></h2>
+<h3 id="66-carbonsequestrator"><a class="header" href="#66-carbonsequestrator"><strong>66. CarbonSequestrator</strong></a></h3>
+<p>This model optimizes management strategies for maximum soil carbon storage, predicting sequestration potential under different practices. It learns interactions between inputs, decomposition, and stabilization mechanisms across soil types and climates.</p>
+<p>Training this model requires long-term carbon stock measurements under diverse management, isotopic partitioning of new versus old carbon, and deep soil sampling to 1+ meter. The Soil Health Institute and various LTER sites have management trials but deep carbon data is often missing. Future collection should establish paired chronosequences with eddy covariance towers for continuous CO₂ monitoring and periodic deep coring.</p>
+<h3 id="67-nutrientbudget-regional"><a class="header" href="#67-nutrientbudget-regional"><strong>67. NutrientBudget-Regional</strong></a></h3>
+<p>This model predicts watershed-scale nutrient balances, tracking inputs, transformations, and exports through landscapes. It learns how topography, land use, and hydrology control nutrient redistribution from hillslopes to streams.</p>
+<p>Building this requires stream water quality monitoring, spatially distributed soil sampling, and atmospheric deposition measurements across watersheds. The National Water Quality Monitoring Council has stream data but linkage to soil processes is weak. New strategies should deploy sensor networks for continuous nutrient monitoring with periodic synoptic sampling campaigns during storm events.</p>
+<h3 id="68-desertgreenshield"><a class="header" href="#68-desertgreenshield"><strong>68. DesertGreenShield</strong></a></h3>
+<p>This model forecasts biological soil crust development in arid lands, predicting succession from cyanobacteria to mosses and impacts on erosion resistance. It learns environmental triggers for crust establishment and recovery after disturbance.</p>
+<p>Training data needs crust composition surveys, chlorophyll measurements, surface stability tests, and monitoring of recovery trajectories. The USGS Canyonlands Research Station has extensive crust data but coverage of global drylands is limited. Future efforts should use hyperspectral imaging to map crust types with field validation and controlled disturbance experiments.</p>
+<h3 id="69-wetlandsoilgen"><a class="header" href="#69-wetlandsoilgen"><strong>69. WetlandSoilGen</strong></a></h3>
+<p>This model predicts hydric soil development and biogeochemical cycling in wetlands, forecasting methane emissions and carbon burial rates. It learns relationships between hydroperiod, plant communities, and soil formation.</p>
+<p>The model requires water table monitoring, redox measurements, greenhouse gas fluxes, and soil carbon accumulation rates. The National Wetlands Research Center has some data but process measurements are fragmented. New protocols should install automated chambers with multi-gas analysis and continuous redox/pH monitoring.</p>
+<h3 id="70-forestfloorprocessor"><a class="header" href="#70-forestfloorprocessor"><strong>70. ForestFloorProcessor</strong></a></h3>
+<p>This model forecasts litter decomposition and humus formation in forest soils, predicting nutrient release and organic horizon development. It learns species-specific decomposition rates and interactions with soil fauna.</p>
+<p>Building this needs litterfall measurements, decomposition bag studies, and chemical analysis of litter and humus layers. The LIDET network has decomposition data but lacks detailed chemistry. Future collection should use FTIR and NMR to track chemical changes during decomposition with DNA-based identification of decomposer communities.</p>
+<h3 id="71-grasslandbuilder"><a class="header" href="#71-grasslandbuilder"><strong>71. GrasslandBuilder</strong></a></h3>
+<p>This model predicts soil carbon accumulation and nutrient cycling under different grassland types and management. It learns how root architecture, fire, and grazing affect soil properties.</p>
+<p>Training requires root biomass measurements to depth, soil carbon fractionation, and monitoring under different grazing intensities. The Konza Prairie LTER has extensive data but global grassland coverage is poor. New efforts should use minirhizotrons for continuous root monitoring with isotopic labeling to track root carbon inputs.</p>
+<h3 id="72-peataccumulation"><a class="header" href="#72-peataccumulation"><strong>72. PeatAccumulation</strong></a></h3>
+<p>This model forecasts peat formation rates and carbon storage in wetlands, predicting responses to drainage, water table and management. It learns controls on decomposition versus accumulation under waterlogged conditions.</p>
+<p>The model needs peat core dating, bulk density profiles, and carbon accumulation rates from different wetland types. The International Peat Society has some data but tropical peatlands are understudied. Future strategies should use ground-penetrating radar for peat depth mapping with multi-proxy analysis of cores.</p>
+<h3 id="73-mangrovecarbon"><a class="header" href="#73-mangrovecarbon"><strong>73. MangroveCarbon</strong></a></h3>
+<p>This model predicts blue carbon dynamics in coastal wetlands, forecasting carbon burial and methane emissions from mangrove soils. It learns effects of salinity, tides, and sediment inputs on carbon cycling.</p>
+<p>Building this requires sediment accretion measurements, carbon burial rates using ²¹⁰Pb dating, and greenhouse gas monitoring. The Blue Carbon Initiative has mapped extent but process data is limited. New methods should deploy sensor networks for continuous salinity/redox monitoring with sediment traps.</p>
+<h3 id="74-permafrostthaw"><a class="header" href="#74-permafrostthaw"><strong>74. PermafrostThaw</strong></a></h3>
+<p>This model forecasts active layer dynamics and carbon release from thawing permafrost, predicting tipping points for rapid degradation. It learns thermal-hydrological-biogeochemical feedbacks.</p>
+<p>Training data needs borehole temperature monitoring, active layer measurements, and carbon flux monitoring in permafrost regions. The Global Terrestrial Network for Permafrost has temperature data but carbon dynamics are poorly constrained. Future efforts should use electrical resistivity tomography for thaw detection with automated CO₂/CH₄ monitoring.</p>
+<h3 id="75-fireimpact-soil"><a class="header" href="#75-fireimpact-soil"><strong>75. FireImpact-Soil</strong></a></h3>
+<p>This model predicts wildfire effects on soil properties including organic matter loss, water repellency, and nutrient availability. It learns recovery trajectories and management effects on resilience.</p>
+<p>The model requires burn severity mapping, post-fire soil sampling, and monitoring of vegetation recovery. The Burned Area Emergency Response program has some data but long-term recovery is rarely tracked. New protocols should establish permanent plots with pre-fire baseline data and annual post-fire monitoring.</p>
+<h3 id="76-landsliderisk"><a class="header" href="#76-landsliderisk"><strong>76. LandslideRisk</strong></a></h3>
+<p>This model forecasts slope stability based on soil properties, predicting failure risk under different rainfall scenarios. It learns critical combinations of soil depth, moisture, and slope angle for instability.</p>
+<p>Building this needs shear strength measurements, soil depth mapping, and monitoring of slope movement. Geotechnical studies exist but integration with soil properties is limited. Future collection should use InSAR for slope movement detection with in situ monitoring of pore pressure.</p>
+<h3 id="77-riparianbuffer"><a class="header" href="#77-riparianbuffer"><strong>77. RiparianBuffer</strong></a></h3>
+<p>This model predicts nutrient retention efficiency of riparian buffers, optimizing vegetation and width for water quality protection. It learns subsurface flow paths and biogeochemical hotspots.</p>
+<p>Training requires nutrient flux measurements across buffers, water table monitoring, and denitrification rate measurements. The Riparian Ecosystem Management Model has some data but field validation is limited. New strategies should use conservative tracers with high-frequency nutrient monitoring.</p>
+<h3 id="78-urbansoilevolution"><a class="header" href="#78-urbansoilevolution"><strong>78. UrbanSoilEvolution</strong></a></h3>
+<p>This model forecasts soil development in urban environments, predicting effects of compaction, contamination, and novel parent materials. It learns trajectories of human-altered soil formation.</p>
+<p>The model needs urban soil surveys, contamination assessments, and temporal sampling of greenspaces. NYC Urban Soils Institute has mapped some cities but coverage is limited. Future efforts should establish urban soil observatories with regular monitoring and historical reconstruction.</p>
+<h3 id="79-mineralweathering-landscape"><a class="header" href="#79-mineralweathering-landscape"><strong>79. MineralWeathering-Landscape</strong></a></h3>
+<p>This model predicts landscape-scale patterns of mineral depletion and soil development from bedrock. It learns how climate, topography, and time control weathering fronts.</p>
+<p>Building this requires geochemical mass balance studies, cosmogenic isotope dating, and mineralogical gradients with depth. Critical Zone Observatories have detailed data but are limited to few sites. New methods should use portable XRF for rapid field mapping with targeted sampling for detailed analysis.</p>
+<h3 id="80-terracestability"><a class="header" href="#80-terracestability"><strong>80. TerraceStability</strong></a></h3>
+<p>This model forecasts stability of agricultural terraces, predicting failure risk and maintenance requirements. It learns effects of rainfall, vegetation, and construction methods on longevity.</p>
+<p>Training data needs terrace surveys, stability monitoring, and documentation of failures. Mediterranean regions have ancient terraces but systematic monitoring is rare. Future collection should use UAV photogrammetry for change detection with geotechnical assessment of terrace walls.</p>
+<h3 id="81-karstdevelopment"><a class="header" href="#81-karstdevelopment"><strong>81. KarstDevelopment</strong></a></h3>
+<p>This model predicts soil formation over limestone, forecasting sinkhole risk and carbon dynamics in karst landscapes. It learns dissolution rates and soil accumulation patterns.</p>
+<p>The model requires CO₂ monitoring in soil and caves, water chemistry of karst springs, and soil depth mapping. Karst research focuses on hydrology but soil processes are understudied. New efforts should instrument caves below soil profiles to link surface processes to subsurface dissolution.</p>
+<h3 id="82-dunestabilization"><a class="header" href="#82-dunestabilization"><strong>82. DuneStabilization</strong></a></h3>
+<p>This model forecasts sand dune soil development and vegetation establishment for stabilization. It learns succession sequences and management interventions that accelerate stabilization.</p>
+<p>Building this needs vegetation surveys on dunes of different ages, soil development indicators, and sand movement monitoring. Coastal management agencies have some data but soil formation is rarely quantified. Future strategies should establish chronosequences with OSL dating and comprehensive soil characterization.</p>
+<h3 id="83-rockweathering"><a class="header" href="#83-rockweathering"><strong>83. RockWeathering</strong></a></h3>
+<p>This model predicts initial soil formation from bare rock, forecasting rates of physical and chemical weathering. It learns how pioneer organisms accelerate weathering and organic matter accumulation.</p>
+<p>Training requires weathering rinds analysis, lichen/moss effects on weathering, and dating of exposed surfaces. Limited quantitative data exists on early pedogenesis. New methods should use micro-watersheds on rock outcrops to quantify weathering fluxes.</p>
+<h3 id="84-glacialtillevolution"><a class="header" href="#84-glacialtillevolution"><strong>84. GlacialTillEvolution</strong></a></h3>
+<p>This model forecasts soil development on glacial deposits, predicting property changes over millennia. It learns weathering sequences and carbon accumulation patterns in post-glacial landscapes.</p>
+<p>The model needs chronosequences on dated moraines, mineralogical evolution, and carbon stock development. Glacier forefields provide sequences but are limited to specific regions. Future collection should expand to continental glacial deposits with comprehensive dating.</p>
+<h3 id="85-volcanicashweathering"><a class="header" href="#85-volcanicashweathering"><strong>85. VolcanicAshWeathering</strong></a></h3>
+<p>This model predicts Andisol formation from volcanic ash, forecasting unique properties like high water retention and phosphorus fixation. It learns ash weathering rates and allophane formation conditions.</p>
+<p>Building this requires ash deposition dating, mineralogical transformation monitoring, and Andisol property development. Volcanic observatories have eruption records but pedogenic data is scattered. New efforts should establish monitoring networks on recent ash deposits with regular sampling.</p>
+<h2 id="laboratory--sensing-integration-86-100"><a class="header" href="#laboratory--sensing-integration-86-100"><strong>Laboratory &amp; Sensing Integration (86-100)</strong></a></h2>
+<h3 id="86-spectrainterpreter-soil"><a class="header" href="#86-spectrainterpreter-soil"><strong>86. SpectraInterpreter-Soil</strong></a></h3>
+<p>This model interprets visible, near-infrared, and mid-infrared spectra to simultaneously predict multiple soil properties from a single spectral measurement. It learns spectral signatures of minerals, organic matter, and water that encode information about soil composition and quality.</p>
+<p>Training this model requires extensive spectral libraries paired with comprehensive wet chemistry analysis including carbon, nitrogen, texture, CEC, and nutrients. The World Agroforestry Centre and USDA-NRCS have built spectral libraries covering thousands of samples, though standardization across instruments remains challenging. Future data collection should focus on developing transfer functions between laboratory and portable spectrometers, with particular emphasis on challenging properties like biological activity and aggregate stability.</p>
+<h3 id="87-xraydiffraction-ai"><a class="header" href="#87-xraydiffraction-ai"><strong>87. XRayDiffraction-AI</strong></a></h3>
+<p>This model identifies and quantifies clay minerals and other crystalline phases from X-ray diffraction patterns, handling peak overlaps and disorder. It learns to deconvolute complex patterns and estimate properties like layer charge and stacking disorder.</p>
+<p>Building this requires XRD patterns from oriented and random powder mounts, paired with independent verification using techniques like TEM and chemical analysis. The Clay Minerals Society provides reference patterns but soil-specific databases are limited. New collection should focus on creating synthetic mixtures with known compositions for validation and using Rietveld refinement for quantitative analysis.</p>
+<h3 id="88-microscopyanalyzer"><a class="header" href="#88-microscopyanalyzer"><strong>88. MicroscopyAnalyzer</strong></a></h3>
+<p>This model quantifies soil structure, porosity, and particle arrangements from electron microscopy and micro-CT images. It learns to segment images, identify features, and predict physical properties from microstructure.</p>
+<p>Training data needs paired imaging at multiple scales with measured physical properties like permeability and aggregate stability. Several soil physics groups have image datasets but lack standardized analysis protocols. Future efforts should develop automated scanning protocols with machine-readable metadata and ground-truth measurements.</p>
+<h3 id="89-isotopetracer"><a class="header" href="#89-isotopetracer"><strong>89. IsotopeTracer</strong></a></h3>
+<p>This model predicts carbon and nitrogen flow through soil pools from isotope labeling experiments, learning turnover times and transfer coefficients. It deconvolutes isotope signals to track specific pathways and transformations.</p>
+<p>The model requires time series isotope data (¹³C, ¹⁵N, ¹⁸O) from labeled substrate additions with compound-specific measurements. Isotope facilities generate data but experiments are expensive and limited in scope. New strategies should use cavity ring-down spectroscopy for continuous isotope monitoring of CO₂ with parallel position-specific labeling.</p>
+<h3 id="90-respirometrypredictor"><a class="header" href="#90-respirometrypredictor"><strong>90. RespirometryPredictor</strong></a></h3>
+<p>This model forecasts long-term carbon mineralization from short-term respiration measurements, learning decay kinetics of different carbon pools. It predicts cumulative CO₂ evolution and identifies labile versus recalcitrant fractions.</p>
+<p>Building this needs extended incubation studies (months to years) with high-frequency CO₂ monitoring and periodic sampling for property changes. Standard soil tests use short incubations but long-term data for validation is rare. Future protocols should use automated multiplexed systems for parallel long-term incubations under controlled conditions.</p>
+<h3 id="91-plfainterpreter"><a class="header" href="#91-plfainterpreter"><strong>91. PLFAInterpreter</strong></a></h3>
+<p>This model predicts complete microbial community structure from phospholipid fatty acid profiles, learning associations between biomarkers and taxonomic groups. It estimates biomass, diversity, and functional groups from PLFA patterns.</p>
+<p>Training requires paired PLFA analysis and DNA sequencing from the same samples across diverse soils. Commercial laboratories offer PLFA but interpretation varies between providers. New efforts should calibrate PLFA against quantitative PCR and metagenomics, focusing on improving biomarker specificity.</p>
+<h3 id="92-dnaquality-soil"><a class="header" href="#92-dnaquality-soil"><strong>92. DNAQuality-Soil</strong></a></h3>
+<p>This model predicts DNA extraction efficiency and sequencing success from soil metadata, learning effects of clay, humic substances, and contaminants. It recommends optimal extraction protocols for challenging samples.</p>
+<p>The model needs extraction yield data, DNA quality metrics (260/280, 260/230 ratios), and sequencing success rates linked to soil properties. Microbiome studies encounter extraction problems but systematic documentation is poor. Future collection should benchmark multiple extraction kits across soil types with standardized quality metrics.</p>
+<h3 id="93-proximasensor"><a class="header" href="#93-proximasensor"><strong>93. ProximaSensor</strong></a></h3>
+<p>This model integrates data from multiple proximal sensors (EC, pH, temperature, moisture) to create high-resolution soil property maps. It learns spatial correlation structures and uncertainty propagation.</p>
+<p>Building this requires co-located sensor measurements with laboratory validation across fields and seasons. Precision agriculture generates sensor data but calibration is site-specific. New strategies should develop universal calibration sets using diverse soils with transfer learning approaches.</p>
+<h3 id="94-labtofield"><a class="header" href="#94-labtofield"><strong>94. LabToField</strong></a></h3>
+<p>This model scales laboratory measurements to field conditions, learning how sample preparation and storage affect results. It predicts field-relevant values from standard laboratory protocols.</p>
+<p>Training data needs paired laboratory and in-field measurements accounting for moisture, temperature, and structure differences. Discrepancies between lab and field results are widely recognized but poorly quantified. Future efforts should use intact soil sensors to benchmark laboratory methods against field conditions.</p>
+<h3 id="95-sampleoptimizer"><a class="header" href="#95-sampleoptimizer"><strong>95. SampleOptimizer</strong></a></h3>
+<p>This model predicts optimal sampling strategies for characterizing soil variability, learning efficient designs for different objectives and budgets. It recommends sampling density, depth, and timing for maximum information gain.</p>
+<p>The model requires high-density sampling campaigns with geostatistical analysis and cost-benefit evaluation. Limited studies compare sampling strategies systematically. New research should use exhaustive sampling in representative fields to evaluate subsampling strategies.</p>
+<h3 id="96-contaminantscreen"><a class="header" href="#96-contaminantscreen"><strong>96. ContaminantScreen</strong></a></h3>
+<p>This model rapidly predicts multiple pollutants from a single analytical measurement like XRF or spectroscopy. It learns spectral signatures of heavy metals, pesticides, and organic contaminants.</p>
+<p>Building this needs comprehensive contaminant analysis paired with rapid screening methods across contamination gradients. Environmental consulting firms have data but it’s proprietary. Future collection should focus on creating public databases of contaminated soil spectra with certified reference materials.</p>
+<h3 id="97-texturerapid"><a class="header" href="#97-texturerapid"><strong>97. TextureRapid</strong></a></h3>
+<p>This model predicts complete particle size distributions from simplified measurements like settling time or laser diffraction. It learns to correct for organic matter and dispersion effects.</p>
+<p>Training requires parallel analysis by pipette, hydrometer, and laser methods with pretreatment variations. Texture analysis is routine but method comparison is limited. New protocols should systematically compare methods across soil types with standardized pretreatments.</p>
+<h3 id="98-bioassaypredictor"><a class="header" href="#98-bioassaypredictor"><strong>98. BioassayPredictor</strong></a></h3>
+<p>This model forecasts plant growth response from soil chemical data without growing plants, learning nutrient interactions and toxicity thresholds. It predicts crop-specific responses from general soil tests.</p>
+<p>The model needs greenhouse bioassays paired with comprehensive soil analysis across fertility gradients. Agricultural research has yield data but controlled bioassays are less common. Future efforts should use standardized test plants with multi-element manipulation experiments.</p>
+<h3 id="99-qualityindexer"><a class="header" href="#99-qualityindexer"><strong>99. QualityIndexer</strong></a></h3>
+<p>This model integrates multiple biological, chemical, and physical indicators into unified soil health scores. It learns indicator weights and interactions for different objectives like productivity or carbon storage.</p>
+<p>Building this requires datasets with complete soil health measurements and outcome variables like yield or ecosystem services. The Soil Health Institute is developing frameworks but validation datasets are limited. New strategies should link indicator measurements to specific outcomes across management systems.</p>
+<h3 id="100-calibrationtransfer"><a class="header" href="#100-calibrationtransfer"><strong>100. CalibrationTransfer</strong></a></h3>
+<p>This model adapts analytical calibrations between different instruments, laboratories, and methods, enabling data integration. It learns systematic biases and develops transfer functions for harmonization.</p>
+<p>Training needs ring tests with identical samples analyzed by multiple laboratories using different instruments. Proficiency testing exists but focuses on accuracy not transfer. Future efforts should distribute reference samples globally with centralized database development for model training.</p>
 <hr>
-<h2 id="10-risks-and-what-would-tell-you-early"><a class="header" href="#10-risks-and-what-would-tell-you-early">10. Risks, and what would tell you early</a></h2>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Risk</th><th>Early signal</th><th>Response</th></tr>
-</thead>
-<tbody>
-<tr><td>Moisture confound dominates the model</td><td>class confusions track the wet/dry labels</td><td>add moisture output, restrict to a state, or add the probe</td></tr>
-<tr><td>Two lots are not enough to generalise</td><td>lot B degrades past tolerance at D9</td><td>publish the limit; do not pretend; add a third site</td></tr>
-<tr><td>Lab cost runs away</td><td>first batch exceeds $60/sample at n=40</td><td>cut to texture + organic matter only; skip the nutrient panel</td></tr>
-<tr><td>ROCm breaks on an update</td><td><code>torch.cuda.is_available()</code> false after upgrade</td><td>container route; pin versions; never upgrade mid-experiment</td></tr>
-<tr><td>The card throttles</td><td>junction &gt; 95 °C under load</td><td>case airflow, undervolt, cap power 10%</td></tr>
-<tr><td>The build never finishes</td><td>parts arriving over months</td><td>buy the whole core at once, or borrow a machine for D1–D3</td></tr>
-<tr><td>Deliverables become documentation</td><td>no artifact with a date</td><td>the D-table is the schedule; a deliverable without a test is deleted</td></tr>
-</tbody>
-</table>
-</div>
+<h2 id="part-iv-strategic-imperatives-for-development-and-data-acquisition"><a class="header" href="#part-iv-strategic-imperatives-for-development-and-data-acquisition"><strong>Part IV: Strategic Imperatives for Development and Data Acquisition</strong></a></h2>
+<p>The realization of these 100 soil quality foundation models depends critically on overcoming the fragmentation and scarcity of comprehensive soil data. Unlike atmospheric or oceanic systems where standardized monitoring networks exist, soil data remains balkanized across institutions, incompatible between methods, and sparse in coverage. To transform soil science from a descriptive to a predictive discipline requires a coordinated global strategy built on three pillars.</p>
+<h3 id="41-a-three-pillar-strategy-for-soil-data-revolution"><a class="header" href="#41-a-three-pillar-strategy-for-soil-data-revolution"><strong>4.1 A Three-Pillar Strategy for Soil Data Revolution</strong></a></h3>
+<h4 id="411-pillar-1-building-the-global-soil-data-commons"><a class="header" href="#411-pillar-1-building-the-global-soil-data-commons"><strong>4.1.1 Pillar 1: Building the Global Soil Data Commons</strong></a></h4>
+<p>The foundational requirement is establishing a “Global Soil Data Commons”—an open, standardized, cloud-based infrastructure that aggregates soil data from all sources. This must go beyond existing databases that simply catalog metadata to provide actual measurements, images, sequences, and spectra in analysis-ready formats. The Commons should integrate hierarchically from molecular (DNA sequences, metabolomics) through microscopic (images, spectra) to landscape scales (remote sensing, yield maps).</p>
+<p>Key implementation requirements include: (1) Standardized data models that accommodate the full complexity of soil information while maintaining interoperability; (2) Automated quality control and uncertainty quantification for all uploaded data; (3) Federated architecture that allows institutions to maintain ownership while enabling global access; (4) Cloud-based computational resources co-located with data for model training; (5) Version control and provenance tracking for reproducibility.</p>
+<p>The International Soil Reference and Information Centre (ISRIC), FAO Global Soil Partnership, and major cloud providers should jointly lead this initiative. Initial focus should be on integrating existing databases (NCSS, WoSIS, ISCN) while establishing protocols for new data streams. Critical mass can be achieved by requiring data deposition for publicly funded research and providing incentives for private sector participation.</p>
+<h4 id="412-pillar-2-orchestrating-the-modeling-measurement-flywheel"><a class="header" href="#412-pillar-2-orchestrating-the-modeling-measurement-flywheel"><strong>4.1.2 Pillar 2: Orchestrating the Modeling-Measurement Flywheel</strong></a></h4>
+<p>The second pillar creates a virtuous cycle between computational modeling and field measurement. Foundation models trained on existing data identify critical knowledge gaps and optimal sampling locations. These predictions guide targeted field campaigns that generate maximum information gain per sample. New measurements refine models, which identify next priorities, accelerating the cycle.</p>
+<p>This requires: (1) Active learning algorithms that identify where model uncertainty is highest and most consequential; (2) Rapid response sampling teams that can deploy to critical locations; (3) Near-real-time data processing that feeds measurements back to models; (4) Adaptive experimental designs that modify protocols based on emerging results; (5) Integration of remote sensing for continuous monitoring between sampling campaigns.</p>
+<p>Implementation should begin with “model improvement observatories”—intensively instrumented sites where all 100 models are continuously validated and refined. The NEON, LTER, and Critical Zone Observatory networks provide initial infrastructure. Mobile laboratories equipped with field spectrometers, portable sequencers, and on-site processing can extend coverage. Citizen science networks armed with simple sensors and smartphone apps can provide broad spatial coverage.</p>
+<h4 id="413-pillar-3-forging-transdisciplinary-soil-intelligence-teams"><a class="header" href="#413-pillar-3-forging-transdisciplinary-soil-intelligence-teams"><strong>4.1.3 Pillar 3: Forging Transdisciplinary Soil Intelligence Teams</strong></a></h4>
+<p>The third pillar recognizes that soil complexity demands expertise spanning microbiology to machine learning. Traditional disciplinary boundaries impede progress when microbiologists don’t understand neural networks and computer scientists don’t appreciate pedogenesis. Success requires “Soil Intelligence Teams” that deeply integrate domain knowledge with computational expertise.</p>
+<p>These teams must include: (1) Soil scientists who understand processes from molecular to landscape scales; (2) Data scientists skilled in deep learning, uncertainty quantification, and causal inference; (3) Engineers who can develop sensors, automate laboratories, and scale computations; (4) Practitioners (farmers, land managers, restoration ecologists) who ground models in reality; (5) Science communicators who translate findings for policy and public engagement.</p>
+<p>Institutional changes needed include: joint appointments across departments; team-based funding that requires diverse expertise; shared facilities that co-locate computation with experimentation; training programs that create “bilingual” scientists fluent in both soil science and AI; industry partnerships that provide real-world validation and deployment pathways.</p>
+<h3 id="42-priority-implementation-roadmap"><a class="header" href="#42-priority-implementation-roadmap"><strong>4.2 Priority Implementation Roadmap</strong></a></h3>
+<p>Given resource constraints, not all 100 models can be developed simultaneously. Priority should focus on models that: (1) Address existential challenges (food security, land degradation, water supply); (2) Have sufficient existing data for initial training; (3) Enable development of other models through data generation; (4) Demonstrate clear paths to practical application.</p>
+<p><strong>Phase 1 (Years 1-3): Foundation Building</strong></p>
+<ul>
+<li>Establish Global Soil Data Commons infrastructure</li>
+<li>Develop spectroscopic models (#86-89) that generate data for other models</li>
+<li>Create microbiome function predictors (#1-5) leveraging existing sequences</li>
+<li>Build carbon sequestration optimizer (#66) to turn free carbon into productive soil</li>
+</ul>
+<p><strong>Phase 2 (Years 3-5): Capability Expansion</strong></p>
+<ul>
+<li>Deploy physical structure models (#26-30) using accumulating CT data</li>
+<li>Develop biogeochemical cycling models (#46-55) as analytical data grows</li>
+<li>Integrate laboratory and field measurements (#90-95)</li>
+<li>Begin landscape-scale predictions (#66-75)</li>
+</ul>
+<p><strong>Phase 3 (Years 5-10): Terraforming Applications</strong></p>
+<ul>
+<li>Combine models for ecosystem restoration planning</li>
+<li>Develop real-time monitoring and adaptive management systems</li>
+<li>Scale successful interventions from plots to landscapes</li>
+<li>Transfer technology to degraded lands globally</li>
+</ul>
+<h3 id="43-success-metrics-and-validation-frameworks"><a class="header" href="#43-success-metrics-and-validation-frameworks"><strong>4.3 Success Metrics and Validation Frameworks</strong></a></h3>
+<p>Progress must be measured against concrete objectives that demonstrate model value for soil restoration and management. Key performance indicators include:</p>
+<p><strong>Scientific Metrics:</strong></p>
+<ul>
+<li>Prediction accuracy on held-out test sites</li>
+<li>Successful forecast of management intervention outcomes</li>
+<li>Discovery of previously unknown soil processes or principles</li>
+<li>Reduction in sampling/analytical costs while maintaining information</li>
+</ul>
+<p><strong>Application Metrics:</strong></p>
+<ul>
+<li>Hectares of degraded land restored using model guidance</li>
+<li>Increase in soil carbon sequestration rates</li>
+<li>Reduction in fertilizer/amendment waste through precision application</li>
+<li>Economic value generated through improved soil management</li>
+</ul>
+<p><strong>Systemic Metrics:</strong></p>
+<ul>
+<li>Number of institutions contributing to Data Commons</li>
+<li>Diversity of teams using foundation models</li>
+<li>Integration into decision support tools for practitioners</li>
+<li>Adoption in policy frameworks for soil management</li>
+</ul>
+<p>Validation must occur across scales from laboratory to landscape and across timescales from days to decades. Long-term experiments provide gold-standard validation but are slow. Proxy validation using space-for-time substitution, historical reconstruction, and paleo-records can accelerate assessment. Model intercomparison projects — same data, different models, one scoreboard — should benchmark different approaches.</p>
 <hr>
-<h2 id="11-the-first-ninety-days-dated"><a class="header" href="#11-the-first-ninety-days-dated">11. The first ninety days, dated</a></h2>
-<div class="table-wrapper">
-<table>
-<thead>
-<tr><th>Weeks</th><th>What exists at the end</th></tr>
-</thead>
-<tbody>
-<tr><td>1–2</td><td>Core build complete on the owned PSU, cable routing checked, D0 bench file written</td></tr>
-<tr><td>3–4</td><td>Rig built, protocol written, D1 repeatability proven on one sample</td></tr>
-<tr><td>5–8</td><td>20 grid points on lot A sampled, 40 samples at the lab, D2 complete</td></tr>
-<tr><td>9–10</td><td>D3 published with checksums and a stranger’s verification</td></tr>
-<tr><td>11–12</td><td>D7 feature store querying both lots from SSURGO and SoilGrids</td></tr>
-<tr><td>13–14</td><td>D4 triage model, macro-F1 and calibration reported honestly</td></tr>
-<tr><td>15–16</td><td>D5 referral logic; the first season’s lab spend, cut</td></tr>
-</tbody>
-</table>
-</div>
-<p>If week 14 arrives with no model, the failure is upstream and the answer is not a bigger model. It is
-week 5’s sampling sheet, or week 3’s rig, or week 1’s build log.</p>
-<hr>
-<h2 id="12-bottom-line"><a class="header" href="#12-bottom-line">12. Bottom line</a></h2>
-<p><em>If a skimmer reads one paragraph of this document, it should be this one.</em></p>
-<p><strong>A farm lab picks the lowest hanging fruit with the cheapest machine that can reach it, writes down where
-that machine stopped, and hands the next person a smaller bill.</strong> The three questions are texture, organic
-matter and structure, and the fourth answer is “I do not know, send it to the lab.” The GPU is already more
-compute than the data justifies, which is the correct amount: enough to stop thinking about compute, not
-enough to stop thinking about the constraint. Nothing enters the box because it is impressive. That is the
-whole method, and everything above is bookkeeping for it.</p>
-<p><strong>Build the machine once, to spec, and write its numbers down. Photograph soil in a box with a colour card,
-every time, forever. Buy ground truth where it decides something, and never anywhere else. Publish the
-dataset so a stranger can check it, and publish the model card so a stranger can break it.</strong></p>
-<p><strong>Bang per buck is the discipline, and triage is the product.</strong> Six properties would be a research
-programme; three, plus a refusal, is a tool a farmer can run in a season. The constrained machine is not the
-short version of a bigger plan; it is the only honest way to learn where the limits are — and the limits are
-the findings.The card you already own is enough. What is scarce is not compute; it is the sample you did not take, the
-card you did not put in frame, and the checksum you did not write down.</p>
+<h2 id="conclusion-transforming-earths-living-skin"><a class="header" href="#conclusion-transforming-earths-living-skin"><strong>Conclusion: Transforming Earth’s Living Skin</strong></a></h2>
+<p>The development of Soil Quality Foundation Models represents far more than an incremental advance in agricultural technology or environmental monitoring. These models offer humanity the capability to understand, predict, and ultimately engineer the fundamental substrate that supports terrestrial life. We stand at a unique historical moment where the convergence of high-throughput sensing, massive computational power, and advanced machine learning can unlock the regenerative potential of Earth’s soil.</p>
+<p>The portfolio of 100 models presented here spans the full hierarchy of soil system complexity—from molecular interactions on clay surfaces to continental-scale carbon dynamics. Each model addresses specific bottlenecks that currently limit our ability to restore degraded lands and put more carbon into productive land. Together, they form an integrated intelligence system that can guide humanity’s effort to rebuild soil health at planetary scale.</p>
+<p>Yet the path forward requires more than technical innovation. The primary challenges are institutional and infrastructural. Soil data remains fragmented across thousands of organizations using incompatible methods. Disciplinary boundaries separate soil scientists who understand processes from data scientists who can build models. Short-term thinking prioritizes immediate agricultural productivity over long-term soil building.</p>
+<p>Overcoming these barriers demands coordinated action unprecedented in soil science history. The Global Soil Data Commons must become reality, not just aspiration. Transdisciplinary teams must be assembled and sustained. Long-term thinking must guide investment in soil’s future. These are not merely scientific challenges but societal imperatives that require engagement from researchers, practitioners, policymakers, and citizens.</p>
+<p>The ultimate vision extends beyond preventing further degradation to actively terraforming Earth’s damaged landscapes. Deserts can be transformed into productive ecosystems. Eroded hillslopes can be stabilized and revegetated. Depleted agricultural soils can be restored to surpass their original fertility. This is not naive optimism but grounded in emerging understanding of soil system dynamics and demonstrated successes in restoration ecology.</p>
+<p>The next decade will determine whether this vision becomes reality. With focused effort and sustained investment, Soil Quality Foundation Models can transform soil science from a descriptive discipline to a predictive and prescriptive force for planetary restoration. The technology exists. The data is being generated. The need is urgent. What remains is the will to act—to recognize soil not as dirt beneath our feet but as Earth’s living skin that we must understand, protect, and restore for the continuity of life on our planet.</p>
+<p>The soil crisis is also soil opportunity. These 100 foundation models light the path from crisis to renewal, from degradation to regeneration, from extractive exploitation to regenerative partnership with Earth’s most fundamental ecosystem. The future of humanity is written in soil. These models will help us read that future—and write a better one.</p>
 
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
-                            <a rel="prev" href="RESEARCH_DASHBOARD.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
-                            </a>
 
                             <a rel="next prefetch" href="PIPELINE.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                                 <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
@@ -689,9 +658,6 @@ card you did not put in frame, and the checksum you did not write down.</p>
             </div>
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
-                    <a rel="prev" href="RESEARCH_DASHBOARD.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
-                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
-                    </a>
 
                     <a rel="next prefetch" href="PIPELINE.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
                         <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>

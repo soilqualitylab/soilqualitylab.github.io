@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>ML/AI Ops Engineering Development - Soil Quality Lab Reading List</title>
+        <title>ML/AI Ops Engineering Development - An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</title>
 
 
         <!-- Custom HTML head -->
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-27aa0cc3.js";
+            window.path_to_searchindex_js = "searchindex-8d8012e8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-f6dc2680.js"></script>
+        <script src="toc-89017066.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
+                    <h1 class="menu-title">An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,7 +174,420 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="project-initiation-52-weeks-of-literature-review"><a class="header" href="#project-initiation-52-weeks-of-literature-review">Project Initiation: 52 weeks of Literature Review</a></h1>
+                        <blockquote>
+<p><strong>THE POINT.</strong> <strong>What could be learned with from a simple lab with a $10,000 budget, maybe one farm lab, two or three or five plots, and a machine that teaches us how to look at soil.</strong>
+About <strong>$5,000 of that ceiling belongs to the desktop workstation build and its integration</strong>; the rest buys ground truth with rentable compute and “standing on the shoulders of giants” who are already doing things in this area including in things like imaging discipline maximimizing the value from rentable CUDA bursts. The desktop envelope is a like an expensive toy, the $10,000 is not really a spending target – much of the bang can be obtained for one tenth of the buck or even less.</p>
+</blockquote>
+<blockquote>
+<p>The deliverable we seek is a modicum of competence from practical experience, not a product to be sold or advocated … we want better ability to gather soil images systematically, compare them, to learn what a camera can and cannot tell you, and know exactly what the next dollar would buy … there’s still noting wrong with just using a notebook and a pencil. Everything below is in service of that, and nothing here is a purchase to be proud of. The “toys” are cheap in comparison to other toys we could buy, so we are buying <strong>bang per buck and lessons per dollar</strong>, not some form of nerd magnet.</p>
+<p><strong>The constrained build is the instrument.</strong> A tight budget is not a compromise — it is how you find the
+exact nature of the constraints. Which property, at which resolution, over how many samples, needs how much
+memory, how much storage, how many hours. That knowledge outlives the hardware.</p>
+</blockquote>
+<hr>
+<h2 id="0-what-we-are-actually-trying-to-learn"><a class="header" href="#0-what-we-are-actually-trying-to-learn">0. What we are actually trying to learn</a></h2>
+<p>Not “build a soil analysis system.” Three questions, each answerable in a season with a smartphone:</p>
+<ol>
+<li><strong>What can a smartphone image actually tell you about soil?</strong> Texture class (sand, silt, clay)? Organic
+matter band (low / medium / high)? Structural condition? Where does it stop?</li>
+<li><strong>What does the same soil look like across a season, across a plot, across two plots?</strong> Is the variation
+between two samples taken ten feet apart larger than the variation between two different soils? If you do
+not know that, you do not know what you are measuring.</li>
+<li><strong>What is the smallest honest model that answers a question?</strong> And at what point does adding more
+parameters, more images, or more compute stop buying anything?</li>
+</ol>
+<p><strong>The deliverable is knowing the answers to those three questions on our own ground</strong>, with a pipeline that
+can be repeated next year, and a written account of what failed and why.</p>
+<hr>
+<h2 id="1-the-system-in-one-page"><a class="header" href="#1-the-system-in-one-page">1. The system in one page</a></h2>
+<pre><code>     two phones, two plots, four seasons
+                  |
+      [fixed dark box + colour card]          D1: the rig
+                  |
+          soil images on NVMe                 D2: the raw library
+                  |
+       labels from the lab (40-120)           D3: ground truth
+                  |
+     baseline models (public, pretrained)     D4: comparison runs
+                  |
+        small model, held-out by site         D5: honest scorecard
+                  |
+       "confident / uncertain / refuse"       D6: referral logic
+                  |
+     an afternoon's analysis, written down    D7: the deliverable
+</code></pre>
+<p><strong>Triage, not diagnosis.</strong> The output is never “this soil is 3.2% organic matter.” It is “loam, moderate
+organic matter, no amendment needed for this crop” or “uncertain, send for a hydrometer test” or “image
+unusable, retake it.” The cheap tier’s job is to <strong>pick the lowest hanging fruit</strong> and to know when it has
+stopped being able to.</p>
+<hr>
+<h2 id="2-alternatives-to-the-desktop-build--the-whole-point-of-looking"><a class="header" href="#2-alternatives-to-the-desktop-build--the-whole-point-of-looking">2. Alternatives to the desktop build — the whole point of looking</a></h2>
+<p>The desktop is the most expensive way to buy a lesson. It may also be the right answer eventually, but it is
+the wrong answer until we have learned anything. Evaluate alternatives <strong>on cost per usable dataset and per
+finished experiment</strong>, not on a benchmark table.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Alternative</th><th>Cash outlay</th><th>Capability for soil-image triage</th><th>Verdict</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>A1. Do nothing yet — public data, any laptop</strong></td><td>$0</td><td>Download OSSL, SSURGO, public patch sets. Run baseline models on the CPU. Learn the data formats and what a soil spectrum looks like</td><td><strong>Start here. It is free and it teaches the vocabulary.</strong></td></tr>
+<tr><td><strong>A2. Older Windows 11 desktop + NVIDIA RTX 3080 10 GB, WSL2</strong></td><td>$0–$800 for RAM, SSD or cooling if needed</td><td>WSL2 Ubuntu or Docker for CUDA experiments, with no OS or GPU purchase</td><td><strong>Use for trial-and-error before buying anything else.</strong> Check WSL2 GPU passthrough first</td></tr>
+<tr><td><strong>A3. New AMD ROCm desktop</strong></td><td>$2,000–$3,000 core, excluding the owned 7900 XTX and 1200 W PSU</td><td>Full local training of small ViTs, 24 GB, local inference, no data leaving the shop</td><td><strong>The canonical local lab machine once the pipeline exists; not a prerequisite for starting</strong></td></tr>
+<tr><td><strong>A4. Rent NVIDIA/CUDA GPU hours</strong></td><td>~$0.30–$1.00/hr, so $50–$400 across the season</td><td>Any model size, zero maintenance, pay only when running experiments</td><td><strong>For bursts and sweeps the 3080 cannot hold.</strong> Snapshot the work and terminate the instance after each run</td></tr>
+<tr><td><strong>A5. Buy a used older GPU locally</strong></td><td>$150–$600</td><td>RTX 3090 / 4090 used, or an older Radeon with 16 GB+</td><td>CUDA ecosystem if you pick NVIDIA; a real choice if you want local and cheap</td></tr>
+<tr><td><strong>A6. CPU only, deliberately</strong></td><td>$0 extra</td><td>Fine-tune a 5–25 M parameter model on a laptop CPU overnight. Inference on the phone is free anyway</td><td><strong>Underrated. Most of the first year needs no GPU at all</strong></td></tr>
+<tr><td><strong>A7. Cloud notebook (Colab Pro / RunPod spot / Vast.ai)</strong></td><td>~$50–$200</td><td>Same as A4 but with the environment prebuilt</td><td>Good for learning the tools; a real bill if you leave it running</td></tr>
+<tr><td><strong>A8. No model at all — classical image analysis</strong></td><td>$0</td><td>Colour histograms, texture descriptors, simple classifiers (scikit-learn)</td><td><strong>Required baseline. Any deep model that cannot beat this is a waste</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The honest order.</strong> A1 first (free), A8 alongside (the baseline), then A2 on the existing Windows/3080 machine
+for trial-and-error. A4/A7 covers bursts and larger sweeps. A3 becomes the canonical local lab machine when
+local experiments are weekly and the desktop’s idle hours would cost more than its parts.</p>
+<p><strong>The question to ask before buying anything: what did I learn last month?</strong> If the answer is “nothing, I was
+waiting for the parts,” that is the most expensive sentence in the build.</p>
+<hr>
+<h2 id="3-two-plots-one-protocol-systematic-image-collection"><a class="header" href="#3-two-plots-one-protocol-systematic-image-collection">3. Two plots, one protocol, systematic image collection</a></h2>
+<p>The whole point is a <strong>repeatable process</strong>, not a big dataset. A thousand photos of random soil is noise. Two
+hundred photos taken the same way on a grid is a dataset.</p>
+<h3 id="31-the-two-sites"><a class="header" href="#31-the-two-sites">3.1 The two sites</a></h3>
+<ul>
+<li><strong>Backyard (two NW Iowa lots).</strong> Reclaimed fill: anthroposol, variable depth, variable debris, close to the
+house. 20 grid points on a fixed 4×5 layout, numbered, marked with stakes.</li>
+<li><strong>Community garden plot.</strong> Managed soil: tilled, amended, cultivated. 12–16 grid points, numbered, with
+permission in writing from whoever runs it. This is your out-of-distribution test: if the model trained on
+reclaimed fill works on managed garden soil, something real was learned.</li>
+</ul>
+<p><strong>Why two plots and not twenty.</strong> Two is enough to prove whether the model generalises or just memorised the
+fill. Twenty is how you end up with a beautiful image library and no usable answer.</p>
+<h3 id="32-the-rig--the-highest-value-200-in-the-project"><a class="header" href="#32-the-rig--the-highest-value-200-in-the-project">3.2 The rig — the highest-value $200 in the project</a></h3>
+<p>A smartphone on its own is a camera that produces <em>unrepeatable</em> images. The rig is what makes them data.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Component</th><th>Why it is not optional</th></tr>
+</thead>
+<tbody>
+<tr><td>Fixed dark box / collapsible hood, matte interior</td><td>kills ambient light variation, which is the dominant error source</td></tr>
+<tr><td>Phone mount at constant height, perpendicular to the sample</td><td>geometry is a measurement, not a preference</td></tr>
+<tr><td>Diffused LED side panels, no flash</td><td>shadows and specular highlights are what a model learns instead of soil</td></tr>
+<tr><td><strong>Colour reference card in every frame</strong></td><td>non-negotiable; it is what lets images from two different phones be compared</td></tr>
+<tr><td>A scoop and a 1 cm depth marker</td><td>samples must come from the same depth to be comparable</td></tr>
+<tr><td>A matte backing board and a small levelling card</td><td>a 2° tilt is a texture artifact</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cost: $150–$400 for two rigs, one for each site. This money beats a faster GPU every time.</p>
+<h3 id="33-the-protocol-in-twelve-steps"><a class="header" href="#33-the-protocol-in-twelve-steps">3.3 The protocol, in twelve steps</a></h3>
+<ol>
+<li>Stake the grid once and number the stakes. Photograph the grid from above once.</li>
+<li>Sample at the stake, 0–15 cm, five small cores in a 1 m circle, mixed in a bag.</li>
+<li>Record site, stake, depth, date, weather, and one sentence about what you see.</li>
+<li>Fill one lab sample bag for the reference subset; photograph the rest.</li>
+<li>Spread a thin layer on the backing board, level it, place the colour card.</li>
+<li>Shoot <strong>three frames</strong> in the rig, same sample, same light. Frame 3 is your repeatability statistic.</li>
+<li>Repeat with the second phone, once.</li>
+<li>Photograph the sample as-sampled (moist) and, on 20% of points, after surface drying.</li>
+<li>Log the lab test for the subset: texture by hydrometer, organic matter by loss-on-ignition, pH, EC.</li>
+<li>Rename files by site-point-depth-date-phone, and never by hand afterwards.</li>
+<li>Write the manifest: one row per image, checksum per file.</li>
+<li>Shoot 50 deliberate <strong>failure cases</strong>: too wet, too dark, card missing, clumped, out of focus. These are the
+examples that teach the model to refuse.</li>
+</ol>
+<h3 id="34-the-sampling-calendar"><a class="header" href="#34-the-sampling-calendar">3.4 The sampling calendar</a></h3>
+<p>Four visits per year: spring thaw, post-planting, mid-summer, post-harvest. Same grid, same rig, same protocol.
+Two plots × 20 + 16 points × 3 frames × 2 phones × 4 visits = <strong>~1,700 images a year</strong>. That is the entire
+annual data budget, and it is the right size for learning rather than for pretending.</p>
+<hr>
+<h2 id="4-what-data-you-must-produce-yourself-and-what-is-free"><a class="header" href="#4-what-data-you-must-produce-yourself-and-what-is-free">4. What data you must produce yourself, and what is free</a></h2>
+<h3 id="41-your-own-ground-truth"><a class="header" href="#41-your-own-ground-truth">4.1 Your own ground truth</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>Quantity</th><th>Why</th><th>Cost</th></tr>
+</thead>
+<tbody>
+<tr><td>Lab reference set, first batch</td><td><strong>40 samples</strong> across both plots</td><td>enough to fine-tune a small model; the single largest honest expense</td><td>$35–$75/sample, so <strong>$1,400–$3,000</strong></td></tr>
+<tr><td>Lab package</td><td>texture by hydrometer, organic matter by LOI, pH, EC</td><td>the minimum for triage; skip the nutrient panel</td><td>included above</td></tr>
+<tr><td>Second lab batch</td><td>60 more, only where the model is uncertain</td><td>bought by the referral logic, not by habit</td><td>only if earned</td></tr>
+<tr><td>Hand texture (jar + ribbon)</td><td>every point, every visit</td><td>free, and it catches lab-sample mix-ups</td><td>$0</td></tr>
+<tr><td>Slake test (aggregate stability)</td><td>3 points per plot, twice</td><td>cheap, visual, and it is structure rather than colour</td><td>$0</td></tr>
+<tr><td>Gravimetric moisture</td><td>20 samples per visit</td><td>the confounder that breaks image models</td><td>$0</td></tr>
+<tr><td>Bulk density rings</td><td>one per grid point, once</td><td>turns concentrations into stocks</td><td>$0 (own rings)</td></tr>
+<tr><td>Infiltration, single ring</td><td>3 per plot per visit</td><td>the plumbing; the camera cannot see it</td><td>$0</td></tr>
+<tr><td>Spectral subset (MIR or vis-NIR)</td><td>30 of the 40 reference samples</td><td>what makes calibration transfer possible</td><td>$25–$60/sample if outsourced</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The cheap rule: buy ground truth like a man picking fruit, not like a man stocking a pantry.</strong> Forty samples
+answers “can a camera see texture?” If the answer is no, sixty more would have bought nothing.</p>
+<h3 id="42-public-data-with-what-each-one-is-for"><a class="header" href="#42-public-data-with-what-each-one-is-for">4.2 Public data, with what each one is for</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source</th><th>Use here</th><th>Confidence</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>USDA-NRCS SSURGO / gSSURGO</strong></td><td>mapped soil type, texture class, horizon data at the parcel scale — a prior for each grid point</td><td>confirmed</td></tr>
+<tr><td><strong>KSSL mid-infrared spectral library</strong></td><td>reference spectra on characterised soils; calibration transfer target</td><td>confirmed</td></tr>
+<tr><td><strong>Open Soil Spectral Library (OSSL)</strong></td><td>vis-NIR and MIR spectra with wet-chemistry labels and published code — the baseline your model must beat</td><td>verify</td></tr>
+<tr><td><strong>SoilGrids / OpenLandMap</strong></td><td>global property maps at 250 m: texture, organic carbon, pH, bulk density</td><td>confirmed</td></tr>
+<tr><td><strong>POLARIS</strong></td><td>30 m probabilistic properties for the continental US</td><td>verify</td></tr>
+<tr><td><strong>NEON</strong></td><td>open soil physical, chemical and microbial data, with protocols to copy</td><td>confirmed</td></tr>
+<tr><td><strong>NASS Cropland Data Layer</strong></td><td>annual crop cover at 30 m — what was grown there</td><td>confirmed</td></tr>
+<tr><td><strong>NOAA GHCN / Iowa Mesonet</strong></td><td>station weather: frost dates, growing-degree days, drought years <strong>that happened</strong></td><td>confirmed</td></tr>
+<tr><td><strong>Public soil texture patch sets (224×224)</strong></td><td>pretraining corpus for small CNNs — check the licence before use</td><td>verify</td></tr>
+<tr><td><strong>County and NRCS records</strong></td><td>parcel history, drainage tile maps, aerial photos, well logs — the archaeology of reclaimed fill</td><td>confirmed</td></tr>
+<tr><td><strong>MycoCosm, UNITE, SILVA</strong></td><td>fungal genomes and curated ITS/16S references, if the biology arm is revived</td><td>confirmed</td></tr>
+<tr><td><strong>MGnify, NCBI SRA, JGI IMG/M</strong></td><td>public metagenomes</td><td>confirmed</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Rule for public data: priors, never labels.</strong> A model trained on SoilGrids learns SoilGrids. Every public
+value enters the feature store stamped with source, vintage, resolution and query — and is never allowed to be
+the ground truth for a sample you could have measured.</p>
+<h3 id="43-public-models"><a class="header" href="#43-public-models">4.3 Public models</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Family</th><th>Role</th><th>Note</th></tr>
+</thead>
+<tbody>
+<tr><td>ConvNeXt / ViT / MobileViT / TinyViT backbones</td><td>fine-tune for texture and organic-matter bands; MobileViT for the phone</td><td>small enough to run anywhere</td></tr>
+<tr><td>SAM 2, Cellpose, StarDist</td><td>segmentation: aggregates, roots, pore outlines</td><td>use if the structural arm earns it</td></tr>
+<tr><td>Prithvi (NASA/IBM)</td><td>geospatial embeddings for landscape context</td><td>satellite, not soil</td></tr>
+<tr><td>Clay, DOFA, Scale-MAE, TerraMind</td><td>alternative geospatial embeddings</td><td>compare, do not marry</td></tr>
+<tr><td><code>soilDB</code>, <code>aqp</code> (R)</td><td>SSURGO/NASIS queries</td><td>plumbing for the feature store</td></tr>
+<tr><td><code>prospectr</code>, <code>signal</code>, <code>specio</code></td><td>spectral preprocessing and calibration transfer</td><td>D6</td></tr>
+<tr><td><code>scikit-learn</code>, OpenCV</td><td>the classical baseline in §6</td><td>free and fast</td></tr>
+<tr><td><code>llama.cpp</code> (HIP backend), open-weight LLMs (DeepSeek, Qwen, GLM)</td><td>local agent that drafts protocols and reads papers</td><td>runs on the 7900 XTX</td></tr>
+</tbody>
+</table>
+</div>
+<p>Every model used is recorded with version, weights hash, licence and pull date. A number from a model whose
+version cannot be named is a rumour.</p>
+<hr>
+<h2 id="5-the-machines-ubunturocm-wsl2cuda-and-rented-cuda"><a class="header" href="#5-the-machines-ubunturocm-wsl2cuda-and-rented-cuda">5. The machines: Ubuntu/ROCm, WSL2/CUDA, and rented CUDA</a></h2>
+<p><strong>Three execution environments, three jobs, one experiment protocol.</strong> The AMD Ubuntu machine is the canonical
+lab and data store; the older Windows 11/RTX 3080 machine is for trial-and-error through WSL2 and Ubuntu
+containers; rented NVIDIA/CUDA instances handle bursts and sweeps. <strong>ROCm belongs on the AMD Ubuntu host, CUDA
+belongs on the 3080 and in the cloud. Do not try to make either stack serve the other’s card.</strong></p>
+<p><strong>Ubuntu 24.04 LTS on the AMD build, not Arch and not Omarchy.</strong> The reason is boring and correct: ROCm targets Ubuntu and RHEL
+officially, and the soil tooling (TensorFlow, PyTorch, spectral libraries, R packages) is best-documented
+there. Omarchy is the desktop you use for agent work; this machine is a <strong>measurement instrument</strong>, and an
+instrument should be boring, documented and easy to put back together after an update.</p>
+<h3 id="51-the-base-install"><a class="header" href="#51-the-base-install">5.1 The base install</a></h3>
+<pre><code class="language-bash"># OS and driver
+lspci -nn | grep -i vga                 # Navi 31, the 7900 XTX
+sudo apt update &amp;&amp; sudo apt install -y \
+    build-essential git curl wget python3 python3-venv python3-pip \
+    python3-dev libopenblas-dev libjpeg-dev libpng-dev \
+    rocm-dev rocminfo rocm-smi
+# Python environment, isolated from the system
+python3 -m venv ~/venvs/soil &amp;&amp; source ~/venvs/soil/bin/activate
+pip install -U pip wheel setuptools
+pip install torch torchvision --index-url https://download.pytorch.org/whl/rocm6.2
+pip install numpy pandas scipy scikit-learn scikit-image opencv-python-headless \
+    matplotlib pillow rawpy imageio rasterio rioxarray xarray geopandas \
+    shapely fiona pyproj requests pyyaml rich typer jupyterlab
+# optional, if the R arm is wanted
+# sudo apt install r-base r-base-dev &amp;&amp; Rscript -e 'install.packages(c("soilDB","aqp","prospectr"))'
+</code></pre>
+<h3 id="52-herdr--pi-on-ubuntu"><a class="header" href="#52-herdr--pi-on-ubuntu">5.2 herdr + pi, on Ubuntu</a></h3>
+<p>herdr and pi are the harness the agent runs in, not part of the imaging stack. Install them once, point them
+at OpenRouter, and let the agent read papers, draft protocols, write the manifest, and run the analysis.</p>
+<pre><code class="language-bash"># verify before anything else
+source ~/venvs/soil/bin/activate
+python3 - &lt;&lt;'PY'
+import torch
+print("torch:", torch.__version__)
+print("cuda available:", torch.cuda.is_available())
+if torch.cuda.is_available():
+    print("device:", torch.cuda.get_device_name(0))
+    x = torch.randn(4096, 4096, device="cuda", dtype=torch.float16)
+    print("matmul sum:", float((x @ x).sum()))
+PY
+rocminfo | grep -m1 -A2 gfx1100
+</code></pre>
+<p><strong>Why a pythonic environment rather than an app.</strong> The work is: download a dataset, inspect ten images, fit a
+baseline, read a confusion matrix, change a variable, run it again. That is a REPL, a notebook and a manifest
+file. It is not an application you install and then forget how to open.</p>
+<h3 id="53-storage-and-layout"><a class="header" href="#53-storage-and-layout">5.3 Storage and layout</a></h3>
+<pre><code>soil/
+  raw/            # original images, never edited after capture
+  labels/         # lab results, one JSON per sample, with the lab PDF id
+  manifest.jsonl  # one row per image: site, stake, depth, date, phone, rig, checksum
+  splits/         # train/val/test by grid point, never by image
+  features/       # public-data joins, each row stamped with source and vintage
+  runs/           # one directory per experiment: config, metrics, confusion matrix
+  models/         # weights, model card, version
+  notes/          # the deliverable: what was learned, in Markdown
+  bench/          # machine measurements: tokens/s, images/s, junction temp
+</code></pre>
+<p><strong><code>splits/</code> is the most important directory in the whole project.</strong> A model that scores 95% on held-out
+images and 61% on held-out grid points has memorised the grid point, not learned the soil. <strong>Split by site and
+by grid point, never by image.</strong> That single rule is what separates a soil lab from a photo album.</p>
+<p><strong>The canonical copy of <code>soil/</code> lives on the AMD Ubuntu machine.</strong> <code>raw/</code>, <code>labels/</code>, <code>manifest.jsonl</code> and
+<code>splits/</code> have one home there and are never edited anywhere else. Code travels in git; data and artifacts
+travel with <code>rsync</code> over SSH. The WSL2 copy is a read-only cache for experiments, not a second dataset.</p>
+<h3 id="54-windows-11--wsl2--rtx-3080-the-trial-and-error-node"><a class="header" href="#54-windows-11--wsl2--rtx-3080-the-trial-and-error-node">5.4 Windows 11 + WSL2 + RTX 3080: the trial-and-error node</a></h3>
+<p>Use the existing machine before adding another. Its job is quick experiments, small fine-tunes, data inspection
+and comparisons against the AMD node — not a second source of truth.</p>
+<pre><code class="language-powershell"># in Windows PowerShell, after installing the current NVIDIA Windows driver
+wsl -l -v                         # Ubuntu should be present and running version 2
+wsl -d Ubuntu -- nvidia-smi       # the 3080 must appear here before installing ML packages
+</code></pre>
+<p>Then, inside WSL Ubuntu, keep the environment and working data in the <strong>Linux filesystem</strong>, not <code>/mnt/c</code>:</p>
+<pre><code class="language-bash">python3 -m venv ~/venvs/soil-cuda &amp;&amp; source ~/venvs/soil-cuda/bin/activate
+pip install -U pip wheel setuptools
+pip install torch torchvision             # a CUDA build appropriate to the installed driver
+python3 - &lt;&lt;'PY'
+import torch
+print(torch.__version__, torch.cuda.is_available())
+if torch.cuda.is_available():
+    print(torch.cuda.get_device_name(0))
+    x = torch.randn(2048, 2048, device='cuda', dtype=torch.float16)
+    print(float((x @ x).sum()))
+PY
+</code></pre>
+<p>For isolated Ubuntu containers, use Docker Desktop with WSL integration and current GPU support, then verify
+<code>docker run --rm --gpus all &lt;current-cuda-image&gt; nvidia-smi</code> before building an image. Mount <code>runs/</code>, <code>models/</code>
+and <code>notes/</code> read-write, but mount <code>raw/</code> and <code>labels/</code> read-only. If WSL2 networking or driver updates become
+a recurring tax, dual-boot this machine into Ubuntu rather than debugging it every month.</p>
+<p><strong>What 10 GB means in practice:</strong> use mixed precision, smaller batches and gradient accumulation. Do not buy
+more system RAM to solve a VRAM limit; move the oversized run to the 24 GB AMD card or to rented CUDA.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Node</th><th>Runs</th><th>Does not run</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Windows 11 + WSL2 + RTX 3080 10 GB</strong></td><td>E0–E5, small CNN fine-tunes, CUDA-specific checks</td><td>canonical dataset, long jobs left running, models that do not fit 10 GB</td></tr>
+<tr><td><strong>AMD Ubuntu + RX 7900 XTX 24 GB</strong></td><td>canonical data store, E2–E8, larger local fine-tunes, local open-weight inference</td><td>CUDA-only packages, Windows-only experiments</td></tr>
+<tr><td><strong>Rented NVIDIA/CUDA</strong></td><td>large sweeps, models that exceed either local card, reproducible container runs</td><td>always-on service, private plot coordinates or raw data that has not been approved for upload</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Cost discipline.</strong> Sleep the Windows node between experiments, cap the AMD card if it is idle-hot, and
+terminate rented instances after saving a snapshot. Every run logs node, GPU hours, wall time and estimated
+cost; the comparison is <strong>cost per completed experiment</strong>, not tokens per second.</p>
+<hr>
+<h2 id="6-the-experiment-ladder--how-you-actually-learn"><a class="header" href="#6-the-experiment-ladder--how-you-actually-learn">6. The experiment ladder — how you actually learn</a></h2>
+<p><strong>Run the cheapest experiment first, and never skip the baseline.</strong> Each rung is a question that costs less
+than the one below it.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Rung</th><th>Question</th><th>Method</th><th>Cost</th><th>What you learn</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>E0</strong></td><td>Can I even see a difference between the two plots?</td><td>40 images, CIELAB histograms, t-SNE/UMAP of colour vectors</td><td>$0</td><td>whether there is structure at all</td></tr>
+<tr><td><strong>E1</strong></td><td>Can a dumb model classify texture?</td><td>colour + texture descriptors (LBP, GLCM) → logistic regression / random forest, held out by grid point</td><td>$0</td><td><strong>the baseline everything must beat</strong></td></tr>
+<tr><td><strong>E2</strong></td><td>Does a pretrained CNN beat the dumb model?</td><td>MobileNetV3 fine-tune, same split, same metrics</td><td>~$0 on CPU, $2–$20 on cloud GPU</td><td>whether deep learning buys anything here</td></tr>
+<tr><td><strong>E3</strong></td><td>Does the model generalise across plots?</td><td>train on backyard, test on community garden</td><td>$0 extra</td><td>whether it learned soil or memorised fill</td></tr>
+<tr><td><strong>E4</strong></td><td>Does moisture break it?</td><td>evaluate dry vs as-sampled, report per-moisture-state metrics</td><td>$0</td><td>the confounder’s actual size</td></tr>
+<tr><td><strong>E5</strong></td><td>Do two phones disagree?</td><td>per-device metrics, with and without card normalisation</td><td>$0</td><td>whether the rig worked</td></tr>
+<tr><td><strong>E6</strong></td><td>Can it refuse a bad image?</td><td>50 failure cases, measure the false-accept rate</td><td>$0</td><td>whether it is safe to deploy at all</td></tr>
+<tr><td><strong>E7</strong></td><td>Does referral logic save money?</td><td>simulate: cost of confident answer vs. lab referral vs. retake</td><td>a spreadsheet</td><td>whether the system pays for itself</td></tr>
+<tr><td><strong>E8</strong></td><td>Does a spectral arm beat the camera?</td><td>30 MIR/vis-NIR samples, compare to image-only</td><td>$1,200 if outsourced</td><td>whether to spend on spectra next year</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The deliverable at each rung is a page in <code>notes/</code></strong>, with the metric, the confusion matrix, the number of
+samples, and one sentence about what changed in your understanding. That is the learning record. A page that
+says “no improvement, reason: moisture dominates” is worth more than a page that says “accuracy 96%.”</p>
+<hr>
+<h2 id="7-budget--10000-ceiling-with-a-5000-desktop-envelope"><a class="header" href="#7-budget--10000-ceiling-with-a-5000-desktop-envelope">7. Budget — $10,000 ceiling, with a $5,000 desktop envelope</a></h2>
+<p><strong>This is a ceiling, not a shopping list.</strong> Spend against measured constraints, and leave the unneeded part of
+the desktop envelope unspent.</p>
+<h3 id="71-desktop-build-and-integration--up-to-5000"><a class="header" href="#71-desktop-build-and-integration--up-to-5000">7.1 Desktop build and integration — up to $5,000</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Desktop item</th><th>Allocation</th><th>What it buys</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>AMD ROCm core build</strong> (CPU, board, 64–96 GB RAM, 2–4 TB NVMe, cooler, mesh case; GPU and PSU owned)</td><td><strong>$2,000–$3,000</strong></td><td>the canonical Ubuntu lab, 24 GB local training and inference</td></tr>
+<tr><td><strong>Windows 11/3080 upgrades</strong></td><td><strong>$300–$800</strong></td><td>only the RAM, SSD or cooling that WSL2 tests prove necessary</td></tr>
+<tr><td><strong>Backup and power</strong></td><td><strong>$500–$800</strong></td><td>4–8 TB external backup and a UPS; a lost dataset costs more than either</td></tr>
+<tr><td><strong>Desktop reserve</strong></td><td><strong>$700–$1,700</strong></td><td>held back until D0–D4 identify the real constraint: more NVMe, cooling, replacement parts, or nothing</td></tr>
+<tr><td><strong>Desktop envelope total</strong></td><td><strong>$3,500–$5,000</strong></td><td>use the lower end unless a measured bottleneck says otherwise</td></tr>
+</tbody>
+</table>
+</div>
+<p>The core build costs more than the minimum parts list because it includes <strong>working storage, backup and
+integration</strong>, not because a faster CPU or more RAM is intrinsically valuable. The owned 7900 XTX and TUF
+1200 W PSU stay out of the bill.</p>
+<h3 id="72-everything-else"><a class="header" href="#72-everything-else">7.2 Everything else</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Line</th><th>Amount</th><th>What it buys</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Reference lab, first batch (40 × $50)</strong></td><td><strong>$2,000</strong></td><td>the ground truth that makes every other number honest</td></tr>
+<tr><td><strong>Spectral subset (30 × $40)</strong></td><td><strong>$1,200</strong></td><td>the answer to “should we buy a spectrometer next year?”</td></tr>
+<tr><td><strong>Two imaging rigs</strong></td><td><strong>$400</strong></td><td>repeatability, which is more valuable than resolution</td></tr>
+<tr><td><strong>Probes: moisture, EC, pH; penetrometer</strong></td><td><strong>$300</strong></td><td>the covariate that stops the model learning the wrong thing</td></tr>
+<tr><td><strong>Rentable NVIDIA/CUDA compute</strong></td><td><strong>$400</strong></td><td>large sweeps and containers, with instances terminated after each run</td></tr>
+<tr><td><strong>Consumables</strong> (bags, rings, stakes, cards, backing board, cables)</td><td><strong>$200</strong></td><td></td></tr>
+<tr><td><strong>Second lab-batch reserve</strong></td><td><strong>$500</strong></td><td>released only where E4–E7 say more ground truth would change a decision</td></tr>
+<tr><td><strong>Total with the full desktop envelope</strong></td><td><strong>$10,000</strong></td><td>about $5,000 desktop, $5,000 data, measurement and compute</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Recommended first-year posture:</strong> use the Windows/3080 node and rent CUDA first, spend roughly <strong>$3,500 on
+the desktop envelope</strong>, and leave <strong>$1,500 of it unspent</strong> until E4–E7 identify the actual bottleneck. That
+puts likely first-year outlay near <strong>$8,500</strong>, without spending the ceiling for the sake of it.</p>
+<p><strong>If you only have $500 this month:</strong> rigs ($200), probes ($100), cloud GPU ($20), and the classical baseline
+($0). That is enough to learn whether the camera can see texture at all, and it costs less than a single
+smartphone tripod from the wrong catalogue.</p>
+<hr>
+<h2 id="8-the-first-ninety-days-dated-against-deliverables"><a class="header" href="#8-the-first-ninety-days-dated-against-deliverables">8. The first ninety days, dated against deliverables</a></h2>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Weeks</th><th>What exists</th><th>Test</th></tr>
+</thead>
+<tbody>
+<tr><td>1–2</td><td>WSL2 and 3080 verified; Ubuntu AMD machine and venv ready, <code>torch.cuda.is_available()</code> true on both, bench file</td><td>D0 recorded</td></tr>
+<tr><td>3–4</td><td>Rig built; 10 repeat images of one sample, CV &lt; 3% on CIELAB means</td><td>D1 proven</td></tr>
+<tr><td>5–6</td><td>Grid staked on both plots, first 40 samples to the lab, manifest started</td><td>D2 begun</td></tr>
+<tr><td>7–8</td><td>E0 colour histograms; E1 classical baseline with grid-point splits</td><td><strong>the baseline number exists</strong></td></tr>
+<tr><td>9–10</td><td>E2 CNN fine-tune, same split, model card and confusion matrix</td><td>beats E1 or does not</td></tr>
+<tr><td>11–12</td><td>E3 cross-plot test, E4 moisture, E5 device comparison</td><td>generalisation known</td></tr>
+<tr><td>13–14</td><td>E6 refusal test, E7 referral cost model, first deliverable page</td><td><strong>you know whether the system works</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>If week 14 arrives without a model, the failure is upstream: the rig in week 3, the sampling in week 5, or the
+splits in week 8. It is not a lack of compute.</p>
+<hr>
+<h2 id="9-what-this-deliberately-does-not-attempt"><a class="header" href="#9-what-this-deliberately-does-not-attempt">9. What this deliberately does not attempt</a></h2>
+<ul>
+<li>No lab-grade numeric pH, NPK or organic-matter percentage from a photograph. Classes and intervals only.</li>
+<li>No replacement for the lab down the road. The referral path is the honest one.</li>
+<li>No national or global soil model. Two plots, zones 3–5, and generalisation is a question to be tested, not
+a claim to be made.</li>
+<li>No spectroscopy hardware this year. The subset exists to tell you whether it is worth buying next year.</li>
+<li>No app store product, no subscription service, no users. The first user is the man doing the work.</li>
+<li>No second GPU or larger local machine unless a measured constraint requires it; no mixing ROCm and CUDA on
+the same host to solve a problem that belongs on another node.</li>
+<li>No claims about climate, emissions, or “sustainability.” Soil as material and as life, measured on real
+ground, with weather that actually happened as the only time series.</li>
+</ul>
+<hr>
+<h2 id="10-bottom-line"><a class="header" href="#10-bottom-line">10. Bottom line</a></h2>
+<p><strong>$10,000 is the ceiling, not the assignment: about $5,000 for the desktop and integration, and the rest for
+a season of competence and a pipeline, not a product.</strong> The order is: rig before GPU, ground
+truth before capacity, classical baseline before deep model, grid-point splits before any metric, refusal logic
+before deployment. The constrained build is not the short version of a bigger plan — it is the only honest way
+to find where the limits are, and the limits are the findings.</p>
+<p>If you learn one thing this year, make it this: <strong>whether a smartphone in a fixed box can distinguish your
+soil from the garden down the road, and by how much.</strong> Everything else — the GPU, the model, the manifest, the
+scorecard — is bookkeeping for that single answer.</p>
+<h1 id="52-weeks-of-literature-review"><a class="header" href="#52-weeks-of-literature-review">52 weeks of Literature Review</a></h1>
 <p>PREPARATION for developing <a href="DELIVERABLES.html">the initial ML/AI system deliverable of the project</a>… this starts with much deeper background in topics such as mycoremediation, soil ecosystems and perennial systems</p>
 <p><em><strong>A relatively simple annotated bibliography, developed one week at a time. Obviously FREE. Self-led on the AWESOME repository model of GitHub lists. No tools/gear required.</strong></em></p>
 <hr>
@@ -1526,10 +1939,10 @@ count stays visible.</p>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
-
-                            <a rel="next prefetch" href="nested/METHODOLOGY.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            <a rel="prev" href="nested/ROADMAP.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                             </a>
+
 
                         <div style="clear: both"></div>
                     </nav>
@@ -1537,10 +1950,10 @@ count stays visible.</p>
             </div>
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
-
-                    <a rel="next prefetch" href="nested/METHODOLOGY.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    <a rel="prev" href="nested/ROADMAP.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
                     </a>
+
             </nav>
 
         </div>

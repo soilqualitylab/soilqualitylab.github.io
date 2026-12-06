@@ -3,7 +3,7 @@
     <head>
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
-        <title>Community Development Pipeline - Soil Quality Lab Reading List</title>
+        <title>Reusing Existing Resources -- Community Development - An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</title>
 
 
         <!-- Custom HTML head -->
@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-27aa0cc3.js";
+            window.path_to_searchindex_js = "searchindex-8d8012e8.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-f6dc2680.js"></script>
+        <script src="toc-89017066.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -137,7 +137,7 @@
                         </button>
                     </div>
 
-                    <h1 class="menu-title">Soil Quality Lab Reading List</h1>
+                    <h1 class="menu-title">An Amateur&#x27;s Soil Quality Lab ... Using ML/AI Technology</h1>
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
@@ -174,102 +174,176 @@
 
                 <div id="mdbook-content" class="content">
                     <main>
-                        <h1 id="pipeline"><a class="header" href="#pipeline">Pipeline</a></h1>
-<p><em>At first, this page will just lay out the roadmap or thinking for completing the assingment.</em></p>
-<p>In general, the assignment was to engineer an <a href="PIPELINE.html">automated information capture pipeline</a> to capture external information for potential inclusion in your book. Since mdBook lacks a direct clipper plugin ecosystem, the workflow will be more deliberate. Create a separate inbox directory outside the mdBook src folder. Configure tools like an RSS reader (e.g., Feedly) with IFTTT/Zapier or custom scripts to automatically save interesting articles, paper abstracts, or email newsletters as raw Markdown files into this inbox. This creates an “editorial funnel.” The manual process of reviewing these drafts, refining them, and then consciously moving them into the src directory and adding them to SUMMARY.md becomes a key part of the engineering process, ensuring only curated content makes it into the final publication.</p>
-<p>Four approaches are being considered.  I am leaning toward <a href="#approach-4-hybrid-mdbook-centric-system-with-browser-clippers-and-ai-preprocessing">Approach 4</a>, but I would like to capture as much of the advantages as possible from the other three approaches as I adapt <a href="#approach-4-hybrid-mdbook-centric-system-with-browser-clippers-and-ai-preprocessing">Approach 4</a> going forward.</p>
-<h3 id="approach-1-adapt-an-existing-open-source-self-hosted-rss-reader-eg-newsblur-or-alternatives"><a class="header" href="#approach-1-adapt-an-existing-open-source-self-hosted-rss-reader-eg-newsblur-or-alternatives">Approach 1: Adapt an Existing Open-Source Self-Hosted RSS Reader (e.g., NewsBlur or Alternatives)</a></h3>
-<p><a href="https://github.com/samuelclay/NewsBlur">NewsBlur</a> can be seen as a potential starting point or stalking horse for a starting point until something better is identified, this approach focuses on self-hosting it or a similar tool, then extending it with custom scripts for Markdown export and GitHub integration. NewsBlur is a Python/Django-based RSS reader that supports feed aggregation, story filtering (e.g., by tags, keywords, authors), and self-hosting via Docker. While it doesn’t natively export to Markdown, its open-source nature allows modification. Alternatives like FreshRSS (PHP-based, lightweight, customizable with extensions) or Miniflux (Go-based, minimalistic, supports OPML imports and API for exports) could be easier to adapt if the development of NewsBlur feels too heavy.</p>
-<h4 id="steps"><a class="header" href="#steps">Steps:</a></h4>
+                        <h1 id="the-pipeline--how-an-amateur-turns-reading-sampling-and-imaging-into-a-referral"><a class="header" href="#the-pipeline--how-an-amateur-turns-reading-sampling-and-imaging-into-a-referral">The Pipeline — how an amateur turns reading, sampling and imaging into a referral</a></h1>
+<p><em>This page used to be an assignment about building an RSS reader. It is now the operating manual for the only
+thing this project really produces: <strong>a repeatable way for a serious amateur to find out what is unknown about a
+piece of ground, and who should be paid to find out the rest.</strong></em></p>
+<p><strong>The premise.</strong> You are not a laboratory and you will not become one. You are an <strong>amateur specialist</strong> with a
+phone, a fixed box, a notebook, two plots, and a budget. Your value is not precision; it is <strong>triage</strong> — deciding
+quickly and honestly what you already know, what you can measure yourself, what nobody knows, and what deserves
+a laboratory’s time and your money. A good amateur is the person a lab wishes had sent the sample.</p>
+<p><strong>The objective, in one line.</strong> <em>Given a question about this ground, produce a claim with its source, its
+method, its uncertainty and its price — or produce a ticket that says who could answer it and what it would
+cost.</em></p>
+<hr>
+<h2 id="1-what-the-pipeline-is-for"><a class="header" href="#1-what-the-pipeline-is-for">1. What the pipeline is for</a></h2>
+<p>Four jobs. Everything below serves one of them.</p>
 <ol>
-<li><strong>Set Up the Reader</strong>: Clone and deploy NewsBlur using Docker (run <code>make nb</code> for containers including databases and web servers). For alternatives, install FreshRSS via Docker or a web server—it’s simpler with built-in mobile app support.</li>
-<li><strong>Configure Feeds</strong>: Add RSS sources for articles, paper abstracts (e.g., arXiv feeds), and newsletters. Use filters to auto-tag or highlight relevant content.</li>
-<li><strong>Extend for Export</strong>: Write a custom Python script (using libraries like feedparser for RSS parsing and markdownify for HTML-to-Markdown conversion) to query the reader’s API/database, convert saved/favorited items to raw Markdown files. Schedule this with cron jobs to run periodically.</li>
-<li><strong>Push to Inbox</strong>: Use the GitHub API (via PyGitHub library) in the script to commit Markdown files to your PKE repo’s <code>src/1.Projects/inbox</code> subfolder (create it if needed). This keeps it outside the main src but within Projects for development.</li>
-<li><strong>Curation Workflow</strong>: Manually review files in the inbox, refine them (e.g., add metadata like tags or links to SUMMARY.md), and move to appropriate src sections. For automation, integrate an LLM script (e.g., using Hugging Face models) to summarize or classify content before pushing.</li>
-<li><strong>AI Integration Path</strong>: Once stable, hook into your MCP vision by treating the inbox as a RAG (Retrieval-Augmented Generation) source for AI agents that curate and suggest additions to the mdBook.</li>
+<li><strong>Ingest what is already known.</strong> The literature, the public maps, the spectral libraries, the extension
+bulletins, the neighbour who has farmed it for forty years.</li>
+<li><strong>Produce what only you can produce.</strong> Images from your own rig, samples from your own grid, notes from your
+own boots, across your own seasons.</li>
+<li><strong>Reconcile the two.</strong> Where the map and the ground disagree, the disagreement is the finding — and it is
+usually the most valuable thing you will discover.</li>
+<li><strong>Delegate what you cannot do.</strong> Every unknown becomes a <strong>ticket</strong>: what is unknown, why it matters, what
+measurement would settle it, who can make that measurement, and what it costs.</li>
 </ol>
-<h4 id="pros"><a class="header" href="#pros">Pros:</a></h4>
-<ul>
-<li>Leverages proven RSS functionality (e.g., NewsBlur’s social features for potential collaboration).</li>
-<li>Fully open-source and customizable, aligning with your PKE principles of extensibility.</li>
-<li>Alternatives like Miniflux have APIs that make scripting easier than NewsBlur’s setup.</li>
-</ul>
-<h4 id="cons"><a class="header" href="#cons">Cons:</a></h4>
-<ul>
-<li>Self-hosting requires server resources (e.g., VPS for Docker); NewsBlur’s setup involves multiple containers, which might be overkill initially.</li>
-<li>Initial extension work needed for Markdown export.</li>
-</ul>
-<p>This builds on existing wheels like NewsBlur, as you suggested, and fits your preference for open-source tools similar to Feedly.</p>
-<h3 id="approach-2-use-no-code-integrations-with-iftttzapier-for-rss-to-github-automation"><a class="header" href="#approach-2-use-no-code-integrations-with-iftttzapier-for-rss-to-github-automation">Approach 2: Use No-Code Integrations with IFTTT/Zapier for RSS-to-GitHub Automation</a></h3>
-<p>If you want a quicker start without heavy coding, use no-code platforms like IFTTT or Zapier to handle RSS ingestion and file creation in GitHub. These can act as your “editorial funnel” by triggering on new feed items and saving them as Markdown. For a free alternative, use Actionsflow (a GitHub Actions-based Zapier clone) to keep everything in your repo ecosystem.</p>
-<h4 id="steps-1"><a class="header" href="#steps-1">Steps:</a></h4>
+<p><strong>Triage, not diagnosis, is the product.</strong> The pipeline never says “3.2% organic matter.” It says <em>“loam,
+moderate organic matter, no amendment indicated for this crop, confidence moderate, method photograph plus one
+lab sample at this point, cost so far $18.”</em> Or it says <em>“unknown — send this to a lab; here is the test, the
+price, and the question it answers.”</em></p>
+<hr>
+<h2 id="2-the-seven-stages"><a class="header" href="#2-the-seven-stages">2. The seven stages</a></h2>
+<pre><code>P0 CAPTURE      paper, map, bulletin, lab PDF, image, sensor row, conversation
+P1 NORMALISE    markdown + frontmatter: source, date, vintage, method, units, site, cost
+P2 CLAIM        one sentence, one source span, one confidence, one kill condition
+P3 RECONCILE    duplicates merged, contradictions paired, supersession recorded
+P4 FILE         PARA: 1.Projects → 2.Areas → 3.Resources → 4.Archives
+P5 VIEW         dashboard tiles over frontmatter and claims.jsonl
+P6 REFER        unknowns become tickets with a price and a named expert
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Stage</th><th>What enters</th><th>What leaves</th><th>Cheapest tool that works</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>P0</strong></td><td>a URL, a PDF, a photo, a bag</td><td>raw files, timestamped</td><td>a web clipper, a phone camera, a folder</td></tr>
+<tr><td><strong>P1</strong></td><td>raw files</td><td>one markdown note per item, frontmatter filled</td><td><code>pandoc</code>, <code>markdownify</code>, <code>exiftool</code>, a script</td></tr>
+<tr><td><strong>P2</strong></td><td>notes</td><td><code>claims.jsonl</code> rows</td><td>a human first; a local model later, gated</td></tr>
+<tr><td><strong>P3</strong></td><td>claims</td><td><code>contradictions.md</code>, dedupe list</td><td>TF-IDF cosine and a threshold</td></tr>
+<tr><td><strong>P4</strong></td><td>claims, notes</td><td>a filed book</td><td>git and the PARA folders</td></tr>
+<tr><td><strong>P5</strong></td><td>frontmatter, claims</td><td>a static dashboard</td><td>a pre-build script and <code>mdbook build</code></td></tr>
+<tr><td><strong>P6</strong></td><td>unknowns</td><td><code>tickets/</code> with price and contact</td><td>a text file and an email</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Do not build stage N+1 until stage N has run for two weeks.</strong> The pipeline that exists in outline is worth
+nothing; the one that filed forty rows is worth everything.</p>
+<hr>
+<h2 id="3-reuse-what-you-are-allowed-to-stand-on"><a class="header" href="#3-reuse-what-you-are-allowed-to-stand-on">3. Reuse: what you are allowed to stand on</a></h2>
+<p>An amateur’s chief failure is re-deriving what is already settled. The rule is blunt: <strong>if a standard method, a
+curated library or a published implementation exists, use it, cite the version, and spend your time on your own
+ground instead.</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>What you need</th><th>What already exists</th><th>How you use it</th></tr>
+</thead>
+<tbody>
+<tr><td>Soil maps for your parcel</td><td><strong>USDA-NRCS SSURGO / gSSURGO</strong>, via Web Soil Survey or Soil Data Access</td><td>prior for every grid point; the disagreement with your samples is a finding</td></tr>
+<tr><td>Global property surfaces</td><td><strong>SoilGrids</strong>, <strong>OpenLandMap</strong>, <strong>POLARIS</strong> (US)</td><td>coarse prior; never a label</td></tr>
+<tr><td>Spectra and their chemistry</td><td><strong>KSSL mid-infrared library</strong>, <strong>Open Soil Spectral Library (OSSL)</strong></td><td>calibration transfer, and the baseline your own model must beat</td></tr>
+<tr><td>Methods, verbatim</td><td>USDA-NRCS Soil Survey Handbook, hydrometer and loss-on-ignition standards, FAO soil description guidelines</td><td>follow the published procedure; report your deviation</td></tr>
+<tr><td>Microbial context</td><td><strong>NEON</strong>, <strong>MGnify</strong>, <strong>NCBI SRA</strong>, <strong>JGI IMG/M</strong>, <strong>UNITE</strong>, <strong>SILVA</strong>, <strong>MycoCosm</strong></td><td>reference data and protocols; not your ground</td></tr>
+<tr><td>Crop and land-use history</td><td><strong>NASS Cropland Data Layer</strong>, county records, tile maps, old aerial photos</td><td>the archaeology of a parcel</td></tr>
+<tr><td>Weather that happened</td><td><strong>NOAA GHCN</strong>, state mesonets</td><td>frost dates, growing-degree days, drought years — no projections</td></tr>
+<tr><td>Models and weights</td><td>ImageNet backbones via <code>timm</code>, Prithvi and Clay for landscape context, published distillation and quantisation recipes</td><td>fine-tune, distil, calibrate; never pre-train</td></tr>
+<tr><td>Analysis code</td><td><code>soilDB</code>/<code>aqp</code> (R), <code>prospectr</code>/<code>specio</code>, <code>scikit-learn</code>, OpenCV</td><td>the baseline and the pipeline</td></tr>
+<tr><td>Expert eyes</td><td>county extension offices, NRCS field staff, university soil labs, the state soil survey, local agronomists</td><td>a conversation costs less than a wrong season</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>What you may not reuse:</strong> other people’s conclusions as your labels. A model trained on SoilGrids learns
+SoilGrids. Every public number enters the pipeline as a <strong>claim with a source</strong>, never as a measurement of your
+ground.</p>
+<hr>
+<h2 id="4-connecting-to-professionals-without-wasting-their-time"><a class="header" href="#4-connecting-to-professionals-without-wasting-their-time">4. Connecting to professionals without wasting their time</a></h2>
+<p>The amateur’s second failure is asking a busy scientist an unanswerable question. The pipeline exists to make
+the question answerable before it is asked.</p>
+<p><strong>What a researcher or lab actually needs from you</strong>, in this order:</p>
 <ol>
-<li><strong>Set Up Triggers</strong>: In Zapier/IFTTT, create a “Zap” or “Applet” with RSS as the trigger (e.g., new item in a feed from arXiv or newsletters). Filter by keywords to capture only pertinent content.</li>
-<li><strong>Convert to Markdown</strong>: Use built-in formatters or a intermediate step (e.g., Zapier’s code block with JavaScript) to extract title, summary, and content, then format as basic Markdown (e.g., <code># Title\n\nExcerpt...</code>).</li>
-<li><strong>Push to GitHub</strong>: Connect to GitHub integration to create a new file in your PKE repo (e.g., <code>src/1.Projects/inbox/new-article.md</code>). IFTTT has direct RSS-to-GitHub applets for creating issues or commits; Zapier can append to files or create pull requests.</li>
-<li><strong>Inbox Management</strong>: Files land in the inbox for manual review. Use GitHub Actions in your repo to auto-label or notify you of new files.</li>
-<li><strong>Enhance with Scripts</strong>: For better Markdown quality, add a custom GitHub Action (e.g., from repos like keiranlovett/rss-feed-to-markdown) that runs on push to refine files.</li>
-<li><strong>Towards Automation</strong>: Upgrade to AI-assisted curation by integrating Zapier with an LLM API (e.g., OpenAI) to summarize/refine before saving. This aligns with your MCP goal, where the mdBook becomes context for AI-driven filtering.</li>
+<li><strong>Coordinates and design.</strong> Where, how many, how deep, how selected. Preferential sampling is the first
+reason a dataset is discarded.</li>
+<li><strong>Methods with versions.</strong> Which hydrometer procedure, which loss-on-ignition temperature and duration,
+which instrument. A method without a citation is a rumour.</li>
+<li><strong>Units and detection limits.</strong> Including how censored values were reported.</li>
+<li><strong>The raw data plus the derived numbers</strong>, and the checksums.</li>
+<li><strong>The images, with their rig protocol and a colour card in every frame.</strong></li>
+<li><strong>The question you want answered</strong>, stated as a test, not as a hope.</li>
 </ol>
-<h4 id="pros-1"><a class="header" href="#pros-1">Pros:</a></h4>
+<p><strong>What you get back, if you have done the above:</strong> an answer that costs them ten minutes instead of a day. That
+is the exchange rate of citizen science, and it is entirely under your control.</p>
+<p><strong>Where to look, in descending order of usefulness:</strong></p>
 <ul>
-<li>Minimal setup time; no self-hosting needed.</li>
-<li>Handles automation like saving abstracts or newsletters out-of-the-box.</li>
-<li>Free tiers available (e.g., IFTTT for basic RSS triggers); Actionsflow is fully free and GitHub-native.</li>
+<li>your <strong>county extension office</strong> and the regional <strong>NRCS soil scientist</strong> — free, local, and used to farmers;</li>
+<li>a <strong>state university soil lab</strong> — paid tests plus a person who will read your design if it is tidy;</li>
+<li><strong>professional societies</strong> and their local meetings — the cheapest expert conversation in existence;</li>
+<li><strong>open-science communities</strong> around OSSL, NEON and the soil biodiversity groups — they want your data if it is
+well documented;</li>
+<li><strong>published authors</strong>, by email, with one specific question and your methods attached.</li>
 </ul>
-<h4 id="cons-1"><a class="header" href="#cons-1">Cons:</a></h4>
+<p><strong>The etiquette, written down because it is part of the pipeline:</strong> one question, one page, methods attached,
+offer the data, accept “no”, and never send a dataset you have not checked yourself.</p>
+<hr>
+<h2 id="5-tiers-what-capability-each-budget-actually-buys"><a class="header" href="#5-tiers-what-capability-each-budget-actually-buys">5. Tiers: what capability each budget actually buys</a></h2>
+<p>The same pipeline, four sizes. <strong>Capability per dollar, not features per dollar.</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Tier</th><th>Spend</th><th>What you get</th><th>What you cannot do</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>T0 · Curious</strong></td><td><strong>under $500</strong></td><td>Public maps and libraries, your phone, a home-made box, hand texture, ten samples to a lab if you stretch. E0 and E1 only</td><td>Cross-plot generalisation; spectral work; anything needing a second season</td></tr>
+<tr><td><strong>T1 · Amateur</strong></td><td><strong>~$2,000</strong></td><td>A proper rig, 12–20 lab samples, cheap probes, cloud GPU by the hour. A baseline with intervals, a first triage model, a refusal test</td><td>A defensible learning curve; spectral transfer; four-season drift</td></tr>
+<tr><td><strong>T2 · Serious amateur</strong></td><td><strong>~$5,000</strong></td><td>40 lab samples, two rigs, four seasonal visits, spectral subset, rented GPU, a dashboard that answers questions</td><td>Large sweeps; on-plot spectrometry; anything needing a second site</td></tr>
+<tr><td><strong>T3 · Farm lab</strong></td><td><strong>~$10,000</strong></td><td>Everything in T2 plus a local ROCm machine or equivalent compute, backup and power, a second site or a deeper spectral arm, and money left for the second lab batch</td><td>Laboratory-grade precision; multi-year trials; anything needing staff</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>The honest ordering, at every tier.</strong> Rig before GPU. Ground truth before capacity. Classical baseline before
+deep model. Splits by grid point before any metric. Refusal logic before deployment. <strong>A $2,000 amateur who has
+sampled properly will out-learn a $10,000 amateur who has not.</strong></p>
+<hr>
+<h2 id="6-the-unknown-registry-how-triage-becomes-a-referral"><a class="header" href="#6-the-unknown-registry-how-triage-becomes-a-referral">6. The unknown registry: how triage becomes a referral</a></h2>
+<p>Every honest system produces a list of things it cannot answer. That list is the most valuable artifact in this
+project, because it is the shopping list for science.</p>
+<p><strong><code>tickets/</code> — one file per unknown.</strong> Each ticket has seven fields, and a ticket without all seven is not a
+ticket:</p>
+<pre><code>unknown:        what we do not know, as a sentence
+why it matters: the decision it blocks, and what a wrong guess costs
+best current:   the best available answer, with its source and its confidence
+to settle:      the measurement, the method, the precision required
+who can do it:  a lab, a university group, a company, a cheaper field method
+price and time: what it costs, and how long it takes
+kill condition: what result would make us stop caring
+</code></pre>
+<p><strong>A worked example, for the garden plot:</strong></p>
+<blockquote>
+<p><strong>unknown:</strong> is the garden plot compacted below 20 cm, or is the resistance from stones and moisture?
+<strong>why it matters:</strong> if compacted, deep tillage or daikon radish this autumn; if not, doing nothing is correct and cheaper.
+<strong>best current:</strong> penetrometer profiles, 5 per plot, twice, at two moisture states — suggestive, not decisive.
+<strong>to settle:</strong> bulk density by core at 20–30 cm on 12 points, plus a profile description by a soil scientist.
+<strong>who can do it:</strong> the state university soil lab (or a hired soil scientist for one afternoon).
+<strong>price and time:</strong> $260–$600 and about three weeks.
+<strong>kill condition:</strong> if bulk density at 20–30 cm is within the normal range for the texture class, the compaction story is dead.</p>
+</blockquote>
+<p><strong>Five good tickets beat fifty measurements.</strong> They are also what you send when you write to a researcher: not a
+data dump and a hope, but a specific unknown with a method, a price, and a reason.</p>
+<hr>
+<h2 id="7-what-the-pipeline-deliberately-is-not"><a class="header" href="#7-what-the-pipeline-deliberately-is-not">7. What the pipeline deliberately is not</a></h2>
 <ul>
-<li>Limited customization (e.g., Zapier might not handle complex Markdown conversion perfectly).</li>
-<li>Dependency on third-party services, which contrasts with your open-source preference—mitigate with Actionsflow.</li>
+<li><strong>Not a social-media reader.</strong> The original assignment — RSS, clippers, inboxes — survives as P0, the least
+interesting stage. The value is in P2 through P6.</li>
+<li><strong>Not a platform.</strong> One machine, one static site, one operator. No users, no accounts, no service.</li>
+<li><strong>Not a replacement for a laboratory.</strong> The last stage exists because it is not.</li>
+<li><strong>Not a claim of expertise.</strong> The pipeline’s honesty is what makes an amateur credible: every claim carries
+its source, its method, its uncertainty, and the name of the test that would kill it.</li>
+<li><strong>Not finished.</strong> The pipeline is pruned every year; a stage that costs more than it returns is deleted, and
+the deletion is recorded.</li>
 </ul>
-<p>This is ideal for prototyping your funnel before building custom elements.</p>
-<h3 id="approach-3-build-a-custom-script-based-pipeline-with-python-and-github-actions"><a class="header" href="#approach-3-build-a-custom-script-based-pipeline-with-python-and-github-actions">Approach 3: Build a Custom Script-Based Pipeline with Python and GitHub Actions</a></h3>
-<p>For full control within your mdBook ecosystem, create a bespoke pipeline using Python scripts and GitHub Actions. This leverages your PKE repo directly, treating the inbox as a staging area in <code>src/1.Projects</code>. Tools like feedparser (for RSS) and GitHub Actions ensure it’s automated and extensible.</p>
-<h4 id="steps-2"><a class="header" href="#steps-2">Steps:</a></h4>
-<ol>
-<li><strong>Script Development</strong>: Write a Python script using feedparser to fetch RSS feeds, markdownify to convert HTML content to Markdown, and frontmatter to add metadata (e.g., source URL, date). Save as individual .md files locally.</li>
-<li><strong>Scheduling</strong>: Run the script via cron on a local machine/server or as a GitHub Action workflow (e.g., scheduled daily). Use repos like myquay/feedmd as a base—it’s a CLI for converting feeds to Markdown digests.</li>
-<li><strong>GitHub Integration</strong>: In the script or Action, use Git commands or the GitHub API to push files to <code>src/1.Projects/inbox</code>. Configure the workflow to commit only if new content matches criteria (e.g., via regex filters).</li>
-<li><strong>Review Process</strong>: Use mdBook’s preview server to view inbox files separately. Manually move refined files to src and update SUMMARY.md.</li>
-<li><strong>Automation Evolution</strong>: Add AI layers (e.g., integrate with torch or sympy for content analysis) to auto-curate: classify relevance, generate summaries, or even propose SUMMARY.md updates. This directly supports your vision of the mdBook as a foundation model, where scripts feed into MCP for AI-assisted engineering.</li>
-<li><strong>Expansion</strong>: Incorporate email newsletters via IMAP parsing in the script, or web scraping for non-RSS sources.</li>
-</ol>
-<h4 id="pros-2"><a class="header" href="#pros-2">Pros:</a></h4>
-<ul>
-<li>Highly tailored to PKE’s structure (e.g., P.A.R.A. organization) and your AI goals.</li>
-<li>No external hosting; runs on GitHub for free.</li>
-<li>Easy to version-control the pipeline itself in the repo.</li>
-</ul>
-<h4 id="cons-2"><a class="header" href="#cons-2">Cons:</a></h4>
-<ul>
-<li>Requires scripting knowledge, though starting with existing repos minimizes this.</li>
-<li>Manual setup for feeds and filters initially.</li>
-</ul>
-<p>This approach emphasizes deliberate workflow, as mdBook lacks plugins, and scales to your automated curation objective.</p>
-<h3 id="approach-4-hybrid-mdbook-centric-system-with-browser-clippers-and-ai-preprocessing"><a class="header" href="#approach-4-hybrid-mdbook-centric-system-with-browser-clippers-and-ai-preprocessing">Approach 4: Hybrid mdBook-Centric System with Browser Clippers and AI Preprocessing</a></h3>
-<p>To stay as close as possible to mdBook without external readers, use browser-based clippers combined with scripts for ingestion. This treats your toolchain as an “editorial funnel” extension of mdBook, potentially forking mdBook for custom preprocessors later.</p>
-<h4 id="steps-3"><a class="header" href="#steps-3">Steps:</a></h4>
-<ol>
-<li><strong>Clipping Tools</strong>: Use open-source clippers like MarkDownload (browser extension that saves web pages as Markdown) or adapt Obsidian’s web clipper. Configure to save clips to a local folder synced with GitHub (e.g., via Git).</li>
-<li><strong>RSS Integration</strong>: Pair with a simple RSS poller script (Python with feedparser) that fetches items, uses requests to get full content, converts to Markdown, and saves to the synced inbox.</li>
-<li><strong>GitHub Sync</strong>: Use GitHub Desktop or Actions to pull/push the inbox folder in <code>src/1.Projects</code>.</li>
-<li><strong>Preprocessing</strong>: Develop a Rust-based mdBook preprocessor (as hinted in your curriculum’s Phase 4) to scan the inbox, apply AI filters (e.g., via local models), and suggest integrations into SUMMARY.md.</li>
-<li><strong>Full Automation</strong>: Evolve to use IFTTT for clipping triggers or Zapier for RSS, but route everything through scripts that enforce curation rules.</li>
-<li><strong>MCP Tie-In</strong>: Design the pipeline to output structured data (e.g., YAML frontmatter in MD files) that serves as context for AI models in your MCP infrastructure.</li>
-</ol>
-<h4 id="pros-3"><a class="header" href="#pros-3">Pros:</a></h4>
-<ul>
-<li>Keeps everything within mdBook’s ecosystem, per your preference.</li>
-<li>Flexible for non-RSS sources like emails or abstracts.</li>
-<li>Directly advances your AI-assisted knowledge engineering goal.</li>
-</ul>
-<h4 id="cons-3"><a class="header" href="#cons-3">Cons:</a></h4>
-<ul>
-<li>More fragmented initially (clipper + scripts vs. unified reader).</li>
-<li>Requires building/forking mdBook extensions for seamless integration.</li>
-</ul>
-<p>These approaches start simple (no-code) and scale to complex (custom AI), aligning with your 100-day PKE curriculum’s phases—e.g., foundation in Phase 1, deep learning in Phase 2, and synthesis in Phase 4. Begin with Approach 2 for quick wins, then transition to 3 or 1 for longevity.</p>
+<p><strong>The measure of the pipeline is not how much it collects. It is how often it produces a claim a stranger can
+check, or a ticket a scientist can answer.</strong></p>
 
                     </main>
 

@@ -1,110 +1,223 @@
-# References
+# References — an annotated bibliography for a serious amateur
 
-1. How to Increase Knowledge Productivity: Combine the Zettelkasten ..., accessed August 12, 2025, [https://zettelkasten.de/posts/building-a-second-brain-and-zettelkasten/](https://zettelkasten.de/posts/building-a-second-brain-and-zettelkasten/)  
-2. My Personal Knowledge Management System As a Software ..., accessed August 12, 2025, [https://thewordyhabitat.com/my-personal-knowledge-management-system/](https://thewordyhabitat.com/my-personal-knowledge-management-system/)  
-3. Personal Knowledge Management (PKM) \- Data Engineering Blog, accessed August 12, 2025, [https://www.ssp.sh/brain/personal-knowledge-management-pkm/](https://www.ssp.sh/brain/personal-knowledge-management-pkm/)  
-4. Combine Your Second Brain with Zettelkasten \- Sudo Science, accessed August 12, 2025, [https://sudoscience.blog/2024/12/27/combine-your-second-brain-with-zettelkasten/](https://sudoscience.blog/2024/12/27/combine-your-second-brain-with-zettelkasten/)  
-5. FOR COMPARISON with mdBook ... Obsidian \- Sharpen your thinking, accessed August 12, 2025, [https://obsidian.md/](https://obsidian.md/)  
-6. FOR COMPARISON with mdBook... Developers \- Obsidian Help, accessed August 12, 2025, [https://help.obsidian.md/developers](https://help.obsidian.md/developers)  
-7. FOR COMPARISON with mdBook ... Home \- Developer Documentation \- Obsidian, accessed August 12, 2025, [https://docs.obsidian.md/Home](https://docs.obsidian.md/Home)  
-8. Managing my personal knowledge base · tkainrad, accessed August 12, 2025, [https://tkainrad.dev/posts/managing-my-personal-knowledge-base/](https://tkainrad.dev/posts/managing-my-personal-knowledge-base/)  
-9. Engineering \- Notion, accessed August 12, 2025, [https://www.notion.com/help/guides/category/engineering](https://www.notion.com/help/guides/category/engineering)  
-10. Junior to senior: An action plan for engineering career success ..., accessed August 12, 2025, [https://github.com/readme/guides/engineering-career-success](https://github.com/readme/guides/engineering-career-success)  
-11. AswinBarath/AswinBarath: A quick bio about myself \- GitHub, accessed August 12, 2025, [https://github.com/AswinBarath/AswinBarath](https://github.com/AswinBarath/AswinBarath)  
-12. What Is Hugging Face? | Coursera, accessed August 12, 2025, [https://www.coursera.org/articles/what-is-hugging-face](https://www.coursera.org/articles/what-is-hugging-face)  
-13. Hugging Face : Revolutionizing AI Collaboration in the Machine Learning Community | by Yuvraj kakkar | Medium, accessed August 12, 2025, [https://medium.com/@yuvrajkakkar1/hugging-face-revolutionizing-ai-collaboration-in-the-machine-learning-community-28d9c6e94ddb](https://medium.com/@yuvrajkakkar1/hugging-face-revolutionizing-ai-collaboration-in-the-machine-learning-community-28d9c6e94ddb)  
-14. "Operator-Based Machine Intelligence: A Hilbert Space Framework ..., accessed August 12, 2025, [https://www.reddit.com/r/singularity/comments/1mkwxzk/operatorbased\_machine\_intelligence\_a\_hilbert/](https://www.reddit.com/r/singularity/comments/1mkwxzk/operatorbased_machine_intelligence_a_hilbert/)  
-15. \[2505.23723\] ML-Agent: Reinforcing LLM Agents for Autonomous Machine Learning Engineering \- arXiv, accessed August 12, 2025, [https://arxiv.org/abs/2505.23723](https://arxiv.org/abs/2505.23723)  
-16. Getting Started with Papers With Code – IT Exams Training ..., accessed August 12, 2025, [https://www.pass4sure.com/blog/getting-started-with-papers-with-code/](https://www.pass4sure.com/blog/getting-started-with-papers-with-code/)  
-17. Wolfram Mathematica: Modern Technical Computing, accessed August 12, 2025, [https://www.wolfram.com/mathematica/](https://www.wolfram.com/mathematica/)  
-18. Mathematica & Wolfram Language Tutorial: Fast Intro for Math Students, accessed August 12, 2025, [https://www.wolfram.com/language/fast-introduction-for-math-students/en/](https://www.wolfram.com/language/fast-introduction-for-math-students/en/)  
-19. How to start a tech blog in 6 steps \- Wix.com, accessed August 12, 2025, [https://www.wix.com/blog/how-to-start-a-tech-blog](https://www.wix.com/blog/how-to-start-a-tech-blog)  
-20. How to Start a Tech Blog: Easy Guide for Beginners \- WPZOOM, accessed August 12, 2025, [https://www.wpzoom.com/blog/how-to-start-tech-blog/](https://www.wpzoom.com/blog/how-to-start-tech-blog/)  
-21. Networking for Engineers: 8 Strategies to Expand Your Professional ..., accessed August 12, 2025, [https://staffing.trimech.com/networking-for-engineers-8-strategies-to-expand-your-professional-circle/](https://staffing.trimech.com/networking-for-engineers-8-strategies-to-expand-your-professional-circle/)  
-22. Mastering Networking as a Software Developer: Strategies for Success : r/software\_soloprenures \- Reddit, accessed August 12, 2025, [https://www.reddit.com/r/software\_soloprenures/comments/1m363gv/mastering\_networking\_as\_a\_software\_developer/](https://www.reddit.com/r/software_soloprenures/comments/1m363gv/mastering_networking_as_a_software_developer/)  
-23. The Software Developer's Guide to Networking \- Simple Programmer, accessed August 12, 2025, [https://simpleprogrammer.com/software-developers-networking/](https://simpleprogrammer.com/software-developers-networking/)  
-24. Participating in Open Source Communities \- Linux Foundation, accessed August 12, 2025, [https://www.linuxfoundation.org/resources/open-source-guides/participating-in-open-source-communities](https://www.linuxfoundation.org/resources/open-source-guides/participating-in-open-source-communities)  
-25. How To Grow Your Career With a Software Engineering Mentor \- Springboard, accessed August 12, 2025, [https://www.springboard.com/blog/software-engineering/software-engineer-mentor/](https://www.springboard.com/blog/software-engineering/software-engineer-mentor/)  
-26. Where to Find a Software Engineer Mentor (and How to Benefit From Them) | HackerNoon, accessed August 12, 2025, [https://hackernoon.com/where-to-find-a-software-engineer-mentor-and-how-to-benefit-from-them](https://hackernoon.com/where-to-find-a-software-engineer-mentor-and-how-to-benefit-from-them)  
-27. Improve your open source development impact | TODO Group // Talk ..., accessed August 12, 2025, [https://todogroup.org/resources/guides/improve-your-open-source-development-impact/](https://todogroup.org/resources/guides/improve-your-open-source-development-impact/)  
-28. Self-Directed Learning: A Four-Step Process | Centre for Teaching ..., accessed August 12, 2025, [https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/self-directed-learning-four-step-process](https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/self-directed-learning-four-step-process)  
-29. 25 New Technology Trends for 2025 \- Simplilearn.com, accessed August 12, 2025, [https://www.simplilearn.com/top-technology-trends-and-jobs-article](https://www.simplilearn.com/top-technology-trends-and-jobs-article)  
-30. Emerging Technology Trends \- J.P. Morgan, accessed August 12, 2025, [https://www.jpmorgan.com/content/dam/jpmorgan/documents/technology/jpmc-emerging-technology-trends-report.pdf](https://www.jpmorgan.com/content/dam/jpmorgan/documents/technology/jpmc-emerging-technology-trends-report.pdf)  
-31. 5 AI Trends Shaping Innovation and ROI in 2025 | Morgan Stanley, accessed August 12, 2025, [https://www.morganstanley.com/insights/articles/ai-trends-reasoning-frontier-models-2025-tmt](https://www.morganstanley.com/insights/articles/ai-trends-reasoning-frontier-models-2025-tmt)  
-32. Llamaindex RAG Tutorial | IBM, accessed August 12, 2025, [https://www.ibm.com/think/tutorials/llamaindex-rag](https://www.ibm.com/think/tutorials/llamaindex-rag)  
-33. Build Your First AI Application Using LlamaIndex\! \- DEV Community, accessed August 12, 2025, [https://dev.to/pavanbelagatti/build-your-first-ai-application-using-llamaindex-1f9](https://dev.to/pavanbelagatti/build-your-first-ai-application-using-llamaindex-1f9)  
-34. LlamaIndex \- LlamaIndex, accessed August 12, 2025, [https://docs.llamaindex.ai/](https://docs.llamaindex.ai/)  
-35. Fine-Tuning LLMs: A Guide With Examples | DataCamp, accessed August 12, 2025, [https://www.datacamp.com/tutorial/fine-tuning-large-language-models](https://www.datacamp.com/tutorial/fine-tuning-large-language-models)  
-36. The Ultimate Guide to LLM Fine Tuning: Best Practices & Tools \- Lakera AI, accessed August 12, 2025, [https://www.lakera.ai/blog/llm-fine-tuning-guide](https://www.lakera.ai/blog/llm-fine-tuning-guide)  
-37. Fine-tuning LLMs Guide | Unsloth Documentation, accessed August 12, 2025, [https://docs.unsloth.ai/get-started/fine-tuning-llms-guide](https://docs.unsloth.ai/get-started/fine-tuning-llms-guide)  
-38. Building AI Agents Using LangChain and OpenAI APIs: A Step-by ..., accessed August 12, 2025, [https://sen-abby.medium.com/building-ai-agents-using-langchain-47ba4012a8a1](https://sen-abby.medium.com/building-ai-agents-using-langchain-47ba4012a8a1)  
-39. LangGraph \- LangChain, accessed August 12, 2025, [https://www.langchain.com/langgraph](https://www.langchain.com/langgraph)  
-40. Build an Agent \- ️ LangChain, accessed August 12, 2025, [https://python.langchain.com/docs/tutorials/agents/](https://python.langchain.com/docs/tutorials/agents/)  
-41. With AI at the core, Heizen has a new model for software development at scale, accessed August 12, 2025, [https://economictimes.indiatimes.com/small-biz/security-tech/technology/with-ai-at-the-core-heizen-has-a-new-model-for-software-development-at-scale/articleshow/123156453.cms](https://economictimes.indiatimes.com/small-biz/security-tech/technology/with-ai-at-the-core-heizen-has-a-new-model-for-software-development-at-scale/articleshow/123156453.cms)  
-42. 10 Best AI code generators in 2025 \[Free & Paid\] \- Pieces App, accessed August 12, 2025, [https://pieces.app/blog/9-best-ai-code-generation-tools](https://pieces.app/blog/9-best-ai-code-generation-tools)  
-43. Generative AI In Software Development Life Cycle (SDLC) \- V2Soft, accessed August 12, 2025, [https://www.v2soft.com/blogs/generative-ai-in-sdlc](https://www.v2soft.com/blogs/generative-ai-in-sdlc)  
-44. How an AI-enabled software product development life cycle will fuel innovation \- McKinsey, accessed August 12, 2025, [https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/how-an-ai-enabled-software-product-development-life-cycle-will-fuel-innovation](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/how-an-ai-enabled-software-product-development-life-cycle-will-fuel-innovation)  
-45. Generative AI in SDLC: Can GenAI Be Utilized throughout the Software Development Life Cycle? \- EPAM Startups & SMBs, accessed August 12, 2025, [https://startups.epam.com/blog/generative-ai-in-sdlc](https://startups.epam.com/blog/generative-ai-in-sdlc)  
-46. Future of Data Engineering: Trends for 2025 \- Closeloop Technologies, accessed August 12, 2025, [https://closeloop.com/blog/data-engineering-key-trends-to-watch/](https://closeloop.com/blog/data-engineering-key-trends-to-watch/)  
-47. Tutorial \- MLflow, accessed August 12, 2025, [https://www.mlflow.org/docs/2.7.1/tutorials-and-examples/tutorial.html](https://www.mlflow.org/docs/2.7.1/tutorials-and-examples/tutorial.html)  
-48. 10 MLOps Projects Ideas for Beginners to Practice in 2025 \- ProjectPro, accessed August 12, 2025, [https://www.projectpro.io/article/mlops-projects-ideas/486](https://www.projectpro.io/article/mlops-projects-ideas/486)  
-49. Tutorials and Examples \- MLflow, accessed August 12, 2025, [https://mlflow.org/docs/latest/ml/tutorials-and-examples/](https://mlflow.org/docs/latest/ml/tutorials-and-examples/)  
-50. Your First MLflow Model: Complete Tutorial, accessed August 12, 2025, [https://mlflow.org/docs/latest/ml/getting-started/logging-first-model/](https://mlflow.org/docs/latest/ml/getting-started/logging-first-model/)  
-51. End-to-End MLOps Pipeline: A Comprehensive Project ..., accessed August 12, 2025, [https://www.geeksforgeeks.org/machine-learning/end-to-end-mlops-pipeline-a-comprehensive-project/](https://www.geeksforgeeks.org/machine-learning/end-to-end-mlops-pipeline-a-comprehensive-project/)  
-52. Snowflake Data Mesh: The Ultimate Setup Guide (2025) \- Atlan, accessed August 12, 2025, [https://atlan.com/snowflake-data-mesh-how-to-guide/](https://atlan.com/snowflake-data-mesh-how-to-guide/)  
-53. What Is Data Mesh? Complete Tutorial \- Confluent Developer, accessed August 12, 2025, [https://developer.confluent.io/courses/data-mesh/intro/](https://developer.confluent.io/courses/data-mesh/intro/)  
-54. Data Mesh Implementation: Your Blueprint for a Successful Launch \- Ascend.io, accessed August 12, 2025, [https://www.ascend.io/blog/data-mesh-implementation-your-blueprint-for-a-successful-launch](https://www.ascend.io/blog/data-mesh-implementation-your-blueprint-for-a-successful-launch)  
-55. Ten More Top Emerging Technologies In 2025 \- Forrester, accessed August 12, 2025, [https://www.forrester.com/report/ten-more-top-emerging-technologies-in-2025/RES183100](https://www.forrester.com/report/ten-more-top-emerging-technologies-in-2025/RES183100)  
-56. What Is Quantum Computing? | IBM, accessed August 12, 2025, [https://www.ibm.com/think/topics/quantum-computing](https://www.ibm.com/think/topics/quantum-computing)  
-57. Introduction to Qiskit | IBM Quantum Documentation, accessed August 12, 2025, [https://quantum.cloud.ibm.com/docs/guides/](https://quantum.cloud.ibm.com/docs/guides/)  
-58. Quantum computing \- Wikipedia, accessed August 12, 2025, [https://en.wikipedia.org/wiki/Quantum\_computing](https://en.wikipedia.org/wiki/Quantum_computing)  
-59. Introduction to quantum computing, accessed August 12, 2025, [https://thequantuminsider.com/introduction-to-quantum-computing/](https://thequantuminsider.com/introduction-to-quantum-computing/)  
-60. Introduction to Qiskit | IBM Quantum Documentation, accessed August 12, 2025, [https://quantum.cloud.ibm.com/docs/guides](https://quantum.cloud.ibm.com/docs/guides)  
-61. How do people do Open Source Contributions ? : r/csharp \- Reddit, accessed August 12, 2025, [https://www.reddit.com/r/csharp/comments/1bxprbo/how\_do\_people\_do\_open\_source\_contributions/](https://www.reddit.com/r/csharp/comments/1bxprbo/how_do_people_do_open_source_contributions/)  
-62. Good First Issue: Make your first open-source contribution, accessed August 12, 2025, [https://goodfirstissue.dev/](https://goodfirstissue.dev/)  
-63. For Good First Issue | Make your next open-source contribution matter. \- GitHub, accessed August 12, 2025, [https://forgoodfirstissue.github.com/](https://forgoodfirstissue.github.com/)  
-64. MunGell/awesome-for-beginners: A list of awesome beginners-friendly projects. \- GitHub, accessed August 12, 2025, [https://github.com/MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners)  
-65. For Good First Issue: Introducing a new way to contribute \- The GitHub Blog, accessed August 12, 2025, [https://github.blog/open-source/social-impact/for-good-first-issue-introducing-a-new-way-to-contribute/](https://github.blog/open-source/social-impact/for-good-first-issue-introducing-a-new-way-to-contribute/)  
-66. How to Contribute to Open Source, accessed August 12, 2025, [https://opensource.guide/how-to-contribute/](https://opensource.guide/how-to-contribute/)  
-67. Find Open Source Projects to Contribute: A Developer's Guide, accessed August 12, 2025, [https://osssoftware.org/blog/find-open-source-projects-to-contribute-a-developers-guide/](https://osssoftware.org/blog/find-open-source-projects-to-contribute-a-developers-guide/)  
-68. A Software Developer's Guide to Writing \- DEV Community, accessed August 12, 2025, [https://dev.to/tyaga001/a-software-developers-guide-to-writing-bgj](https://dev.to/tyaga001/a-software-developers-guide-to-writing-bgj)  
-69. Building an Online Presence In Tech 101 \- SheCanCode, accessed August 12, 2025, [https://shecancode.io/building-an-online-presence-in-tech-101/](https://shecancode.io/building-an-online-presence-in-tech-101/)  
-70. How to write a coding tutorial | Yost's Posts, accessed August 12, 2025, [https://www.ryanjyost.com/how-to-write-a-coding-tutorial/](https://www.ryanjyost.com/how-to-write-a-coding-tutorial/)  
-71. Creating the Best Video Programming Tutorials | Vue Mastery, accessed August 12, 2025, [https://www.vuemastery.com/blog/creating-the-best-video-programming-tutorials/](https://www.vuemastery.com/blog/creating-the-best-video-programming-tutorials/)  
-72. A tutorial on creating coding tutorials \- LogRocket Blog, accessed August 12, 2025, [https://blog.logrocket.com/a-tutorial-on-creating-front-end-tutorials-2b13d8e94df9/](https://blog.logrocket.com/a-tutorial-on-creating-front-end-tutorials-2b13d8e94df9/)  
-73. How to Create a Technical Video Tutorial | Elastic Blog, accessed August 12, 2025, [https://www.elastic.co/blog/elastic-contributor-program-how-to-create-a-video-tutorial](https://www.elastic.co/blog/elastic-contributor-program-how-to-create-a-video-tutorial)  
-74. How to Make Engaging Programming Videos \- Real Python, accessed August 12, 2025, [https://realpython.com/how-to-make-programming-videos/](https://realpython.com/how-to-make-programming-videos/)  
-75. One-on-one mentorship with software engineers \- CodePath, accessed August 12, 2025, [https://www.codepath.org/career-services/mentorship](https://www.codepath.org/career-services/mentorship)  
-76. Find a Software Engineering mentor \- MentorCruise, accessed August 12, 2025, [https://mentorcruise.com/filter/softwareengineering/](https://mentorcruise.com/filter/softwareengineering/)  
-77. Logseq vs. Obsidian: first impressions \- Share & showcase, accessed August 13, 2025, [https://forum.obsidian.md/t/logseq-vs-obsidian-first-impressions/56854](https://forum.obsidian.md/t/logseq-vs-obsidian-first-impressions/56854)  
-78. 6 ways Logseq is the perfect Obsidian alternative \- XDA Developers, accessed August 13, 2025, [https://www.xda-developers.com/ways-logseq-is-the-perfect-obsidian-alternative/](https://www.xda-developers.com/ways-logseq-is-the-perfect-obsidian-alternative/)  
-79. Electron vs Tauri \- Coditation, accessed August 13, 2025, [https://www.coditation.com/blog/electron-vs-tauri](https://www.coditation.com/blog/electron-vs-tauri)  
-80. Framework Wars: Tauri vs Electron vs Flutter vs React Native \- Moon Technolabs, accessed August 13, 2025, [https://www.moontechnolabs.com/blog/tauri-vs-electron-vs-flutter-vs-react-native/](https://www.moontechnolabs.com/blog/tauri-vs-electron-vs-flutter-vs-react-native/)  
-81. Modular: A Fast, Scalable Gen AI Inference Platform, accessed August 13, 2025, [https://www.modular.com/](https://www.modular.com/)  
-82. MAX: AI Compute Platform \- Modular, accessed August 13, 2025, [https://www.modular.com/max](https://www.modular.com/max)  
-83. apache beam vs apache kafka: Which Tool is Better for Your Next Project? \- ProjectPro, accessed August 13, 2025, [https://www.projectpro.io/compare/apache-beam-vs-apache-kafka](https://www.projectpro.io/compare/apache-beam-vs-apache-kafka)  
-84. Apache Beam over Apache Kafka Stream processing \- Codemia, accessed August 13, 2025, [https://codemia.io/knowledge-hub/path/apache\_beam\_over\_apache\_kafka\_stream\_processing](https://codemia.io/knowledge-hub/path/apache_beam_over_apache_kafka_stream_processing)  
-85. Apache Beam: Introduction to Batch and Stream Data Processing \- Confluent, accessed August 13, 2025, [https://www.confluent.io/learn/apache-beam/](https://www.confluent.io/learn/apache-beam/)  
-86. Quantum Programming Languages: A Beginner's Guide for 2025 \- BlueQubit, accessed August 13, 2025, [https://www.bluequbit.io/quantum-programming-languages](https://www.bluequbit.io/quantum-programming-languages)  
-87. What are the best-known quantum programming languages (e.g., Qiskit, Quipper, Cirq)?, accessed August 13, 2025, [https://milvus.io/ai-quick-reference/what-are-the-bestknown-quantum-programming-languages-eg-qiskit-quipper-cirq](https://milvus.io/ai-quick-reference/what-are-the-bestknown-quantum-programming-languages-eg-qiskit-quipper-cirq)  
-88. Hello Many Worlds in Seven Quantum Languages \- IonQ, accessed August 13, 2025, [https://ionq.com/docs/hello-many-worlds-seven-quantum-languages](https://ionq.com/docs/hello-many-worlds-seven-quantum-languages)  
-89. Neuromorphic Hardware Guide, accessed August 13, 2025, [https://open-neuromorphic.org/neuromorphic-computing/hardware/](https://open-neuromorphic.org/neuromorphic-computing/hardware/)  
-90. Embedded Neuromorphic Computing Systems \- MCSoC-2025, accessed August 13, 2025, [https://mcsoc-forum.org/site/index.php/embedded-neuromorphic-computing-systems/](https://mcsoc-forum.org/site/index.php/embedded-neuromorphic-computing-systems/)  
-91. OpenBCI – Open-source EEG, accessed August 13, 2025, [https://www.opensourceimaging.org/project/openbci/](https://www.opensourceimaging.org/project/openbci/)  
-92. Community Page Projects \- OpenBCI Documentation, accessed August 13, 2025, [https://docs.openbci.com/Examples/CommunityPageProjects/](https://docs.openbci.com/Examples/CommunityPageProjects/)  
-93. Example Projects \- OpenBCI Documentation, accessed August 13, 2025, [https://docs.openbci.com/Examples/ExamplesLanding/](https://docs.openbci.com/Examples/ExamplesLanding/)  
-94. EEG Headsets and Software for Education \- EMOTIV, accessed August 13, 2025, [https://www.emotiv.com/pages/education](https://www.emotiv.com/pages/education)  
-95. EEG Monitoring – EMOTIV, accessed August 13, 2025, [https://www.emotiv.com/blogs/glossary/eeg-monitoring](https://www.emotiv.com/blogs/glossary/eeg-monitoring)  
-96. EEG Headset \- Emotiv, accessed August 13, 2025, [https://www.emotiv.com/blogs/glossary/eeg-headset](https://www.emotiv.com/blogs/glossary/eeg-headset)  
-97. Developing AR/VR/MR/XR Apps with WebXR, Unity & Unreal \- Coursera, accessed August 13, 2025, [https://www.coursera.org/learn/develop-augmented-virtual-mixed-extended-reality-applications-webxr-unity-unreal](https://www.coursera.org/learn/develop-augmented-virtual-mixed-extended-reality-applications-webxr-unity-unreal)  
-98. WebXR Academy, accessed August 13, 2025, [https://webxracademy.com/](https://webxracademy.com/)  
-99. Top VR Education Companies in 2025 \- Axon Park, accessed August 13, 2025, [https://www.axonpark.com/top-vr-education-companies-in-2025/](https://www.axonpark.com/top-vr-education-companies-in-2025/)  
-100. The Future of VR in Education: Immersive Learning Experiences, accessed August 13, 2025, [https://www.immersivelearning.news/2025/06/19/the-future-of-vr-in-education-immersive-learning-experiences/](https://www.immersivelearning.news/2025/06/19/the-future-of-vr-in-education-immersive-learning-experiences/)  
-101. Streamlit vs FastAPI: Choosing the Right Tool for Deploying Your Machine Learning Model | by Pelumi Ogunlusi | Jul, 2025 | Medium, accessed August 13, 2025, [https://medium.com/@samuelogunlusi07/streamlit-vs-fastapi-choosing-the-right-tool-for-deploying-your-machine-learning-model-1d16d427e130](https://medium.com/@samuelogunlusi07/streamlit-vs-fastapi-choosing-the-right-tool-for-deploying-your-machine-learning-model-1d16d427e130)  
-102. Compare Streamlit vs. Tauri in 2025, accessed August 13, 2025, [https://slashdot.org/software/comparison/Streamlit-vs-Tauri/](https://slashdot.org/software/comparison/Streamlit-vs-Tauri/)  
-103. Monica: Personal CRM done right, accessed August 13, 2025, [https://www.monicahq.com/](https://www.monicahq.com/)  
-104. monicahq/monica: Personal CRM. Remember everything about your friends, family and business relationships. \- GitHub, accessed August 13, 2025, [https://github.com/monicahq/monica](https://github.com/monicahq/monica)  
-105. rust-lang/mdBook: Create book from markdown files. Like Gitbook but implemented in Rust, accessed August 13, 2025, [https://github.com/rust-lang/mdBook](https://github.com/rust-lang/mdBook)  
-106. Freelancer API for Developers, accessed August 13, 2025, [https://developers.freelancer.com/](https://developers.freelancer.com/)  
-107. API Developer Freelance Jobs: Work Remote & Earn Online \- Upwork, accessed August 13, 2025, [https://www.upwork.com/freelance-jobs/api-development/](https://www.upwork.com/freelance-jobs/api-development/)  
-108. How to Start a Podcast: Step-by-Step Guide & Free Checklist \- Riverside, accessed August 13, 2025, [https://riverside.com/blog/how-to-start-a-podcast](https://riverside.com/blog/how-to-start-a-podcast)
+*The reading behind the [pipeline](PIPELINE.md) and the [dashboard](RESEARCH_DASHBOARD.md). Not a citation
+list for a paper nobody will write: **the shelf an amateur builds** to become genuinely capable on two plots.*
+
+**How to use it.** Three columns of judgement, every entry:
+
+- **What** — the thing itself, in one line.
+- **Why** — what it changes in how you work. If an entry has no answer here, it is not on the shelf.
+- **Level** — *(start)* read first, *(working)* you will return to it, *(deep)* full study, an autumn's evenings.
+
+**Access.** *open* means free PDF, open journal or preprint server. *paid* means buy it, borrow it, or ask a
+library. *mixed* means some of it is open. Prices and access change; check before you buy.
+
+**Honesty note.** This bibliography is assembled from working knowledge, not from a live database. Entries
+marked **verify** are ones you should confirm before citing. Titles and years are the parts most likely to be
+slightly wrong; the *why* is the part that matters here.
+
+---
+
+## 1. Read this first, if you have one hour
+
+| Where to start | What | Why | Level |
+|---|---|---|---|
+| **USDA-NRCS, *Soil Survey Manual* (Handbook 18)** — open | The American field manual: horizons, texture, structure, colour, description vocabulary | It is the controlled vocabulary your notes should use, and it is free. Start at chapter 3 | *start* |
+| **Brady & Weil, *The Nature and Properties of Soils*** — paid | The standard undergraduate text, updated for decades | The one book that covers everything from texture to microbiology, at a level an autodidact can actually read | *start* |
+| **Lehmann & Kleber (2015), "The contentious nature of soil organic matter", *Nature*** — mixed | The argument over what soil organic matter actually is | Teaches the habit this whole project needs: contested ≠ settled, and the map is not the ground | *start* |
+| **Roberts et al. (2017), "Cross-validation strategies for data with temporal, spatial, hierarchical or phylogenetic structure", *Ecography*** — open | Why random k-fold lies about soil data | The single most useful statistics paper for this project. It is the reason splits are by grid point | *start* |
+| **Viscarra Rossel et al. (2016), "A global spectral library to characterize the world's soil", *Earth-Science Reviews*** — paid | The case for spectral libraries, with methods | What "stand on shoulders" means in practice, including what a library cannot give you | *working* |
+
+---
+
+## 2. Soil science foundations
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **Schaetzl & Anderson, *Soils: Genesis and Geomorphology*** — paid | Landscape-scale soil formation; parent material, topography, time | Explains why your two lots differ before you measure anything. Read the chapters on anthroposols and fill | *working* |
+| **Soil Survey Staff, *Keys to Soil Taxonomy*** — open | The classification keys | Use the vocabulary, and the "not classified" honesty it forces on disturbed ground | *working* |
+| **Jenny (1941), *Factors of Soil Formation*** — paid | The state-factor framework | A century old and still the clearest statement of what controls soil. Cheap secondhand | *deep* |
+| **Tisdall & Oades (1982), "Organic matter and water-stable aggregates in soils", *Journal of Soil Science*** — paid | The aggregate hierarchy | Why structure is the thing your slake test is a cheap proxy for | *working* |
+| **Six et al. (2002–2004), aggregate-size class papers in *SSSAJ*** — paid (**verify titles**) | How to measure aggregation reproducibly | Read before designing any stability comparison, or you will compare methods, not soils | *deep* |
+| **FAO, *Guidelines for Soil Description*, 4th ed.** — open | Global field-description standard | The vocabulary for your pit notes, compatible with the US manual | *start* |
+| **Paul (ed.), *Soil Microbiology, Ecology and Biochemistry*** — paid | Microbial ecology from a soil-science angle | The bridge between the biology and the chemistry you are measuring | *deep* |
+| **Bardgett & van der Putten (2014), "Belowground biodiversity and ecosystem functioning", *Nature*** — mixed | A compact review of what soil biota do | One evening, and you stop confusing "microbiome" with a product | *start* |
+| **Fierer (2017), "Embracing the unknown: disentangling the complexities of the soil microbiome", *Nature Reviews Microbiology*** — mixed | The honest state of soil microbiome science | Read this before believing any microbial product claim, including your own | *start* |
+| **Bardgett, *Earth Matters* / popular soil-biology writing** — paid | The accessible version | Useful for talking to neighbours and for keeping morale | *start* |
+
+---
+
+## 3. Measurement methods and standards
+
+*The rule of this section: never invent a method. Follow the published one, and report your deviation.*
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **Gee & Bauder (1986), "Particle-size analysis", in *Methods of Soil Analysis Part 1*** — paid | The hydrometer procedure, step by step | The reference behind every texture label your model learns | *working* |
+| **Nelson & Sommers (1996), "Total carbon, organic carbon, and organic matter", *Methods of Soil Analysis Part 3*** — paid | Carbon and organic-matter methods, including loss on ignition | Choose your LOI temperature and duration from here, and write it in the frontmatter forever | *working* |
+| **Blake & Hartge (1986), "Bulk density", *Methods of Soil Analysis Part 1*** — paid | Core method, coarse-fragment correction | Without it, your stocks are not stocks | *working* |
+| **Klute (1986), "Water retention: laboratory methods", *Methods of Soil Analysis Part 1*** — paid | Retention curves | Why a single moisture reading is almost meaningless | *deep* |
+| **Lowery & Morrison (2002), "Soil penetrometers and penetrability", *Methods of Soil Analysis Part 4*** — paid | Cone index, and its limits | The chapter that explains why penetrometer numbers are mostly about moisture | *working* |
+| **USDA-NRCS, *Kellogg Soil Survey Laboratory Methods Manual*** — open | The lab methods behind KSSL data | Read the method for any number you take from a public library | *working* |
+| **Reynolds, Elrick & co., ring-infiltrometer method chapters** — paid (**verify citation**) | Single-ring and mini-disk protocols | Use their equations; a self-invented infiltration index is unusable by anyone else | *working* |
+| **Munsell soil colour charts** — paid | The standard colour reference | Expensive; a calibrated card plus CIELAB is the amateur's substitute, and you must say which you used | *start* |
+| **CIE colour science: L\*a\*b\*, ΔE, standard illuminants** — open references | The arithmetic of colour difference | What "the same colour" means numerically, which is what makes cross-phone comparison possible | *working* |
+
+---
+
+## 4. Spectroscopy and spectral libraries
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **Viscarra Rossel et al. (2006), "Visible, near infrared, mid infrared or combined diffuse reflectance spectroscopy", *Geoderma*** — paid | Which region tells you what | Answers "should I care about vis-NIR or MIR" with data | *working* |
+| **Shepherd & Walsh (2002), "Development of reflectance spectral libraries for characterization of soil properties", *SSSAJ*** — paid | The original library argument | The design logic you are reusing when you send thirty samples away | *working* |
+| **Open Soil Spectral Library (OSSL) — soilspectroscopy.org** — open | Thousands of spectra with wet-chemistry labels, plus modelling code | The baseline your own spectral model must beat. Start with their tutorials | *start* |
+| **KSSL mid-infrared library (USDA-NRCS)** — open with request | Characterised soils and reference spectra | Calibration-transfer target, and the honest definition of "reference" | *working* |
+| **Stevens & Ramirez-Lopez, `prospectr` (R package)** — open | Preprocessing: derivatives, smoothing, standardisation | Do not write your own Savitzky–Golay. Cite the package | *start* |
+| **`specio` / `pybaselines` (Python)** — open | Baselines and preprocessing in Python | Same rule, other language | *start* |
+| **Wadoux, Malone, Minasny, McBratney and colleagues on soil spectral modelling and uncertainty** — mixed (**verify specific papers**) | PLSR, Cubist, memory-based learning, with uncertainty | The modelling families that actually win on soil spectra, and how to report their error honestly | *deep* |
+| **Ben-Dor and colleagues, soil spectroscopy reviews in *Geoderma* / *Advances in Agronomy*** — paid (**verify**) | The physics of soil reflectance | Explains what the instrument sees, so you can catch a band artifact | *deep* |
+
+---
+
+## 5. Soil imaging and image analysis
+
+*This is the thinnest literature of the sections, and the one where an amateur can plausibly contribute. Treat
+every claim with suspicion, including flattering ones.*
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **Work on digital soil colour and smartphone colorimetry (search: "digital soil colour" CIELAB, "smartphone soil colour")** — mixed | Colour as a measurable property, with calibration targets | The method family behind your E0/E1 baseline. **verify** the specific papers before citing | *working* |
+| **Published soil texture image patch datasets (224×224 RGB)** — open, check licence | Labelled patches for pretraining | Free pretraining corpus; not your ground, and never your test set | *start* |
+| **Munsell re-notated to CIELAB conversion references** — open | Converting the field standard to numbers | Lets you compare a 1950s description with your 2027 image | *working* |
+| **Photometric stereo and material-capture papers with consumer cameras** — mixed | Cheap geometry from many lights | The rig's design logic: fixed geometry plus diffuse light beats a better camera | *deep* |
+| **Aggregate and pore imaging: X-ray CT and stereology literature (search: "soil aggregate micro-CT segmentation")** — mixed | What a laboratory sees that you cannot | Defines the ceiling, and therefore what your triage must refuse to claim | *deep* |
+| **General segmentation tools: Cellpose, StarDist, SAM 2** — open | Ready-made segmentation | Use them; do not train a U-Net to find aggregates in 200 images | *working* |
+| **Kendall & Gal (2017), "What uncertainties do we need in Bayesian deep learning for computer vision?"** — open | Aleatoric versus epistemic uncertainty | The vocabulary for "the model does not know", which is your product | *deep* |
+| **Guo et al. (2017), "On calibration of modern neural networks"** — open | Why confident neural nets are often wrong, and the temperature fix | The one-page reason your refusal threshold is real | *working* |
+| **Niculescu-Mizil & Caruana (2005), "Predicting good probabilities with supervised learning"** — open | Calibration before it was fashionable | Platt scaling, plainly explained | *working* |
+
+---
+
+## 6. Soil biology and microbial ecology
+
+*Read this section to know what to ask a laboratory, not to run a sequencing pipeline on a laptop.*
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **NEON soil protocols and data** — open | Standardised sampling, handling and analysis at continental scale | Free protocols written to be followed by people who are not microbiologists | *start* |
+| **MGnify (EBI) and NCBI SRA** — open | Public metagenomes and amplicon runs | The reference universe; useful for context, dangerous as a label | *working* |
+| **UNITE (ITS) and SILVA (16S/18S) databases** — open | Curated taxonomic references | What any sequence result is compared against | *working* |
+| **JGI MycoCosm** — open | Fungal genomes | If the fungal arm ever matters, start here | *deep* |
+| **Global Soil Biodiversity Initiative (GSBI) outputs and atlases** — open | Community, reviews and synthesis | Where the field's own disagreements are stated in public | *working* |
+| **White-rot and mycoremediation literature (see the book's own note)** — mixed | Fungi as soil engineers | Practical, local, and testable with sawdust and a mound | *working* |
+| **Soil Biology & Biochemistry — the journal** — paid | Where the careful work appears | Skim abstracts monthly; read one paper properly a month | *deep* |
+
+---
+
+## 7. Mapping, pedometrics and public data
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **McBratney, Mendonça Santos & Minasny (2003), "On digital soil mapping", *Geoderma*** — paid | The founding review | Defines the vocabulary (prior, covariate, validation) you need to read any soil map | *working* |
+| **Hengl et al. (2017), "SoilGrids250m", *PLoS ONE*** — open | Global 250 m property maps, methods and errors | Read the error sections before treating a map value as a measurement | *working* |
+| **Chaney et al. (2019), POLARIS 30 m probabilistic soil properties** — open (**verify venue**) | The US high-resolution counterpart | Why "the map says loam" varies at 30 m, and why your grid points matter | *working* |
+| **SSURGO / gSSURGO documentation (USDA-NRCS)** — open | Data model, attribute names, survey vintage | Every prior you take from the map has a vintage; record it | *start* |
+| **`soilDB` and `aqp` (R packages), ncss-tech** — open | Query SSURGO/NASIS and analyse profiles | The plumbing for the feature store; do not write your own parser | *start* |
+| **National Cooperative Soil Survey and your county soil survey report** — open | The local published survey | Read the paper copy for your county; the PDFs are often better annotated than the database | *start* |
+| **NASS Cropland Data Layer** — open | Annual crop cover at 30 m | Land-use history, which explains more variation than most covariates | *working* |
+
+---
+
+## 8. Statistics and machine learning for small data
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **James, Witten, Hastie & Tibshirani, *An Introduction to Statistical Learning*** — open PDF | The undergraduate path into modern ML | Free, readable, and enough for everything in phases 1–2 | *start* |
+| **Hastie, Tibshirani & Friedman, *The Elements of Statistical Learning*** — open PDF | The reference | Dip in; you do not need to finish it | *deep* |
+| **Kuhn & Johnson, *Applied Predictive Modeling*** — paid | Practical workflow, resampling, tuning | The book that turns "I fitted a model" into "I ran an experiment" | *working* |
+| **Varma & Simon (2006), "Bias in error estimation when using cross-validation for model selection", *BMC Bioinformatics*** — open | Why your reported accuracy is optimistic | Read once, before you publish any number | *working* |
+| **Roberts et al. (2017), *Ecography*** — open | Blocked and nested cross-validation | The rule that splits are by site and grid point, in a citable form | *start* |
+| **Platt (2000) / Zadrozny & Elkan (2002) on probability calibration** — open | The original calibration methods | Small data, honest probabilities | *deep* |
+| **Tufte, *The Visual Display of Quantitative Information*** — paid | Charts that do not lie | Your dashboard is tables for a reason; this is why the charts you do draw look like that | *working* |
+| **Platt (1964), "Strong inference", *Science*** — paid | Multiple competing hypotheses, tested | The habit that keeps a small experiment honest | *start* |
+
+---
+
+## 9. Machine learning infrastructure (the little you need)
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **PyTorch tutorials and docs** — open | The framework | Everything in phases 1–3 runs here | *start* |
+| **`timm` (PyTorch Image Models)** — open | Pretrained backbones and training recipes | Three backbones, one weekend, no architecture search | *start* |
+| **Hinton, Vinyals & Dean (2015), "Distilling the knowledge in a neural network"** — open | The distillation idea | How a 24 GB model becomes a phone model | *working* |
+| **Jacob et al. (2018), "Quantization and training of neural networks for efficient integer-arithmetic-only inference"** — open | int8, properly | What breaks when the arithmetic changes | *working* |
+| **Hugging Face model cards and dataset cards** — open | The convention for documenting a model | Your model card should be this boring | *start* |
+| **ROCm documentation (AMD) and the ROCm PyTorch wheels** — open | Running PyTorch on the 7900 XTX | The version-matching trap, documented by the people who made it | *working* |
+| **CUDA on WSL2 documentation (NVIDIA, Microsoft)** — open | The Windows/3080 path | GPU passthrough, and why data belongs in the Linux filesystem | *working* |
+| **Rental provider docs (RunPod, Vast.ai, Lambda)** — open | Instance lifecycle and snapshots | Rent by the hour and terminate on the clock | *start* |
+
+---
+
+## 10. Knowing, claims and the pipeline itself
+
+| Entry | What | Why | Level |
+|---|---|---|---|
+| **Forte, *Building a Second Brain*** — paid | PARA: projects, areas, resources, archives | The filing scheme the book uses; skip the productivity theology | *start* |
+| **Ahrens, *How to Take Smart Notes*** — paid | Zettelkasten, for a working memory | Useful for literature notes; ignore the cult | *working* |
+| **mdBook documentation** — open | Building this book | One config file, Markdown, and a static site | *start* |
+| **Bonney et al. (2009), "Citizen science: a developing tool for expanding science knowledge and scientific literacy", *BioScience*** — paid | What makes amateur data usable | The design rules that decide whether a researcher will accept your data | *working* |
+| **Silvertown (2009), "A new dawn for citizen science", *Trends in Ecology & Evolution*** — paid | The sceptical view | Read it to learn what professionals worry about when you offer data | *working* |
+| **ECSA, *Ten Principles of Citizen Science*** — open | A short, practical charter | Data quality, attribution, feedback — the etiquette in one page | *start* |
+| **Causal.Engineering manifesto and claim ledger (this project's sibling)** — open | Claims, spans, assumptions, kill conditions | The format your `claims.jsonl` borrows | *start* |
+| **Preprint servers: bioRxiv, EcoEvoRxiv, arXiv, Preprints.org; journals: *Geoderma*, *SOIL*, *European Journal of Soil Science*, *Soil Security*** — mixed | Where the new work appears first | Preprints are unreviewed: record the claim, the source, and how strong you think it is, before checking | *working* |
+
+---
+
+## 11. The community, in one page
+
+You will learn more from six conversations than from sixty papers. In descending order of return:
+
+| Where | Who | How to approach |
+|---|---|---|
+| **County extension office** | Agronomists and educators paid to answer farmers | Walk in with one page: your design, your methods, one question |
+| **USDA-NRCS field office / state soil scientist** | The people who made the soil survey you are reading | Ask about map unit boundaries on your parcel; they know the surveyor's notes |
+| **State university soil lab** | Paid tests plus a person who will read a tidy design | Pay for the test, then ask one design question in the same email |
+| **Professional societies: SSSA, ASA, IUSS, BSSS** | Local branches and meetings | Memberships are cheap; meetings are where methods get argued |
+| **Open-science groups: OSSL/soilspectroscopy, NEON, GSBI** | People who want well-documented amateur data | Contribute a dataset with methods and checksums, not a question |
+| **Local farmers, gardeners, and the retired soil scientist down the road** | Forty years of unwritten observation | Ask what the ground did in 1988, 1993 and the year the well went dry |
+
+**The standing rule.** One question, one page, methods attached, data offered, "no" accepted gracefully, and
+never send a dataset you have not checked yourself. That is the whole of scientific etiquette, and it is what
+makes an amateur credible.
+
+---
+
+## 12. What not to read yet
+
+- **Anything selling a soil test you can do with a phone in thirty seconds.** The measurement does not exist.
+- **Microbial product white papers.** Read Fierer (2017) first; then decide.
+- **Architecture papers before you have a baseline.** Three backbones is an experiment; thirty is a hobby.
+- **Kubernetes, MLOps platform guides, and "AI strategy" writing.** You have one machine and one plot. The
+  failure mode of the ambitious amateur is a platform with no data.
+- **Metagenomics pipelines, before a Phase-2 result creates the need.** Reading them is fine; building them is
+  the trap.
+- **Carbon-market and sustainability frameworks.** This lab measures ground, not markets.
+
+---
+
+## 13. A two-year reading plan, if you want one
+
+| Season | Read | Do |
+|---|---|---|
+| **Winter 1** | *Soil Survey Manual* ch. 3; Brady & Weil, first half; Roberts et al. (2017) | Design the grid; write the frontmatter standard |
+| **Spring 1** | FAO description guidelines; Gee & Bauder; Nelson & Sommers | First 40 samples; the rig repeatability test |
+| **Summer 1** | ISLR (four chapters); `prospectr` vignette; OSSL tutorial | E0/E1 baseline; first dashboard tile |
+| **Autumn 1** | Lehmann & Kleber; Fierer; Bonney et al. | The first five tickets; one conversation with an extension agent |
+| **Winter 2** | Viscarra Rossel (2016); Shepherd & Walsh; Kuhn & Johnson | Send 30 spectra; write the model card |
+| **Spring 2** | Roberts; Guo et al.; Kendall & Gal | Calibration and refusal thresholds |
+| **Summer 2** | Hinton 2015; Jacob 2018; `timm` docs | Distil, quantise, run on the phone |
+| **Autumn 2** | Your own `notes/` | Five-page year report; delete one stage of the pipeline |
+
+**The test of the shelf:** after two years, can you answer a question about your own ground that no published
+map could answer, and cite what you stood on to do it? That is what all of this is for.
